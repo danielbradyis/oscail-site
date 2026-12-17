@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Shared head: meta, favicon, fonts, the shared stylesheet. The page's own <style> goes after the head marker. -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Help Oscail Institute keep software free: give financially, test Tally Public Beta, co-develop a specialist patch, or share it.">
+<title>Contribute to Oscail Institute</title>
+<link rel="icon" href="img/oscail-mark.svg">
+<!-- MIT License, Copyright (c) 2026 Daniel Brady.
+     Fonts: Lexend and Courier Prime (tagline) are bundled in fonts/ (SIL Open Font License); no font host is contacted. -->
+<link rel="preload" href="fonts/lexend-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="v7.css">
+<link rel="stylesheet" href="inst.css">
+
+<style>
+.t-oscail .v-hero h1 em { color: #d9c79e; }
+.p-draw text { font-family: Lexend, sans-serif; font-weight: 600; fill: #0f172a; }
+.p-draw .s { stroke: #0f172a; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.p-draw .n { fill: none; }
+/* hero picture: a coffee becomes working hours becomes free software */
+.p-flow { margin-top: 64px; display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; gap: 12px; align-items: center; background: #fffaf0; border-color: #f3dfb8; }
+.p-stop { display: grid; justify-items: center; gap: 6px; text-align: center; font-size: 19px; font-weight: 600; color: #0f172a; }
+.p-stop svg { width: 250px; max-width: 100%; height: auto; }
+.p-flow > .p-next { width: 56px; height: 24px; }
+/* warm section backgrounds */
+.v-sec.p-cream { background: #f5f1e9; }
+.v-sec.p-glow { background: linear-gradient(180deg, #fff1d6, #ffffff); }
+.p-warmfig { box-shadow: 0 40px 80px -40px rgba(180, 83, 9, .45); border-color: #f3dfb8; }
+/* ways to help */
+.p-pic { background: #fff1d6 !important; }
+.p-go { margin-top: auto; padding-top: 6px; display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: #0f172a; text-underline-offset: 4px; overflow-wrap: anywhere; }
+.p-go svg { width: 18px; height: 18px; flex: none; }
+/* causes */
+.p-white { background: #fffaf0 !important; }
+.p-white svg { object-fit: contain !important; padding: 14px; }
+#why h2 { max-width: 14em; }
+#why .v-head > p:not(.v-src) { max-width: 34em; }
+/* the stamp */
+.p-stampwrap { text-align: center; margin-top: 8px; }
+.p-stamp { display: inline-block; transform: rotate(-3deg); padding: 10px 20px; border: 3px double #7a5a1e; border-radius: 10px; color: #7a5a1e; background: #fffaf0; font: 700 clamp(15px, 1.7vw, 21px)/1.2 "Courier Prime", ui-monospace, monospace; letter-spacing: .02em; max-width: 92%; }
+/* the last line, warm, not dark */
+.v-close.p-close { background: radial-gradient(70% 90% at 50% 115%, #7a5a1e, transparent 70%), #d9c79e; color: #0f172a; }
+.v-close.p-close h2 { color: #0f172a; max-width: 15em; }
+.v-close.p-close .v-btn { box-shadow: 0 14px 40px -12px rgba(120, 53, 15, .7); }
+.v-close.p-close .v-btn:focus-visible { outline-color: #0f172a; }
+.p-mugsvg { display: block; width: 100%; max-width: 440px; margin-inline: auto; }
+@media (max-width: 620px) { .p-lab { font-size: 30px; } .p-free { font-size: 27px; } .p-stamp { padding: 8px 12px; max-width: 86%; } .p-stampwrap { margin-top: 18px; padding-bottom: 6px; } }
+@media (max-width: 760px) {
+  .p-flow { grid-template-columns: 1fr; margin-top: 44px; }
+  .p-flow > .p-next { transform: rotate(90deg); margin-inline: auto; }
+  .p-stop svg { width: 200px; }
+}
+</style>
+</head>
+<body class="t-oscail">
+<!-- The one top bar, on every page. Wordmark left; Software (with a menu), Verification and About in the middle; Contribute and Download right.
+     The current-page markers become aria-current="page" on that page's own link. On phones the links, with Contribute, open from the menu button. -->
+<a class="skip" href="#help">Skip to content</a>
+<!-- Icon sprite: every <use href="#..."> in the site points at a symbol here. Add new icons here, one <symbol> each. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs><clipPath id="tl-c"><rect width="64" height="64" rx="14"/></clipPath><linearGradient id="tl-n" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12247c"/><stop offset="1" stop-color="#2a62ff"/></linearGradient><radialGradient id="tl-r" cx=".5" cy=".75" r=".6"><stop offset="0" stop-color="#a9c4ff"/><stop offset=".6" stop-color="#5b8dff" stop-opacity=".6"/><stop offset="1" stop-color="#5b8dff" stop-opacity="0"/></radialGradient><filter id="tl-b" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2"/></filter></defs>
+  <symbol id="tl-icon" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="url(#tl-n)"/><ellipse cx="32" cy="46" rx="30" ry="22" fill="url(#tl-r)" clip-path="url(#tl-c)"/><g clip-path="url(#tl-c)"><path d="M4.0 59.49 L4.9 59.34 L5.8 59.14 L6.6 58.90 L7.5 58.60 L8.4 58.23 L9.2 57.78 L10.1 57.25 L11.0 56.61 L11.9 55.86 L12.8 54.99 L13.6 53.99 L14.5 52.85 L15.4 51.57 L16.2 50.13 L17.1 48.55 L18.0 46.83 L18.9 44.98 L19.8 43.02 L20.6 40.96 L21.5 38.83 L22.4 36.66 L23.2 34.48 L24.1 32.34 L25.0 30.27 L25.9 28.32 L26.8 26.52 L27.6 24.92 L28.5 23.56 L29.4 22.46 L30.2 21.66 L31.1 21.17 L32.0 21.00 L32.9 21.17 L33.8 21.66 L34.6 22.46 L35.5 23.56 L36.4 24.92 L37.2 26.52 L38.1 28.32 L39.0 30.27 L39.9 32.34 L40.8 34.48 L41.6 36.66 L42.5 38.83 L43.4 40.96 L44.2 43.02 L45.1 44.98 L46.0 46.83 L46.9 48.55 L47.8 50.13 L48.6 51.57 L49.5 52.85 L50.4 53.99 L51.2 54.99 L52.1 55.86 L53.0 56.61 L53.9 57.25 L54.8 57.78 L55.6 58.23 L56.5 58.60 L57.4 58.90 L58.2 59.14 L59.1 59.34 L60.0 59.49" fill="none" stroke="#a9c4ff" stroke-width="5" filter="url(#tl-b)"/></g><path d="M4.0 59.49 L4.9 59.34 L5.8 59.14 L6.6 58.90 L7.5 58.60 L8.4 58.23 L9.2 57.78 L10.1 57.25 L11.0 56.61 L11.9 55.86 L12.8 54.99 L13.6 53.99 L14.5 52.85 L15.4 51.57 L16.2 50.13 L17.1 48.55 L18.0 46.83 L18.9 44.98 L19.8 43.02 L20.6 40.96 L21.5 38.83 L22.4 36.66 L23.2 34.48 L24.1 32.34 L25.0 30.27 L25.9 28.32 L26.8 26.52 L27.6 24.92 L28.5 23.56 L29.4 22.46 L30.2 21.66 L31.1 21.17 L32.0 21.00 L32.9 21.17 L33.8 21.66 L34.6 22.46 L35.5 23.56 L36.4 24.92 L37.2 26.52 L38.1 28.32 L39.0 30.27 L39.9 32.34 L40.8 34.48 L41.6 36.66 L42.5 38.83 L43.4 40.96 L44.2 43.02 L45.1 44.98 L46.0 46.83 L46.9 48.55 L47.8 50.13 L48.6 51.57 L49.5 52.85 L50.4 53.99 L51.2 54.99 L52.1 55.86 L53.0 56.61 L53.9 57.25 L54.8 57.78 L55.6 58.23 L56.5 58.60 L57.4 58.90 L58.2 59.14 L59.1 59.34 L60.0 59.49" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path stroke="#fff" stroke-width="30" paint-order="stroke" stroke-linejoin="round" transform="translate(9.96 58.00) scale(0.0714 -0.0714)" d="M253 0Q242 0 235.0 7.0Q228 14 228 25V561H46Q36 561 29.0 568.0Q22 575 22 585V675Q22 686 29.0 693.0Q36 700 46 700H570Q581 700 588.0 693.0Q595 686 595 675V585Q595 575 588.0 568.0Q581 561 570 561H389V25Q389 14 382.0 7.0Q375 0 364 0Z" fill="#0a1648"/><rect x="1.25" y="1.25" width="61.5" height="61.5" rx="12.75" fill="none" stroke="#a9c4ff" stroke-opacity=".8" stroke-width="2.5"/></symbol>
+  <symbol id="i-table" viewBox="0 0 24 24"><path d="M4 20V7a3 3 0 0 1 3-3h13v13a3 3 0 0 1-3 3z"/><path d="M4 9h16M4 14.5h16"/><path d="M12 9v11"/></symbol>
+  <symbol id="i-wells" viewBox="0 0 24 24"><path d="M3 21V6a3 3 0 0 1 3-3h12.5L21 5.5V18a3 3 0 0 1-3 3z"/><circle cx="8" cy="8" r="2.5"/><circle cx="16" cy="8" r="2.5"/><circle cx="8" cy="16" r="2.5"/><circle cx="16" cy="16" r="2.5"/></symbol>
+  <symbol id="i-stamp" viewBox="0 0 24 24"><circle cx="12" cy="5.5" r="2.5"/><path d="M10 13v-2.5h4V13"/><path d="M4 17.5v-3a1.5 1.5 0 0 1 1.5-1.5H20v3a1.5 1.5 0 0 1-1.5 1.5z"/><path d="M5.5 20.5h13"/></symbol>
+  <symbol id="i-test" viewBox="0 0 24 24"><path d="M5.5 8l13-2.5"/><path d="M12 7v12.5M8.5 19.5h7"/><path d="M5.5 8v4M2.5 12h6a3 3 0 0 1-6 0"/><path d="M18.5 5.5v4M15.5 9.5h6a3 3 0 0 1-6 0"/></symbol>
+  <symbol id="i-document" viewBox="0 0 24 24"><path d="M5.5 21V6a3 3 0 0 1 3-3h10v15a3 3 0 0 1-3 3z"/><path d="M9 9h6M9 13h6"/></symbol>
+  <symbol id="i-figure" viewBox="0 0 24 24"><path d="M3 16V6.5a3 3 0 0 1 3-3h15V13a3 3 0 0 1-3 3z"/><path d="M8 16v-5M12 16V7.5M16 16v-3.5"/><path d="M6 20h12"/></symbol>
+  <symbol id="i-seal" viewBox="0 0 24 24"><path d="M20.5 12l-2-2.5L18 6l-3.5-.5L12 3.5l-2.5 2L6 6l-.5 3.5-2 2.5 2 2.5.5 3.5 3.5.5 2.5 2 2.5-2 3.5-.5.5-3.5z"/><circle cx="12" cy="12" r="4"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 14l5 3 10-10"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M4 14.5V20h13a3 3 0 0 0 3-3v-2.5"/><path d="M12 3.5v13M8 14l4 2.5 4-2.5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><path d="M4 20.5v-6a3 3 0 0 1 3-3h13v6a3 3 0 0 1-3 3z"/><path d="M9 9V6.5a3 3 0 0 1 6 0V9"/><circle cx="12" cy="16" r="0.5"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="M9.5 6l6 6-6 6"/></symbol>
+  <symbol id="m-x" viewBox="0 0 16 16"><path d="M4 4l8 8M12 4l-8 8"/></symbol>
+  <symbol id="m-ok" viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5"/></symbol>
+</svg>
+
+<!-- Extra line icons for the Oscail family pages. Oscail's own drawings, same grammar as the first sprite (24 grid, stroke 1.6, round). MIT License, Copyright (c) 2026 Daniel Brady. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/></symbol>
+  <symbol id="i-note" viewBox="0 0 24 24"><path d="M5 5h14v9l-5 5H5z"/><path d="M14 19v-5h5"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V5h3M20 8V5h-3M4 16v3h3M20 16v3h-3M7 12h10"/></symbol>
+  <symbol id="i-sign" viewBox="0 0 24 24"><path d="M3 16c3-6 5-9 6-8s-2 7 0 7 3-4 5-4 1 3 3 3h4"/><path d="M3 20.5h18"/></symbol>
+  <symbol id="i-compare" viewBox="0 0 24 24"><path d="M4.5 4h6v16h-6zM13.5 4h6v16h-6z"/><path d="M7 9h1M7 13h1M16 9h1"/></symbol>
+  <symbol id="i-hidden" viewBox="0 0 24 24"><path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6z"/><circle cx="12" cy="12" r="2.5"/><path d="M4.5 4.5l15 15"/></symbol>
+  <symbol id="i-redact" viewBox="0 0 24 24"><path d="M4 6h10M4 18h13"/><path d="M4 10h16v4H4z" fill="currentColor"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 9.3h16M4 14.6h16M9.3 4v16M14.6 4v16"/></symbol>
+  <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M3 7h4l8 10h5M3 17h4l2.4-3M13 9.6L15 7h5"/><path d="M18 4.5L20.5 7 18 9.5M18 14.5l2.5 2.5-2.5 2.5"/></symbol>
+  <symbol id="i-tree" viewBox="0 0 24 24"><path d="M10 3h4v3h-4zM4 15h4v3H4zM10 15h4v3h-4zM16 15h4v3h-4z"/><path d="M12 6v9M6 15v-4h12v4"/></symbol>
+  <symbol id="i-shapes" viewBox="0 0 24 24"><path d="M4.5 4.5h6v6h-6zM12 13.5l5 7H7z"/><circle cx="17" cy="7.5" r="3.2"/></symbol>
+  <symbol id="i-theme" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c3 3 3 14 0 17M12 3.5c-3 3-3 14 0 17"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-4 3-6 7-6s7 2 7 6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1-.5-8A5.5 5.5 0 0 1 17 9.5a4.2 4.2 0 0 1 .5 8.5z"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M4 4h7l9 9-7 7-9-9z"/><circle cx="8" cy="8" r="1"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 24 24"><path d="M5 9h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"/><path d="M16 10.5h1.5a2.5 2.5 0 0 1 0 5H16M8.5 3.5V6M12.5 3.5V6"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3.5 6h17v12h-17z"/><path d="M3.5 7l8.5 6 8.5-6"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><path d="M8 8h11v11H8z"/><path d="M5 16V5h11"/></symbol>
+  <symbol id="i-bug" viewBox="0 0 24 24"><path d="M8 9a4 4 0 0 1 8 0v6a4 4 0 0 1-8 0z"/><path d="M4 9l4 2M20 9l-4 2M4 19l4-3M20 19l-4-3M3.5 14H8M16 14h4.5M9.5 5L8 3M14.5 5L16 3"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11h-9l-5 4v-4H4z"/></symbol>
+</svg>
+
+
+<header class="nav brand">
+  <div class="in">
+    <a class="navmark" href="index.html" aria-label="Oscail Institute, home"><img src="img/oscail-mark.svg" width="34" height="34" alt=""><span class="bn">Oscail <small>Institute</small></span></a>
+    <nav id="navLinks" aria-label="Main">
+      <div class="dd">
+        <a href="software.html">Software</a><button type="button" class="ddb" aria-expanded="false" aria-controls="ddSoft" aria-label="Software menu"><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></button>
+        <div class="ddm" id="ddSoft"><a href="tally.html"><b>Tally</b><span>Statistics from design to report</span></a><a href="gloss.html"><b>Gloss</b><span>Read, mark up and prepare PDFs</span></a></div>
+      </div>
+      <a href="verified.html">Verification</a>
+      <a href="about.html">About</a>
+      <a class="only-m" href="support.html">Contribute</a>
+    </nav>
+    <div class="acts"><a class="btn sup" href="support.html" aria-current="page">Contribute</a><a class="btn dl" href="download.html">Download</a></div>
+    <button class="menu" type="button" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+
+
+<main id="top">
+
+<section class="v-hero">
+  <div class="v-in">
+    <div class="v-top">
+      <div>
+        <h1>Please support the <em>mission.</em></h1>
+      </div>
+      <div>
+        <p class="v-say">Oscail Institute is a vibe coding institute, opening barriers so everyone can access the software they need. You do not need a coding background to help. Our software stays free for you either way.</p>
+        <a class="v-btn" href="https://ko-fi.com/oscailoffice"><svg class="ic" aria-hidden="true"><use href="#i-cup"/></svg>Buy us a coffee</a>
+      </div>
+    </div>
+
+    <div class="v-fig p-flow" role="img" aria-label="A drawing in three parts: a cup of coffee, then a laptop with code on its screen, then a wall of bricks named Tally and Gloss.">
+      <div class="p-stop" aria-hidden="true">
+        <svg class="p-draw" viewBox="0 0 240 150"><path class="s n" d="M95 48c-8-10 8-16 0-28M120 48c-8-10 8-16 0-28M145 48c-8-10 8-16 0-28"/><path class="s n" d="M160 74h10a16 16 0 0 1 0 32h-12"/><path class="s" fill="#d9c79e" d="M70 62h90v44a30 30 0 0 1-30 30h-30a30 30 0 0 1-30-30z"/><path class="s" fill="#ffffff" d="M115 116l-14-13a8.5 8.5 0 0 1 14-10 8.5 8.5 0 0 1 14 10z"/><path class="s n" d="M52 143h126"/></svg>
+        A coffee
+      </div>
+      <svg class="p-next" viewBox="0 0 56 24" aria-hidden="true"><path d="M3 12h48M40 3l11 9-11 9" fill="none" stroke="#7a5a1e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="p-stop" aria-hidden="true">
+        <svg class="p-draw" viewBox="0 0 240 150"><rect class="s" x="60" y="22" width="120" height="86" rx="8" fill="#ffffff"/><g stroke-width="7" stroke-linecap="round"><path stroke="#d9c79e" d="M76 42h34"/><path stroke="#7fb0ff" d="M88 58h58"/><path stroke="#7fb0ff" d="M88 74h36"/><path stroke="#0f172a" d="M134 74h22"/><path stroke="#d9c79e" d="M76 90h46"/></g><path class="s" fill="#e8eef5" d="M38 118h164l-12 18H50z"/></svg>
+        Time to build it
+      </div>
+      <svg class="p-next" viewBox="0 0 56 24" aria-hidden="true"><path d="M3 12h48M40 3l11 9-11 9" fill="none" stroke="#7a5a1e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="p-stop" aria-hidden="true">
+        <svg class="p-draw" viewBox="0 20 240 150"><rect class="s" x="20" y="84" width="97" height="46" rx="8" fill="#e8eef5"/><rect class="s" x="123" y="84" width="97" height="46" rx="8" fill="#dff3f8"/><g font-size="16" text-anchor="middle"><text x="68.500" y="113">Tally</text><text x="171.500" y="113">Gloss</text></g><path class="s n" d="M8 138h224"/></svg>
+        Free software for everyone
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="v-sec p-cream" id="money">
+  <div class="v-in v-split v-even">
+    <div>
+      <h2>Where a coffee goes.</h2>
+      <ul class="v-points">
+        <li><b>Development time.</b> Oscail Institute is run by one scientist, Daniel Brady, and support pays for development time.</li>
+        <li><b>Almost nothing else.</b> The programs run on your own computer, so there is no server to rent.</li>
+      </ul>
+      <a class="v-btn" href="https://ko-fi.com/oscailoffice"><svg class="ic" aria-hidden="true"><use href="#i-cup"/></svg>Support us on Ko-fi</a>
+    </div>
+    <div class="v-fig p-warmfig">
+      <svg class="p-draw p-mugsvg" viewBox="0 0 420 340" role="img" aria-label="A mug in two layers. Nearly all of it is development time. A thin layer at the top is running costs, near zero.">
+        <defs><clipPath id="p-mug"><path d="M45 78h300v170a60 60 0 0 1-60 60h-180a60 60 0 0 1-60-60z"/></clipPath></defs>
+        <path class="s n" d="M345 120h14a40 40 0 0 1 0 80h-14"/>
+        <g clip-path="url(#p-mug)"><rect x="45" y="78" width="300" height="24" fill="#ffffff"/><rect x="45" y="102" width="300" height="206" fill="#d9c79e"/></g>
+        <path class="s n" d="M45 102h300"/>
+        <path class="s n" d="M45 78h300v170a60 60 0 0 1-60 60h-180a60 60 0 0 1-60-60z"/>
+        <path class="s n" d="M20 326h380"/>
+        <path class="s n" stroke-dasharray="5 6" d="M195 44v40"/><circle cx="195" cy="90" r="5" fill="#0f172a"/>
+        <g text-anchor="middle"><text x="195" y="30" font-size="24">Running costs, near zero</text><text x="195" y="218" font-size="27">Development time</text></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="v-sec" id="contact">
+  <div class="v-in v-centre">
+    <h2>Write to us.</h2>
+    <p>Every email below goes to <a href="mailto:tally@oscail.app">tally@oscail.app</a>.</p>
+    <p><b>Note:</b> Because <code>@oscail.app</code> uses a <code>.app</code> domain, our replies sometimes land in spam folders. Please check your spam folder for emails from <code>oscail.app</code>.</p>
+  </div>
+</section>
+
+<section class="v-sec" id="test">
+  <div class="v-in v-split">
+    <div>
+      <h2>Beta testing and statistics verification.</h2>
+      <p>Real experiments find what a checklist cannot. Run your own tests, check Tally's numbers against what you know, and tell us what you find.</p>
+      <ul class="v-points">
+        <li><b>Run a real test or workflow.</b> Turn <b>Trial notes</b> on in Tally, work as you normally would, then export or copy the <b>.txt</b> notes at the end.</li>
+        <li><b>Think aloud (optional, very helpful).</b> Record yourself speaking while you test: what confuses you, what breaks, what you like or dislike. Upload or paste the recording into Gemini and ask it to <b>&ldquo;Transcribe in full&rdquo;</b>. Send us the text.</li>
+        <li><b>Please do not send audio or video files.</b> They are too large and cause upload and email problems. Send the text transcription and the exported .txt trial notes instead.</li>
+      </ul>
+      <a class="p-go" id="beta-hub" href="https://drive.google.com/drive/folders/1najJSbfggNG818cOqpl8VgxUxNhZNY6T"><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg>Open the Public Beta Hub</a>
+      <a class="p-go" href="mailto:tally@oscail.app?subject=Tally%20Public%20Beta%20feedback"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>Or email your notes and transcription</a>
+    </div>
+    <div class="v-fig p-warmfig">
+      <ol class="v-steps" style="--cols:1">
+        <li><b>Turn Trial notes on</b>Then use Tally for a real piece of work.</li>
+        <li><b>Say it out loud</b>Optional. Record what confuses, breaks or pleases you.</li>
+        <li><b>Transcribe in full</b>Ask Gemini, then keep the text.</li>
+        <li><b>Send text only</b>The .txt notes and the transcription.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="v-sec v-band" id="design">
+  <div class="v-in v-split v-even">
+    <div>
+      <h2>UI/UX and design.</h2>
+      <p>If a screen confuses you, a label sounds odd or a chart looks wrong, you are the right person to tell us. Fresh eyes are the most useful kind.</p>
+    </div>
+    <div>
+      <p>Tell us where you got stuck, what you expected instead, and what looked or felt unclear. Send it to <a href="mailto:tally@oscail.app?subject=Design%20feedback">tally@oscail.app</a>. Designers are welcome to suggest layouts, icons and wording.</p>
+    </div>
+  </div>
+</section>
+
+<section class="v-sec" id="build">
+  <div class="v-in v-split v-even">
+    <div>
+      <h2>Build and share.</h2>
+      <p>Made a tool or a Field Patch that works? Submit it tested, and Oscail Institute can host it and credit you. Or collaborate with us directly from the start.</p>
+      <p>You do not need to code. You are welcome to vibe-code Field Patches or tools with your own AI account. Oscail Institute cannot supply AI tokens or API credits.</p>
+    </div>
+    <div>
+      <p>Write to <a href="mailto:tally@oscail.app?subject=Build%20and%20share">tally@oscail.app</a> with what it does and how you tested it, or open the <a href="https://github.com/danielbradyis/tally">project on GitHub</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="v-sec v-band" id="patch">
+  <div class="v-in v-split v-even">
+    <div>
+      <h2>Specialist Tally Patches.</h2>
+      <p>A patch makes Tally fit a field with its own methods. Patches are built by vetted groups. Meaningful contributions to a published patch earn <b>co-authorship</b> on the patch paper, with your <b>ORCID</b> and a <b>CRediT</b> role.</p>
+      <p>The <a href="https://docs.google.com/spreadsheets/d/1foTpZeksnEtLp2O_ZFp81o46U-f9VnkuuDLwBp6YJ7Y">Master Patch Registry</a> is read-only and <b>under construction</b>. Over 50 specialist areas are identified: 20 with work already started in the repository, and 31 open frameworks seeking a lead. If your discipline or idea is not listed, please contact us.</p>
+      <p>To ask for access to a topic folder, email <a href="mailto:tally@oscail.app?subject=Specialist%20patch%20access">tally@oscail.app</a> with your name, ORCID and field.</p>
+      <p>Opt-in public contributor credits (name and ORCID) live on the public registry and in the release metadata (<code>CITATION.cff</code>).</p>
+    </div>
+    <div>
+      <h3>Verification, politely</h3>
+      <p>Editing and co-authorship are by invitation, to protect the group documents and to make sure credit is fair. We ask for:</p>
+      <ul class="v-points">
+        <li><b>No institution needed.</b> Independent researchers register as &ldquo;Independent Researcher&rdquo; with their city and country.</li>
+        <li><b>A recognisable email</b> linked to your name.</li>
+        <li><b>One valid, active ORCID iD.</b> Multiple ORCID iDs are not permitted.</li>
+        <li><b>A verifiable digital identity.</b></li>
+      </ul>
+      <h3>Your details</h3>
+      <p>We collect only what we need to verify vetted collaborators and send folder invites: your name, a name-linked email, one active ORCID iD, and your affiliation (or Independent Researcher with city and country). We never publish emails and keep no applicant database. Application emails are deleted after verification. You can ask to withdraw or have your details removed at any time at <a href="mailto:tally@oscail.app?subject=Remove%20my%20details">tally@oscail.app</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="v-sec" id="help">
+  <div class="v-in">
+    <div class="v-head v-centre"><h2>Ideas, translations and sharing.</h2></div>
+    <div class="v-cards" style="--cols:2">
+      <div class="v-cardx">
+        <div class="v-pic p-pic"><svg class="p-draw" viewBox="0 0 320 200" role="img" aria-label="One person passing the same small box to three other people."><g class="s n" stroke-dasharray="6 7"><path d="M118 96C160 60 190 50 222 50"/><path d="M122 106h104"/><path d="M118 116c42 36 72 46 104 46"/></g><circle class="s" cx="82" cy="82" r="17" fill="#ffffff"/><path class="s" fill="#d9c79e" d="M52 146a30 30 0 0 1 60 0z"/><g class="s"><circle cx="252" cy="34" r="10" fill="#ffffff"/><path fill="#e8eef5" d="M234 70a18 18 0 0 1 36 0z"/><circle cx="262" cy="92" r="10" fill="#ffffff"/><path fill="#dff3f8" d="M244 128a18 18 0 0 1 36 0z"/><circle cx="252" cy="150" r="10" fill="#ffffff"/><path fill="#e8eef5" d="M234 186a18 18 0 0 1 36 0z"/></g><g class="s" fill="#ffffff"><rect x="158" y="46" width="22" height="22" rx="5"/><rect x="166" y="95" width="22" height="22" rx="5"/><rect x="158" y="144" width="22" height="22" rx="5"/></g></svg></div>
+        <h3>Share it</h3>
+        <p>Show Tally or Gloss to a colleague, a student or your whole class.</p>
+        <a class="p-go" href="tally.html"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>The Tally page</a>
+      </div>
+      <div class="v-cardx">
+        <div class="v-pic p-pic"><svg class="p-draw" viewBox="0 0 320 200" role="img" aria-label="Three tiles: a tick for testing, a globe for translation, and angle brackets for code."><rect class="s" x="30" y="60" width="80" height="80" rx="8" fill="#ffffff"/><path class="s n" d="M52 102l14 14 24-30"/><rect class="s" x="120" y="60" width="80" height="80" rx="8" fill="#dff3f8"/><circle class="s" cx="160" cy="100" r="24" fill="#ffffff"/><path class="s n" d="M136 100h48M160 76c-14 14-14 34 0 48M160 76c14 14 14 34 0 48"/><rect class="s" x="210" y="60" width="80" height="80" rx="8" fill="#e8eef5"/><path class="s n" d="M238 86l-14 14 14 14M262 86l14 14-14 14M255 80l-10 40"/></svg></div>
+        <h3>Translate it</h3>
+        <p>Bring the programs into your own language, or suggest a feature you need.</p>
+        <a class="p-go" href="https://github.com/danielbradyis/tally"><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg>Open the project</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="v-sec p-cream" id="get">
+  <div class="v-in v-split v-even">
+    <div>
+      <h2>What contributors get.</h2>
+      <ul class="v-points">
+        <li><b>A part in free science.</b> You help remove barriers to good software worldwide.</li>
+        <li><b>Public recognition</b> on the Oscail contributor lists.</li>
+        <li><b>Co-authorship</b> on published Tally Patch papers, for meaningful contributions.</li>
+      </ul>
+    </div>
+    <div>
+      <p>Every way of helping counts, and the software stays free for everyone either way.</p>
+    </div>
+  </div>
+</section>
+
+<section class="v-sec p-glow" id="why">
+  <div class="v-in">
+    <div class="v-head">
+      <h2>Too much published research cannot be repeated.</h2>
+      <p>More than 70% of researchers in one survey had tried and failed to reproduce another scientist's experiments.</p>
+      <p class="v-src">Baker M. 1,500 scientists lift the lid on reproducibility. Nature 2016;533:452 to 454. <a href="https://doi.org/10.1038/533452a">doi 10.1038/533452a</a></p>
+    </div>
+    <div class="v-cards" style="--cols:3">
+      <div class="v-cardx">
+        <div class="v-pic p-white"><svg class="p-draw" viewBox="0 0 220 140" role="img" aria-label="Five results. Four are marked with a cross and only the fifth, p = .04, is kept."><g fill="#eef2f7" stroke="#94a3b8" stroke-width="1.500"><rect x="10" y="8" width="96" height="34" rx="8"/><rect x="114" y="8" width="96" height="34" rx="8"/><rect x="10" y="50" width="96" height="34" rx="8"/><rect x="114" y="50" width="96" height="34" rx="8"/></g><g font-size="15" text-anchor="middle" style="font-weight:500"><text x="48" y="30" style="fill:#64748b">p = .31</text><text x="152" y="30" style="fill:#64748b">p = .47</text><text x="48" y="72" style="fill:#64748b">p = .12</text><text x="152" y="72" style="fill:#64748b">p = .08</text></g><g stroke="#d1495b" stroke-width="2.500" stroke-linecap="round"><path d="M84 19l12 12M96 19l-12 12M188 19l12 12M200 19l-12 12M84 61l12 12M96 61l-12 12M188 61l12 12M200 61l-12 12"/></g><rect class="s" x="52" y="96" width="116" height="38" rx="8" fill="#d9c79e"/><text x="110" y="121" font-size="17" text-anchor="middle">p = .04</text></svg></div>
+        <h3>Trying until it works</h3>
+        <p>Run enough analyses and one will look convincing by chance.</p>
+      </div>
+      <div class="v-cardx">
+        <div class="v-pic p-white"><svg class="p-draw" viewBox="0 0 220 140" role="img" aria-label="Two classes of twelve pupils. 24 pupils is crossed out. 2 classes is ticked."><rect class="s" x="10" y="8" width="96" height="80" rx="8" fill="#e8eef5"/><rect class="s" x="114" y="8" width="96" height="80" rx="8" fill="#dff3f8"/><g fill="#0f172a"><circle cx="28" cy="28" r="5"/><circle cx="48" cy="28" r="5"/><circle cx="68" cy="28" r="5"/><circle cx="88" cy="28" r="5"/><circle cx="28" cy="48" r="5"/><circle cx="48" cy="48" r="5"/><circle cx="68" cy="48" r="5"/><circle cx="88" cy="48" r="5"/><circle cx="28" cy="68" r="5"/><circle cx="48" cy="68" r="5"/><circle cx="68" cy="68" r="5"/><circle cx="88" cy="68" r="5"/><circle cx="132" cy="28" r="5"/><circle cx="152" cy="28" r="5"/><circle cx="172" cy="28" r="5"/><circle cx="192" cy="28" r="5"/><circle cx="132" cy="48" r="5"/><circle cx="152" cy="48" r="5"/><circle cx="172" cy="48" r="5"/><circle cx="192" cy="48" r="5"/><circle cx="132" cy="68" r="5"/><circle cx="152" cy="68" r="5"/><circle cx="172" cy="68" r="5"/><circle cx="192" cy="68" r="5"/></g><text x="52" y="124" font-size="16" text-anchor="middle" style="fill:#64748b;font-weight:500">24 pupils</text><path d="M10 119h84" stroke="#d1495b" stroke-width="2" stroke-linecap="round"/><text x="150" y="124" font-size="16" text-anchor="middle">2 classes</text><path d="M194 118l6 7 12-17" fill="none" stroke="#009E73" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Counting the wrong unit</h3>
+        <p>The two classes are the units you compare, not the 24 pupils in them.</p>
+      </div>
+      <div class="v-cardx">
+        <div class="v-pic p-white"><svg class="p-draw" viewBox="0 0 220 140" role="img" aria-label="A written plan with one line crossed out and a new line written in by pen."><rect class="s" x="44" y="6" width="118" height="128" rx="8" fill="#ffffff"/><g stroke-width="8" stroke-linecap="round"><path stroke="#0f172a" d="M62 28h48"/><path stroke="#cbd5e1" d="M62 50h82"/><path stroke="#cbd5e1" d="M62 70h82"/><path stroke="#d9c79e" d="M62 92h60"/><path stroke="#cbd5e1" d="M62 114h44"/></g><path d="M54 70h98" stroke="#d1495b" stroke-width="2.500" stroke-linecap="round"/><path class="s" fill="#e8eef5" d="M134 88l44-44 12 12-44 44-16 4z"/></svg></div>
+        <h3>Changing the plan</h3>
+        <p>A design or analysis rewritten after the data arrive can be made to fit anything.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="v-sec" id="belief">
+  <div class="v-in v-split">
+    <div>
+      <h2>Good software should not depend on a budget.</h2>
+      <p>We believe laboratories, schools and clinics anywhere money is tight, in every region, deserve the same tools as the best funded.</p>
+    </div>
+    <div class="v-fig p-warmfig">
+      <svg class="p-draw" viewBox="0 0 660 320" role="img" aria-label="A laboratory, a school and a clinic standing side by side. Each carries the same sign: Free.">
+        <path class="s" fill="#dff3f8" d="M105 54h20M109 54v22l-19 38h50l-19-38V54"/>
+        <rect class="s" x="30" y="116" width="170" height="154" rx="8" fill="#e8eef5"/>
+        <path class="s" fill="#ffd9a8" d="M232 124l98-62 98 62z"/>
+        <circle class="s" cx="330" cy="100" r="11" fill="#ffffff"/>
+        <rect class="s" x="245" y="124" width="170" height="146" rx="8" fill="#f5f1e9"/>
+        <rect class="s" x="519" y="62" width="52" height="52" rx="8" fill="#ffffff"/>
+        <path d="M545 74v28M531 88h28" stroke="#009E73" stroke-width="8" stroke-linecap="round"/>
+        <rect class="s" x="460" y="116" width="170" height="154" rx="8" fill="#dff3f8"/>
+        <g class="s" fill="#ffffff">
+          <rect x="50" y="190" width="36" height="34" rx="5"/><rect x="144" y="190" width="36" height="34" rx="5"/><path d="M97 270v-50h36v50"/>
+          <rect x="265" y="190" width="36" height="34" rx="5"/><rect x="359" y="190" width="36" height="34" rx="5"/><path d="M312 270v-50h36v50"/>
+          <rect x="480" y="190" width="36" height="34" rx="5"/><rect x="574" y="190" width="36" height="34" rx="5"/><path d="M527 270v-50h36v50"/>
+        </g>
+        <g class="s" fill="#d9c79e"><rect x="75" y="138" width="80" height="34" rx="8"/><rect x="290" y="138" width="80" height="34" rx="8"/><rect x="505" y="138" width="80" height="34" rx="8"/></g>
+        <g class="p-free" font-size="18" text-anchor="middle"><text x="115" y="161">Free</text><text x="330" y="161">Free</text><text x="545" y="161">Free</text></g>
+        <path class="s n" d="M10 270h640"/>
+        <g class="p-lab" font-size="20" text-anchor="middle"><text x="115" y="304">Laboratory</text><text x="330" y="304">School</text><text x="545" y="304">Clinic</text></g>
+      </svg>
+      <div class="p-stampwrap"><span class="p-stamp">[ de-enshittified software ]</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="v-close p-close">
+  <div class="v-in">
+    <h2>Every Oscail Institute tool is free, MIT open source, and yours forever.</h2>
+    <a class="v-btn" href="https://ko-fi.com/oscailoffice"><svg class="ic" aria-hidden="true"><use href="#i-cup"/></svg>Buy us a coffee</a>
+  </div>
+</section>
+
+</main>
+
+<!-- The footer, shared by every page, then the shared script (top bar, menus). A page's own <script> goes after the footer marker. -->
+<footer>
+  <div class="in">
+    <div class="cols">
+      <div><span class="brandrow"><img src="img/oscail-mark.svg" width="30" height="30" alt=""><span class="bn">Oscail <small>Institute</small></span></span><span>A vibe coding institute. Today's Technology Transforming Tomorrow.</span></div>
+      <div><b>Software</b><a href="software.html">All software</a><a href="tally.html">Tally</a><a href="gloss.html">Gloss</a><a href="download.html">Download</a></div>
+      <div><b>Verification</b><a href="verified.html">How Tally is verified</a><a href="verified.html#sources">Sources</a></div>
+      <div><b>Institute</b><a href="about.html">About and mission</a><a href="support.html">Contribute</a><a href="construction-site.html">Construction site</a><a href="https://github.com/danielbradyis/tally">Source code</a><a href="mailto:tally@oscail.app">tally@oscail.app</a></div>
+    </div>
+    <div class="base"><span>MIT licence. Online features send data only with your consent.</span><span>Copyright (c) 2026 Daniel Brady</span></div>
+  </div>
+</footer>
+<script src="site.js"></script>
+
+</body>
+</html>
