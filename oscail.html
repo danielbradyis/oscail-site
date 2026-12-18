@@ -4,8 +4,8 @@
 <!-- Shared head: meta, favicon, fonts, the shared stylesheet. The page's own <style> goes after the head marker. -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Oscail Institute builds free, offline software from the ground up for real work. No accounts, no subscriptions, and your files stay on your own computer.">
-<title>Oscail Institute: free software built to keep</title>
+<meta name="description" content="Oscail Institute is an independent open-source software institute building free, offline tools from the ground up around real human needs.">
+<title>Oscail Institute: independent open-source software</title>
 <link rel="icon" href="img/oscail-favicon.svg">
 <!-- MIT License, Copyright (c) 2026 Daniel Brady.
      Fonts: Lexend and Courier Prime (tagline) are bundled in fonts/ (SIL Open Font License); no font host is contacted. -->
@@ -16,40 +16,364 @@
 <link rel="stylesheet" href="inst.css">
 
 <style>
-.p-hero { text-align: center; }
-.p-hero .v-in { max-width: 1120px; padding-block: 68px 56px; }
-.p-eyebrow { display: inline-flex; align-items: center; gap: 12px; font-size: clamp(18px, 1.8vw, 22px); font-weight: 600; letter-spacing: .01em; color: #ffffff; }
-.p-eyebrow img { width: 48px; height: 48px; flex: none; }
-.p-hero h1 { margin: 16px auto 0; max-width: 14ch; font-size: clamp(42px, 6.2vw, 76px); line-height: 1.03; }
-.p-tagline { margin: 20px auto 0; max-width: 34ch; font-size: clamp(20px, 2.3vw, 28px); font-weight: 500; letter-spacing: -.015em; color: #dbe7ff; line-height: 1.3; }
-.p-lead { margin: 18px auto 0; max-width: 54ch; font-size: clamp(17px, 1.45vw, 20px); line-height: 1.55; color: #b7ccfa; font-weight: 300; }
-.p-hero .v-actions { justify-content: center; margin-top: 30px; }
+/* Editorial institute layout for the homepage: calm, architectural, non-marketing */
+body.t-oscail { background: #ffffff; }
+.nav { background: rgba(6, 13, 42, .98); border-bottom-color: rgba(160, 195, 255, .14); }
 
-/* Flagship software showcase right at the top */
-.p-showcase { padding-top: 48px; }
-.p-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
-.p-sw { padding: 26px; gap: 12px; }
-.p-sw .pic { aspect-ratio: 16/10; border-radius: 14px; }
-.p-sw .acts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 12px; }
-.p-sw .acts .v-btn { min-height: 46px; font-size: 16px; padding: 0 20px; }
-.p-sw .acts .v-btn .ic { width: 18px; height: 18px; }
-.p-state { display: inline-block; align-self: flex-start; padding: 3px 12px; border-radius: 999px; background: var(--band2); color: var(--acc); font-size: 14px; font-weight: 500; }
-.p-lit { animation: p-lit 3.6s ease-in-out infinite; }
-@keyframes p-lit { 50% { opacity: .35; } }
-@media (max-width: 900px) {
-  .p-pair { grid-template-columns: 1fr; }
+/* ---------- Hero: asymmetric institute-first split on solid deep navy ---------- */
+.ed-hero {
+  background: #060d2a;
+  color: #ffffff;
+  border-bottom: 1px solid rgba(160, 195, 255, .14);
+  overflow-x: clip;
+}
+.ed-hero-in {
+  max-width: 1240px;
+  margin-inline: auto;
+  padding: clamp(48px, 6vw, 84px) max(24px, env(safe-area-inset-left, 0px)) clamp(52px, 6.5vw, 88px);
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: center;
+}
+.ed-id {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  color: #dbe7ff;
+  font-size: 17px;
+  font-weight: 500;
+  letter-spacing: .01em;
+}
+.ed-id img {
+  width: 44px;
+  height: 44px;
+  flex: none;
+}
+.ed-hero h1 {
+  margin-top: 24px;
+  font-size: clamp(36px, 4.3vw, 58px);
+  font-weight: 500;
+  line-height: 1.07;
+  letter-spacing: -.03em;
+  color: #ffffff;
+  max-width: 15ch;
+}
+.ed-lead {
+  margin-top: 22px;
+  font-size: clamp(17.5px, 1.4vw, 20px);
+  line-height: 1.58;
+  font-weight: 300;
+  color: #bfd1f7;
+  max-width: 46ch;
+}
+.ed-actions {
+  margin-top: 34px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 28px;
+}
+.ed-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 48px;
+  padding: 0 22px;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #060d2a;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background .18s ease, transform .18s ease;
+}
+.ed-primary:hover { background: #e8f0ff; transform: translateY(-1px); }
+.ed-primary .ic { width: 18px; height: 18px; }
+.ed-link-dark {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #dbe7ff;
+  text-decoration: underline;
+  text-decoration-color: rgba(219, 231, 255, .4);
+  text-underline-offset: 6px;
+  text-decoration-thickness: 1px;
+  transition: color .18s ease, text-decoration-color .18s ease;
+}
+.ed-link-dark:hover { color: #ffffff; text-decoration-color: #ffffff; }
+.ed-link-dark .ic { width: 16px; height: 16px; }
+
+.ed-art {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.ed-art img {
+  display: block;
+  width: 100%;
+  max-width: 590px;
+  height: auto;
+  -webkit-mask-image: radial-gradient(ellipse 88% 86% at 50% 50%, #000 72%, transparent 100%);
+  mask-image: radial-gradient(ellipse 88% 86% at 50% 50%, #000 72%, transparent 100%);
+}
+.ed-art figcaption {
+  margin-top: 10px;
+  font-family: "Courier Prime", ui-monospace, monospace;
+  font-size: 12.5px;
+  letter-spacing: .04em;
+  color: #87a2d9;
+  text-align: center;
+}
+
+/* ---------- Shared editorial bands ---------- */
+.ed-sec {
+  padding-block: clamp(68px, 7.5vw, 108px);
+  background: #ffffff;
+  color: #2b3440;
+}
+.ed-sec.ed-tint {
+  background: #f6f8fc;
+  border-top: 1px solid #e1e8f5;
+  border-bottom: 1px solid #e1e8f5;
+}
+.ed-in {
+  max-width: 1240px;
+  margin-inline: auto;
+  padding-inline: max(24px, env(safe-area-inset-left, 0px));
+}
+.ed-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px 24px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #dbe4f3;
+}
+.ed-head h2 {
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -.03em;
+  color: #0a1648;
+}
+.ed-head p {
+  font-size: 16.5px;
+  color: #536277;
+  font-weight: 300;
+}
+.ed-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #1f4fd6;
+  text-decoration: underline;
+  text-decoration-color: rgba(31, 79, 214, .35);
+  text-underline-offset: 5px;
+  text-decoration-thickness: 1.25px;
+  transition: color .18s ease, text-decoration-color .18s ease;
+}
+.ed-link:hover { color: #0a1648; text-decoration-color: #0a1648; }
+.ed-link .ic { width: 17px; height: 17px; }
+
+/* ---------- Band 1: Three architectural principles ---------- */
+.ed-prin {
+  margin-top: 38px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+}
+.ed-prin-item {
+  padding-inline: 34px;
+  border-left: 1px solid #dbe4f3;
+}
+.ed-prin-item:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+.ed-prin-item:last-child {
+  padding-right: 0;
+}
+.ed-num {
+  display: block;
+  font-family: "Courier Prime", ui-monospace, monospace;
+  font-size: 14px;
+  font-weight: 700;
+  color: #2a62ff;
+  letter-spacing: .04em;
+}
+.ed-prin-item h3 {
+  margin-top: 12px;
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -.02em;
+  color: #0a1648;
+}
+.ed-prin-item p {
+  margin-top: 10px;
+  font-size: 16.5px;
+  line-height: 1.58;
+  font-weight: 300;
+  color: #364354;
+}
+
+/* ---------- Band 2: Editorial release index ---------- */
+.ed-list {
+  list-style: none;
+}
+.ed-row {
+  display: grid;
+  grid-template-columns: minmax(0, 260px) minmax(0, 1fr) auto;
+  gap: 20px 44px;
+  align-items: start;
+  padding-block: 34px;
+  border-bottom: 1px solid #dbe4f3;
+}
+.ed-row:last-child { border-bottom: 0; padding-bottom: 4px; }
+.ed-prog-id {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+.ed-prog-id img, .ed-prog-id .ed-ico {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  flex: none;
+}
+.ed-prog-id .ed-ico {
+  display: grid;
+  place-items: center;
+  background: #ffffff;
+  border: 1px solid #cfdcf7;
+  color: #0a1648;
+}
+.ed-prog-id h3 {
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -.025em;
+  line-height: 1.15;
+  color: #0a1648;
+}
+.ed-meta {
+  display: block;
+  margin-top: 5px;
+  font-family: "Courier Prime", ui-monospace, monospace;
+  font-size: 13px;
+  color: #4f617a;
+}
+.ed-desc {
+  font-size: 17px;
+  line-height: 1.58;
+  font-weight: 300;
+  color: #2f3b4c;
+  max-width: 54ch;
+}
+.ed-row-acts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  align-items: center;
+  justify-content: flex-end;
+  padding-top: 4px;
+}
+.ed-dl {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 38px;
+  padding: 0 15px;
+  border-radius: 8px;
+  border: 1px solid #0a1648;
+  background: #0a1648;
+  color: #ffffff;
+  font-size: 14.5px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background .18s ease, border-color .18s ease;
+}
+.ed-dl:hover { background: #1f4fd6; border-color: #1f4fd6; }
+.ed-dl .ic { width: 15px; height: 15px; }
+
+/* ---------- Band 3: Independent & open (2-column architectural split) ---------- */
+.ed-two {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+}
+.ed-col {
+  padding-right: 48px;
+}
+.ed-col + .ed-col {
+  padding-right: 0;
+  padding-left: 48px;
+  border-left: 1px solid #dbe4f3;
+}
+.ed-col h2 {
+  font-size: clamp(24px, 2.4vw, 32px);
+  font-weight: 500;
+  line-height: 1.16;
+  letter-spacing: -.025em;
+  color: #0a1648;
+}
+.ed-col p {
+  margin-top: 14px;
+  font-size: 17px;
+  line-height: 1.58;
+  font-weight: 300;
+  color: #364354;
+  max-width: 44ch;
+}
+.ed-col .ed-link { margin-top: 22px; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 960px) {
+  .ed-hero-in {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .ed-hero h1 { max-width: 18ch; }
+  .ed-art img { max-width: 480px; }
+  .ed-prin {
+    grid-template-columns: 1fr;
+    margin-top: 12px;
+  }
+  .ed-prin-item {
+    padding: 24px 0;
+    border-left: 0;
+    border-bottom: 1px solid #dbe4f3;
+  }
+  .ed-prin-item:last-child { border-bottom: 0; padding-bottom: 0; }
+  .ed-row {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .ed-row-acts { justify-content: flex-start; padding-top: 0; }
+  .ed-two { grid-template-columns: 1fr; }
+  .ed-col { padding: 0 0 32px; }
+  .ed-col + .ed-col {
+    padding: 32px 0 0;
+    border-left: 0;
+    border-top: 1px solid #dbe4f3;
+  }
 }
 @media (max-width: 620px) {
-  .p-hero .v-in { padding-block: 44px 44px; }
-  .p-showcase { padding-top: 32px; }
+  .ed-hero-in { padding-block: 36px 44px; }
+  .ed-hero h1 { font-size: clamp(30px, 8.6vw, 40px); }
+  .ed-actions { gap: 14px 20px; }
 }
-@media (prefers-reduced-motion: reduce) { .p-lit { animation: none; } }
 </style>
 </head>
 <body class="t-oscail">
 <!-- The one top bar, on every page. Wordmark left; Software (with a menu), Verification, About and Contribute in the middle; Support and Download right.
      The current-page markers become aria-current="page" on that page's own link. On phones the links, with Support, open from the menu button. -->
-<a class="skip" href="#programs">Skip to content</a>
+<a class="skip" href="#main-content">Skip to content</a>
 <!-- Icon sprite: every <use href="#..."> in the site points at a symbol here. Add new icons here, one <symbol> each. -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs><clipPath id="tl-c"><rect width="64" height="64" rx="14"/></clipPath><linearGradient id="tl-n" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12247c"/><stop offset="1" stop-color="#2a62ff"/></linearGradient><radialGradient id="tl-r" cx=".5" cy=".75" r=".6"><stop offset="0" stop-color="#a9c4ff"/><stop offset=".6" stop-color="#5b8dff" stop-opacity=".6"/><stop offset="1" stop-color="#5b8dff" stop-opacity="0"/></radialGradient><filter id="tl-b" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2"/></filter></defs>
@@ -113,157 +437,136 @@
       <a href="contribute.html">Contribute</a>
       <a class="only-m" href="support.html">Support</a>
     </nav>
-    <div class="acts"><a class="btn sup" href="support.html">Support</a><a class="btn dl" href="#programs">Download</a></div>
+    <div class="acts"><a class="btn sup" href="support.html">Support</a><a class="btn dl" href="#releases">Download</a></div>
     <button class="menu" type="button" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
   </div>
 </header>
 
 
-<main id="top">
+<main id="main-content">
 
-<section class="v-hero p-hero">
-  <div class="v-in">
-    <div class="p-eyebrow"><img src="img/oscail-logo-dark.svg" width="48" height="48" alt=""><span>Oscail Institute</span></div>
-    <h1>Download once. <em>Own forever.</em></h1>
-    <p class="p-tagline">Today's Technology Transforming Tomorrow.</p>
-    <p class="p-lead">Free software built from the ground up for real work. Everything runs offline on your own computer, with no accounts, no subscriptions and no tracking.</p>
-    <div class="v-actions">
-      <a class="v-btn" href="#programs">Get the software<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      <a class="v-btn v-line" href="about.html">About the Institute</a>
+<section class="ed-hero">
+  <div class="ed-hero-in">
+    <div>
+      <div class="ed-id">
+        <img src="img/oscail-logo-dark.svg" width="44" height="44" alt="">
+        <span>Oscail Institute</span>
+      </div>
+      <h1>Today's Technology Transforming Tomorrow.</h1>
+      <p class="ed-lead">An independent open-source software institute. We build free, offline tools from the ground up around real human needs, verified with automated tests and shared openly forever.</p>
+      <div class="ed-actions">
+        <a class="ed-primary" href="#releases">Explore software<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="ed-link-dark" href="about.html">About the institute</a>
+        <a class="ed-link-dark" href="verified.html">How we verify</a>
+      </div>
     </div>
+    <figure class="ed-art">
+      <img src="img/oscail-hero.jpg" width="1152" height="864" fetchpriority="high" alt="Geometric scientific figure of concentric measurement rings, radial arcs and four warm amber focal points on deep midnight navy.">
+      <figcaption>Independent &middot; Offline-first &middot; MIT licence</figcaption>
+    </figure>
   </div>
 </section>
 
-<section class="v-sec p-showcase" id="programs">
-  <div class="v-in">
-    <div class="p-pair">
-      <div class="i-prog p-sw">
-        <div class="pic"><svg viewBox="0 0 480 300" role="img" aria-label="Tally rules out the tests that do not fit an experiment with three groups and marks Welch's ANOVA as the best fit. Below, a plot of the three groups with invented data, every value as a dot with the mean as a line." font-family="Lexend,sans-serif">
-  <rect width="480" height="300" fill="#ffffff"/>
-  <g fill="#ffffff" stroke="#e3ddd0" stroke-width="1.5"><rect x="24" y="20" width="112" height="38" rx="8"/><rect x="148" y="20" width="134" height="38" rx="8"/><rect x="294" y="20" width="162" height="38" rx="8"/></g>
-  <g fill="#8a8f99" text-anchor="middle" font-size="17" text-decoration="line-through"><text x="80" y="45">t-test</text><text x="215" y="45">Paired t</text><text x="375" y="45">Chi-square</text></g>
-  <rect x="24" y="68" width="432" height="44" rx="8" fill="#2a5b8c"/>
-  <text x="44" y="96" fill="#ffffff" font-weight="600" font-size="19">Best fit: Welch's ANOVA</text>
-  <path d="M58 132v118h398" fill="none" stroke="#1b2433" stroke-width="2" stroke-linecap="round"/>
-  <g fill="#0072B2" stroke="#ffffff" stroke-width="1.2"><circle cx="122" cy="156" r="6"/><circle cx="136" cy="168" r="6"/><circle cx="110" cy="172" r="6"/><circle cx="128" cy="144" r="6"/><circle cx="118" cy="186" r="6"/></g>
-  <g fill="#E69F00" stroke="#ffffff" stroke-width="1.2"><circle cx="250" cy="174" r="6"/><circle cx="264" cy="186" r="6"/><circle cx="238" cy="164" r="6"/><circle cx="258" cy="158" r="6"/><circle cx="246" cy="198" r="6"/></g>
-  <g fill="#CC79A7" stroke="#ffffff" stroke-width="1.2"><circle cx="380" cy="208" r="6"/><circle cx="394" cy="218" r="6"/><circle cx="368" cy="224" r="6"/><circle cx="388" cy="198" r="6"/><circle cx="376" cy="232" r="6"/></g>
-  <g stroke="#1b2433" stroke-width="3"><path d="M96 168h50M224 176h50M354 214h50"/></g>
-  <g fill="#1b2433" text-anchor="middle" font-size="15"><text x="122" y="274">Control</text><text x="250" y="274">Low dose</text><text x="380" y="274">High dose</text></g>
-</svg>
-</div>
-        <div class="nm"><img src="logos/tally.svg" width="44" height="44" alt=""><h3>Tally</h3></div>
-        <span class="p-state">Public Beta, v1.0-beta</span>
-        <p>You do not have to pick the statistical test. Describe your experiment and data, and Tally rules out what does not fit, runs the analysis and writes it up.</p>
-        <div class="acts">
-          <a class="v-btn" href="https://github.com/danielbradyis/tally/releases/download/v1.0-beta/Tally_1.0.0-beta.1_x64-setup.exe"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Download Tally</a>
-          <a class="v-btn v-line" href="tally.html">Explore Tally<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        </div>
+<section class="ed-sec">
+  <div class="ed-in">
+    <div class="ed-head">
+      <h2>How Oscail works</h2>
+      <a class="ed-link" href="about.html">Read our mission<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="ed-prin">
+      <div class="ed-prin-item">
+        <span class="ed-num">01</span>
+        <h3>No clones</h3>
+        <p>Every tool starts from a real gap in daily work rather than copying paid software. We build from the ground up around what people actually need to get done.</p>
       </div>
-      <div class="i-prog p-sw">
-        <div class="pic"><img src="img/gloss-reading.png" width="1600" height="1000" fetchpriority="high" alt="Gloss showing a paper about seedling growth, with sentences highlighted in yellow and green and a notes panel beside the page."></div>
-        <div class="nm"><img src="img/gloss-logo.svg" width="44" height="44" alt=""><h3>Gloss</h3></div>
-        <span class="p-state">v1.0.0, available now</span>
-        <p>Read, highlight, gather notes across PDFs and permanently redact sensitive pages. No installer, pen-drive ready, works completely offline in 38 languages.</p>
-        <div class="acts">
-          <a class="v-btn" href="gloss.html#download"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Download Gloss</a>
-          <a class="v-btn v-line" href="gloss.html">Explore Gloss<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        </div>
+      <div class="ed-prin-item">
+        <span class="ed-num">02</span>
+        <h3>Verified by tests</h3>
+        <p>Statistical methods are checked against R, SciPy, statsmodels and mpmath across more than 16,600 automated test cases, with the checks published openly.</p>
+      </div>
+      <div class="ed-prin-item">
+        <span class="ed-num">03</span>
+        <h3>Yours on your machine</h3>
+        <p>Every program runs offline on your own computer with no accounts, no subscriptions and no data collection. Online features only run if you choose to use them.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="v-sec v-band">
-  <div class="v-in v-split">
-    <div>
-      <h2>A no-clones zone. Every program fills a real gap.</h2>
-      <p>We do not copy paid software. Every Oscail program starts from a real need people face in their work, built cleanly from the ground up and checked with thousands of automated tests.</p>
-      <p>Every statistical calculation in Tally is verified against R and SciPy. Every file you open stays on your own computer.</p>
-      <a class="i-link" href="about.html">Read our mission<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+<section class="ed-sec ed-tint" id="releases">
+  <div class="ed-in">
+    <div class="ed-head">
+      <h2>Current releases</h2>
+      <a class="ed-link" href="software.html">All software<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
-    <svg class="v-scene" viewBox="0 20 720 350" role="img" aria-label="Seven identical grey program windows in two rows, and one window that is different: brightly lit, with its own shape inside.">
-      <defs>
-        <g id="p-win">
-          <rect width="150" height="120" rx="8" fill="#efebe2" stroke="#b9b2a2" stroke-width="2.5"/>
-          <path d="M0 26h150" stroke="#b9b2a2" stroke-width="2.5"/>
-          <circle cx="16" cy="13" r="4" fill="#b9b2a2"/><circle cx="30" cy="13" r="4" fill="#b9b2a2"/>
-          <g stroke="#d3ccbc" stroke-width="6" stroke-linecap="round"><path d="M20 50h110M20 70h110M20 90h70"/></g>
-        </g>
-      </defs>
-      <use href="#p-win" x="24" y="40"/><use href="#p-win" x="198" y="40"/><use href="#p-win" x="372" y="40"/><use href="#p-win" x="546" y="40"/>
-      <use href="#p-win" x="24" y="230"/><use href="#p-win" x="198" y="230"/><use href="#p-win" x="546" y="230"/>
-      <g class="p-lit" stroke="#2a62ff" stroke-width="5" stroke-linecap="round">
-        <path d="M447 196v-22M381 208l-14-16M513 208l14-16M356 262h-20M538 262h20"/>
-      </g>
-      <g transform="translate(362 212)">
-        <rect width="170" height="136" rx="8" fill="#ffffff" stroke="#1b2433" stroke-width="2.5"/>
-        <path d="M0 28h170" stroke="#1b2433" stroke-width="2.5"/>
-        <rect x="1.25" y="1.25" width="167.5" height="26" rx="7" fill="#2a62ff"/>
-        <path d="M0 28h170" stroke="#1b2433" stroke-width="2.5"/>
-        <rect width="170" height="136" rx="8" fill="none" stroke="#1b2433" stroke-width="2.5"/>
-        <circle cx="17" cy="14" r="4" fill="#ffffff"/><circle cx="32" cy="14" r="4" fill="#ffffff"/>
-        <circle cx="52" cy="82" r="26" fill="#e8eef5" stroke="#1b2433" stroke-width="2.5"/>
-        <path d="M40 82l9 9 16-19" fill="none" stroke="#1b2433" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-        <g stroke="#1b2433" stroke-width="6" stroke-linecap="round"><path d="M96 66h54M96 86h54M96 106h30"/></g>
-      </g>
-    </svg>
+    <ul class="ed-list">
+      <li class="ed-row">
+        <div class="ed-prog-id">
+          <img src="img/gloss-logo.svg" width="44" height="44" alt="">
+          <div>
+            <h3>Gloss</h3>
+            <span class="ed-meta">v1.0.0 &middot; Available now</span>
+          </div>
+        </div>
+        <p class="ed-desc">Offline PDF reader, multi-document note-taker and permanent redactor. Portable with no installer required, pen-drive ready, and translated into 38 languages.</p>
+        <div class="ed-row-acts">
+          <a class="ed-dl" href="gloss.html#download"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Download</a>
+          <a class="ed-link" href="gloss.html">About Gloss</a>
+          <a class="ed-link" href="https://github.com/danielbradyis/Gloss">GitHub</a>
+        </div>
+      </li>
+      <li class="ed-row">
+        <div class="ed-prog-id">
+          <img src="logos/tally.svg" width="44" height="44" alt="">
+          <div>
+            <h3>Tally</h3>
+            <span class="ed-meta">v1.0-beta &middot; Public Beta</span>
+          </div>
+        </div>
+        <p class="ed-desc">Experimental design, statistical analysis and reporting. Describe your experiment and data in plain words instead of hunting for a test; more than 220 methods verified against R and SciPy.</p>
+        <div class="ed-row-acts">
+          <a class="ed-dl" href="https://github.com/danielbradyis/tally/releases/download/v1.0-beta/Tally_1.0.0-beta.1_x64-setup.exe"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Download</a>
+          <a class="ed-link" href="tally.html">About Tally</a>
+          <a class="ed-link" href="https://github.com/danielbradyis/tally">GitHub</a>
+        </div>
+      </li>
+      <li class="ed-row">
+        <div class="ed-prog-id">
+          <span class="ed-ico" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/>
+              <rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/>
+              <rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/>
+              <path d="M13.5 17.25h7.5M17.25 13.5v7.5"/>
+            </svg>
+          </span>
+          <div>
+            <h3>Building blocks</h3>
+            <span class="ed-meta">MIT &middot; Construction site</span>
+          </div>
+        </div>
+        <p class="ed-desc">Standalone open modular pieces behind our software, including the randomiser, layout grid, save format, theme and icon set, published so anyone can inspect or reuse them.</p>
+        <div class="ed-row-acts">
+          <a class="ed-link" href="construction-site.html">Construction site<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </li>
+    </ul>
   </div>
 </section>
 
-<section class="v-sec">
-  <div class="v-in v-split v-flip v-even">
-    <div>
-      <h2>Research you can repeat.<br>Software you keep.</h2>
-      <p>Plan a study before collecting data, seal the plan on your own machine, and verify every result with automated reference checks.</p>
-      <a class="i-link" href="verified.html">How Tally is verified<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    </div>
-    <svg class="v-scene" viewBox="0 30 720 260" role="img" aria-label="Two drawings side by side. On the left, a study and its repeat show the same result, joined by an arrow and a tick. On the right, a laptop with a key on its screen.">
-      <g font-family="Lexend,sans-serif" font-weight="600" font-size="28" text-anchor="middle" fill="#1b2433">
-        <g stroke="#1b2433" stroke-width="2.5" stroke-linejoin="round">
-          <rect x="14" y="60" width="160" height="210" rx="8" fill="#ffffff"/>
-          <rect x="226" y="60" width="160" height="210" rx="8" fill="#e8eef5"/>
-        </g>
-        <g id="p-plot">
-          <path d="M40 150v90h110" fill="none" stroke="#1b2433" stroke-width="2.5" stroke-linecap="round"/>
-          <g fill="#0072B2"><circle cx="66" cy="216" r="7"/><circle cx="78" cy="200" r="7"/><circle cx="60" cy="196" r="7"/></g>
-          <g fill="#E69F00"><circle cx="118" cy="174" r="7"/><circle cx="132" cy="160" r="7"/><circle cx="112" cy="156" r="7"/></g>
-        </g>
-        <use href="#p-plot" x="212"/>
-        <text x="94" y="106">Study</text><text x="306" y="106">Repeat</text>
-        <path d="M184 165h30m-10-9l10 9-10 9" fill="none" stroke="#1b2433" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="386" cy="60" r="24" fill="#009E73" stroke="#1b2433" stroke-width="2.5"/>
-        <path d="M375 60l8 8 15-17" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M436 44v240" stroke="#b9b2a2" stroke-width="2.5" stroke-dasharray="7 6" stroke-linecap="round"/>
-        <g stroke="#1b2433" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
-          <rect x="482" y="76" width="200" height="140" rx="8" fill="#ffffff"/>
-          <path d="M460 216h244l-14 30H474z" fill="#efebe2"/>
-          <path d="M556 146h76v20m-22-20v14" fill="none" stroke-width="7"/>
-          <circle cx="540" cy="146" r="22" fill="#2a62ff"/><circle cx="540" cy="146" r="7" fill="#ffffff"/>
-        </g>
-      </g>
-    </svg>
-  </div>
-</section>
-
-<section class="v-sec v-plan p-site">
-  <div class="v-in v-split v-even">
-    <div>
-      <h2>Open building blocks.</h2>
-      <p>As a vibe coding institute, we publish the modular pieces behind our programs openly so anyone can inspect them or drop them into new tools.</p>
-      <a class="i-link" href="construction-site.html">Visit the construction site<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    </div>
-    <div class="i-chiprow" aria-label="Building blocks available today"><span>Layout grid</span><span>Randomiser</span><span>Save format</span><span>Icons</span><span>Theme</span></div>
-  </div>
-</section>
-
-<section class="v-close">
-  <div class="v-in">
-    <h2>Keep Oscail free and independent.</h2>
-    <p>Fund development directly on Ko-fi, or help translate, test and design the programs.</p>
-    <div class="v-actions" style="justify-content:center">
-      <a class="v-btn" href="support.html"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>Support Oscail</a>
-      <a class="v-btn v-line" href="contribute.html">Contribute</a>
+<section class="ed-sec">
+  <div class="ed-in">
+    <div class="ed-two">
+      <div class="ed-col">
+        <h2>Contribute to the work</h2>
+        <p>Help translate Gloss or Tally into your language, co-develop a specialist Tally Patch with ORCID and CRediT authorship, test beta releases, or improve interface and figure design.</p>
+        <a class="ed-link" href="contribute.html">View open jobs and files<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="ed-col">
+        <h2>Support independence</h2>
+        <p>Oscail Institute is independent and free of investor or advertising pressure. Contributions cover Windows and macOS code-signing certificates and keep every release free forever.</p>
+        <a class="ed-link" href="support.html">Support Oscail Institute<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
     </div>
   </div>
 </section>
@@ -274,7 +577,7 @@
 <footer>
   <div class="in">
     <div class="cols">
-      <div><span class="brandrow"><img src="img/oscail-logo.svg" width="32" height="32" alt=""><span class="bn">Oscail <small>Institute</small></span></span><span>A vibe coding institute. Today's Technology Transforming Tomorrow.</span></div>
+      <div><span class="brandrow"><img src="img/oscail-logo.svg" width="32" height="32" alt=""><span class="bn">Oscail <small>Institute</small></span></span><span>An independent open-source software institute. Today's Technology Transforming Tomorrow.</span></div>
       <div><b>Software</b><a href="software.html">All software</a><a href="tally.html">Tally</a><a href="gloss.html">Gloss</a><a href="download.html">Download Tally</a><a href="gloss.html#download">Download Gloss</a></div>
       <div><b>Verification</b><a href="verified.html">How Tally is verified</a><a href="verified.html#sources">Sources</a></div>
       <div><b>Institute</b><a href="about.html">About and mission</a><a href="support.html">Support</a><a href="contribute.html">Contribute</a><a href="construction-site.html">Construction site</a><a href="https://github.com/danielbradyis/tally">Tally on GitHub</a><a href="https://github.com/danielbradyis/Gloss">Gloss on GitHub</a><a href="mailto:tally@oscail.app">tally@oscail.app</a><a href="mailto:gloss@oscail.app">gloss@oscail.app</a></div>
