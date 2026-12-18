@@ -4,9 +4,9 @@
 <!-- Shared head: meta, favicon, fonts, the shared stylesheet. The page's own <style> goes after the head marker. -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Redirecting to the Oscail Institute contribute and support page.">
+<meta name="description" content="Contribute to Oscail Institute: translate Gloss or Tally, test Tally Public Beta, co-develop a specialist Tally Patch, or improve design and UI/UX.">
 <title>Contribute to Oscail Institute</title>
-<link rel="icon" href="img/oscail-mark.svg">
+<link rel="icon" href="logos/tally.svg">
 <!-- MIT License, Copyright (c) 2026 Daniel Brady.
      Fonts: Lexend and Courier Prime (tagline) are bundled in fonts/ (SIL Open Font License); no font host is contacted. -->
 <link rel="preload" href="fonts/lexend-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
@@ -15,12 +15,37 @@
 <link rel="stylesheet" href="v7.css">
 <link rel="stylesheet" href="inst.css">
 
-<meta http-equiv="refresh" content="0; url=support.html">
+<style>
+.p-lead { max-width: 38em; }
+.p-jwrap { overflow-x: auto; border: 1.5px solid var(--edge); border-radius: 16px; background: #ffffff; box-shadow: 0 18px 40px -28px rgba(10, 22, 72, .25); }
+.p-jtable { width: 100%; border-collapse: collapse; font-size: 15.5px; line-height: 1.48; color: var(--v-text); text-align: left; }
+.p-jtable th, .p-jtable td { padding: 15px 18px; border-bottom: 1px solid var(--v-line); vertical-align: top; }
+.p-jtable thead th { background: var(--paper); color: var(--head); font-size: 13.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; border-bottom: 2px solid var(--edge); }
+.p-jtable tr.p-grp th { background: var(--band2); color: var(--head); font-size: 15px; font-weight: 700; letter-spacing: -.01em; text-transform: none; padding: 11px 18px; border-top: 1px solid var(--edge); border-bottom: 1px solid var(--edge); }
+.p-jtable tbody tr:last-child td { border-bottom: 0; }
+.p-jtitle { font-weight: 600; color: var(--head); min-width: 210px; }
+.p-jacts { display: flex; flex-direction: column; gap: 6px; min-width: 240px; }
+.p-jacts a { color: var(--acc); font-weight: 600; text-underline-offset: 4px; }
+.p-mailbar { margin-top: 22px; padding: 16px 20px; border-radius: 14px; background: #ffffff; border: 1.5px solid var(--edge); font-size: 15.5px; line-height: 1.5; color: var(--v-text); text-align: center; }
+.p-mailbar a { color: var(--acc); font-weight: 600; }
+.p-go { margin-top: 12px; display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: var(--acc); text-underline-offset: 4px; overflow-wrap: anywhere; }
+.p-go svg { width: 18px; height: 18px; flex: none; }
+.p-acts-row { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 14px; }
+.p-cardbox { background: #ffffff; border: 1.5px solid var(--edge); border-radius: 18px; padding: 26px; }
+@media (max-width: 780px) {
+  .p-jtable thead { display: none; }
+  .p-jtable, .p-jtable tbody, .p-jtable tr, .p-jtable td, .p-jtable th { display: block; width: 100%; }
+  .p-jtable tr:not(.p-grp) { padding: 14px 16px; border-bottom: 1px solid var(--v-line); }
+  .p-jtable td { border: 0; padding: 4px 0; min-width: 0; }
+  .p-jtitle { font-size: 17px; }
+  .p-jacts { margin-top: 6px; }
+}
+</style>
 </head>
 <body class="t-oscail">
-<!-- The one top bar, on every page. Wordmark left; Software (with a menu), Verification and About in the middle; Contribute and Download right.
-     The current-page markers become aria-current="page" on that page's own link. On phones the links, with Contribute, open from the menu button. -->
-<a class="skip" href="#top">Skip to content</a>
+<!-- The one top bar, on every page. Wordmark left; Software (with a menu), Verification, About and Contribute in the middle; Support and Download right.
+     The current-page markers become aria-current="page" on that page's own link. On phones the links, with Support, open from the menu button. -->
+<a class="skip" href="#jobs">Skip to content</a>
 <!-- Icon sprite: every <use href="#..."> in the site points at a symbol here. Add new icons here, one <symbol> each. -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs><clipPath id="tl-c"><rect width="64" height="64" rx="14"/></clipPath><linearGradient id="tl-n" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12247c"/><stop offset="1" stop-color="#2a62ff"/></linearGradient><radialGradient id="tl-r" cx=".5" cy=".75" r=".6"><stop offset="0" stop-color="#a9c4ff"/><stop offset=".6" stop-color="#5b8dff" stop-opacity=".6"/><stop offset="1" stop-color="#5b8dff" stop-opacity="0"/></radialGradient><filter id="tl-b" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2"/></filter></defs>
@@ -73,7 +98,7 @@
 
 <header class="nav brand">
   <div class="in">
-    <a class="navmark" href="index.html" aria-label="Oscail Institute, home"><img src="img/oscail-mark.svg" width="34" height="34" alt=""><span class="bn">Oscail <small>Institute</small></span></a>
+    <a class="navmark" href="index.html" aria-label="Oscail Institute, home"><span class="bn">Oscail <small>Institute</small></span></a>
     <nav id="navLinks" aria-label="Main">
       <div class="dd">
         <a href="software.html">Software</a><button type="button" class="ddb" aria-expanded="false" aria-controls="ddSoft" aria-label="Software menu"><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></button>
@@ -81,29 +106,210 @@
       </div>
       <a href="verified.html">Verification</a>
       <a href="about.html">About</a>
-      <a class="only-m" href="support.html">Contribute</a>
+      <a href="contribute.html" aria-current="page">Contribute</a>
+      <a class="only-m" href="support.html">Support</a>
     </nav>
-    <div class="acts"><a class="btn sup" href="support.html">Contribute</a><a class="btn dl" href="download.html">Download</a></div>
+    <div class="acts"><a class="btn sup" href="support.html">Support</a><a class="btn dl" href="software.html#programs">Download</a></div>
     <button class="menu" type="button" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
   </div>
 </header>
 
+
 <main id="top">
-<section class="v-sec">
-  <div class="v-in v-centre">
-    <h1>Contribute to Oscail Institute</h1>
-    <p>Taking you to the contribute page. <a href="support.html">Continue to Contribute</a>.</p>
+
+<section class="v-hero">
+  <div class="v-in">
+    <div class="v-top">
+      <div>
+        <h1>Contribute to <em>Oscail Institute.</em></h1>
+      </div>
+      <div>
+        <p class="v-say p-lead">You do not need a coding background to help. Pick a job in the table below to download the files or contact us straight away.</p>
+      </div>
+    </div>
   </div>
 </section>
+
+<section class="v-sec v-band" id="jobs">
+  <div class="v-in">
+    <div class="v-head">
+      <h2>Open jobs and files.</h2>
+      <p>Every job lists the files you need and the exact email address to send your work to. Looking to support financially instead? Visit the <a href="support.html">Support page</a>.</p>
+    </div>
+
+    <div class="p-jwrap">
+      <table class="p-jtable">
+        <thead>
+          <tr>
+            <th>Job</th>
+            <th>What to do</th>
+            <th>Files and contact</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="p-grp"><th colspan="3">Translations</th></tr>
+          <tr>
+            <td class="p-jtitle">Translate Gloss (38 languages)</td>
+            <td>Gloss already ships in 38 languages (including UK and US English). Download the fillable PDF for your language (or the blank form for a new one), verify or edit as few or as many lines as you like, and email the saved PDF back. Verified edits go into the next Gloss update.</td>
+            <td class="p-jacts">
+              <a href="https://github.com/danielbradyis/Gloss/tree/main/User-Contributions">Download language PDFs (38 files)</a>
+              <a href="mailto:gloss@oscail.app?subject=Gloss%20translation">Email completed PDF: gloss@oscail.app</a>
+            </td>
+          </tr>
+          <tr>
+            <td class="p-jtitle">Translate Tally</td>
+            <td>Help bring Tally's menus, questions and plain-language reports into your language. Write with the language you want to work on and we will send you the strings file.</td>
+            <td class="p-jacts">
+              <a href="mailto:tally@oscail.app?subject=Tally%20translation">Volunteer: tally@oscail.app</a>
+            </td>
+          </tr>
+
+          <tr class="p-grp"><th colspan="3">Specialist Tally Patches and Testing</th></tr>
+          <tr>
+            <td class="p-jtitle">Co-develop a Tally Patch</td>
+            <td>Browse 50+ specialist areas on the read-only Master Patch Registry. To join or lead a patch, email us your <b>name, active ORCID iD and field</b> so Daniel can grant you access to the topic folder on Google Drive. Meaningful contributions earn co-authorship with ORCID and CRediT.</td>
+            <td class="p-jacts">
+              <a href="https://docs.google.com/spreadsheets/d/1foTpZeksnEtLp2O_ZFp81o46U-f9VnkuuDLwBp6YJ7Y">Open Master Patch Registry</a>
+              <a href="mailto:tally@oscail.app?subject=Specialist%20patch%20access">Request Google Drive access: tally@oscail.app</a>
+              <a href="#patch">Read verification details</a>
+            </td>
+          </tr>
+          <tr>
+            <td class="p-jtitle">Test Tally Public Beta</td>
+            <td>Turn <b>Trial notes</b> on in Tally, run a real analysis or study plan, and email the exported <b>.txt</b> notes (plus an optional full text transcription; please do not send audio or video files).</td>
+            <td class="p-jacts">
+              <a href="https://drive.google.com/drive/folders/1najJSbfggNG818cOqpl8VgxUxNhZNY6T">Open Public Beta Hub</a>
+              <a href="mailto:tally@oscail.app?subject=Tally%20Public%20Beta%20feedback">Email trial notes: tally@oscail.app</a>
+              <a href="#test">Read testing steps</a>
+            </td>
+          </tr>
+          <tr>
+            <td class="p-jtitle">Build and share a Field Patch or tool</td>
+            <td>Built a tested Field Patch or tool (including with your own AI account)? Submit it tested and Oscail Institute can host and credit it. Oscail Institute cannot supply AI tokens or API credits.</td>
+            <td class="p-jacts">
+              <a href="mailto:tally@oscail.app?subject=Build%20and%20share">Submit work: tally@oscail.app</a>
+              <a href="https://github.com/danielbradyis/tally">Tally on GitHub</a>
+            </td>
+          </tr>
+
+          <tr class="p-grp"><th colspan="3">Design and UI/UX</th></tr>
+          <tr>
+            <td class="p-jtitle">Overall app design and layout</td>
+            <td>Feedback on visual clarity, spacing, clutter, first-run onboarding and Day/Night themes across Tally or Gloss.</td>
+            <td class="p-jacts">
+              <a href="mailto:tally@oscail.app?subject=Tally%20overall%20UI%2FUX%20feedback">Tally UI/UX: tally@oscail.app</a>
+              <a href="mailto:gloss@oscail.app?subject=Gloss%20overall%20UI%2FUX%20feedback">Gloss UI/UX: gloss@oscail.app</a>
+            </td>
+          </tr>
+          <tr>
+            <td class="p-jtitle">Menus and navigation</td>
+            <td>Top bars, ribbons, dropdowns, sidebars, settings windows, wording and keyboard shortcuts in Tally or Gloss.</td>
+            <td class="p-jacts">
+              <a href="mailto:tally@oscail.app?subject=Tally%20menus%20feedback">Tally menus: tally@oscail.app</a>
+              <a href="mailto:gloss@oscail.app?subject=Gloss%20menus%20feedback">Gloss menus: gloss@oscail.app</a>
+            </td>
+          </tr>
+          <tr>
+            <td class="p-jtitle">Figures and figure-editor menus</td>
+            <td>Plot defaults, axis and legend controls, format bar, layout panels, journal presets and SVG/PNG/PDF figure export in Tally.</td>
+            <td class="p-jacts">
+              <a href="mailto:tally@oscail.app?subject=Tally%20figure%20editor%20feedback">Figure UI: tally@oscail.app</a>
+            </td>
+          </tr>
+          <tr>
+            <td class="p-jtitle">Reports and Supplementary Information (SI)</td>
+            <td>Plain-language results wording, Methods text, summary tables, SI layout, ARRIVE 2.0 checklist and Word (.docx) output.</td>
+            <td class="p-jacts">
+              <a href="mailto:tally@oscail.app?subject=Tally%20reports%20and%20SI%20feedback">Reports and SI: tally@oscail.app</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="p-mailbar" id="contact">
+      <b>Direct email addresses:</b> <a href="mailto:tally@oscail.app">tally@oscail.app</a> (Tally, patches and general) &middot; <a href="mailto:gloss@oscail.app">gloss@oscail.app</a> (Gloss feedback and translations). Because <code>@oscail.app</code> uses a <code>.app</code> domain, our replies sometimes land in spam folders; please check your spam folder.
+    </div>
+  </div>
+</section>
+
+<section class="v-sec" id="test">
+  <div class="v-in v-split">
+    <div>
+      <h2>Beta testing and statistics verification.</h2>
+      <p>Real experiments find what a checklist cannot. Run your own tests, check Tally's numbers against what you know, and tell us what you find.</p>
+      <ul class="v-points">
+        <li><b>Run a real test or workflow.</b> Turn <b>Trial notes</b> on in Tally, work as you normally would, then export or copy the <b>.txt</b> notes at the end.</li>
+        <li><b>Think aloud (optional, very helpful).</b> Record yourself speaking while you test: what confuses you, what breaks, what you like or dislike. Upload or paste the recording into Gemini and ask it to <b>&ldquo;Transcribe in full&rdquo;</b>. Send us the text.</li>
+        <li><b>Please do not send audio or video files.</b> They are too large and cause upload and email problems. Send the text transcription and the exported .txt trial notes instead.</li>
+      </ul>
+      <div class="p-acts-row">
+        <a class="p-go" id="beta-hub" href="https://drive.google.com/drive/folders/1najJSbfggNG818cOqpl8VgxUxNhZNY6T"><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg>Open the Public Beta Hub</a>
+        <a class="p-go" href="mailto:tally@oscail.app?subject=Tally%20Public%20Beta%20feedback"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>Email your notes and transcription</a>
+      </div>
+    </div>
+    <div class="p-cardbox">
+      <ol class="v-steps" style="--cols:1">
+        <li><b>Turn Trial notes on</b>Then use Tally for a real piece of work.</li>
+        <li><b>Say it out loud</b>Optional. Record what confuses, breaks or pleases you.</li>
+        <li><b>Transcribe in full</b>Ask Gemini, then keep the text.</li>
+        <li><b>Send text only</b>Email the .txt notes and transcription to tally@oscail.app.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="v-sec v-band" id="patch">
+  <div class="v-in v-split v-even">
+    <div>
+      <h2>Specialist Tally Patches.</h2>
+      <p>A patch makes Tally fit a field with its own methods. Patches are built by vetted groups. Meaningful contributions to a published patch earn <b>co-authorship</b> on the patch paper, with your <b>ORCID</b> and a <b>CRediT</b> role.</p>
+      <p>The <a href="https://docs.google.com/spreadsheets/d/1foTpZeksnEtLp2O_ZFp81o46U-f9VnkuuDLwBp6YJ7Y">Master Patch Registry</a> is read-only and <b>under construction</b>. Over 50 specialist areas are identified: 20 started and 31 not started. If your discipline or idea is not listed, please contact us.</p>
+      <p>To get Google Drive access to a topic folder, email <a href="mailto:tally@oscail.app?subject=Specialist%20patch%20access">tally@oscail.app</a> with your name, ORCID iD and field.</p>
+      <p>Opt-in public contributor credits (name and ORCID) live on the public registry and in the release metadata (<code>CITATION.cff</code>).</p>
+    </div>
+    <div>
+      <h3>Verification, politely</h3>
+      <p>Editing and co-authorship are by invitation, to protect the group documents and to make sure credit is fair. We ask for:</p>
+      <ul class="v-points">
+        <li><b>No institution needed.</b> Independent researchers register as &ldquo;Independent Researcher&rdquo; with their city and country.</li>
+        <li><b>A recognisable email</b> linked to your name.</li>
+        <li><b>One valid, active ORCID iD.</b> Multiple ORCID iDs are not permitted.</li>
+        <li><b>A verifiable digital identity.</b></li>
+      </ul>
+      <h3>Your details</h3>
+      <p>We collect only what we need to verify vetted collaborators and send Google Drive folder invites: your name, a name-linked email, one active ORCID iD, and your affiliation (or Independent Researcher with city and country). We never publish emails and keep no applicant database. Application emails are deleted after verification. You can ask to withdraw or have your details removed at any time at <a href="mailto:tally@oscail.app?subject=Remove%20my%20details">tally@oscail.app</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="v-sec" id="get">
+  <div class="v-in v-split v-even">
+    <div>
+      <h2>What contributors get.</h2>
+      <ul class="v-points">
+        <li><b>A part in free science.</b> You help remove barriers to good software worldwide.</li>
+        <li><b>Public recognition</b> on the Oscail Institute contributor lists (citable on your CV).</li>
+        <li><b>Co-authorship</b> on published Tally Patch papers, for meaningful contributions.</li>
+      </ul>
+    </div>
+    <div>
+      <p>Every way of helping counts, and the software stays free for everyone either way.</p>
+      <a class="p-go" href="support.html"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>Want to support Oscail financially instead? Go to Support</a>
+    </div>
+  </div>
+</section>
+
 </main>
+
 <!-- The footer, shared by every page, then the shared script (top bar, menus). A page's own <script> goes after the footer marker. -->
 <footer>
   <div class="in">
     <div class="cols">
-      <div><span class="brandrow"><img src="img/oscail-mark.svg" width="30" height="30" alt=""><span class="bn">Oscail <small>Institute</small></span></span><span>A vibe coding institute. Today's Technology Transforming Tomorrow.</span></div>
-      <div><b>Software</b><a href="software.html">All software</a><a href="tally.html">Tally</a><a href="gloss.html">Gloss</a><a href="download.html">Download</a></div>
+      <div><span class="brandrow"><span class="bn">Oscail <small>Institute</small></span></span><span>A vibe coding institute. Today's Technology Transforming Tomorrow.</span></div>
+      <div><b>Software</b><a href="software.html">All software</a><a href="tally.html">Tally</a><a href="gloss.html">Gloss</a><a href="download.html">Download Tally</a><a href="gloss.html#download">Download Gloss</a></div>
       <div><b>Verification</b><a href="verified.html">How Tally is verified</a><a href="verified.html#sources">Sources</a></div>
-      <div><b>Institute</b><a href="about.html">About and mission</a><a href="support.html">Contribute</a><a href="construction-site.html">Construction site</a><a href="https://github.com/danielbradyis/tally">Tally on GitHub</a><a href="https://github.com/danielbradyis/Gloss">Gloss on GitHub</a><a href="mailto:tally@oscail.app">tally@oscail.app</a></div>
+      <div><b>Institute</b><a href="about.html">About and mission</a><a href="support.html">Support</a><a href="contribute.html">Contribute</a><a href="construction-site.html">Construction site</a><a href="https://github.com/danielbradyis/tally">Tally on GitHub</a><a href="https://github.com/danielbradyis/Gloss">Gloss on GitHub</a><a href="mailto:tally@oscail.app">tally@oscail.app</a><a href="mailto:gloss@oscail.app">gloss@oscail.app</a></div>
     </div>
     <div class="base"><span>MIT licence. Online features send data only with your consent.</span><span>Copyright (c) 2026 Daniel Brady</span></div>
   </div>

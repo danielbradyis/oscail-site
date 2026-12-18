@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Oscail Institute is a vibe coding institute building free, MIT open source software that runs on your own computer. No accounts, no subscriptions, no tracking.">
 <title>Oscail Institute: free software that stays yours</title>
-<link rel="icon" href="img/oscail-mark.svg">
+<link rel="icon" href="logos/tally.svg">
 <!-- MIT License, Copyright (c) 2026 Daniel Brady.
      Fonts: Lexend and Courier Prime (tagline) are bundled in fonts/ (SIL Open Font License); no font host is contacted. -->
 <link rel="preload" href="fonts/lexend-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
@@ -16,17 +16,36 @@
 <link rel="stylesheet" href="inst.css">
 
 <style>
-.p-show { min-width: 0; }
-.p-hero-copy .v-say { margin-top: 20px; }
-.p-site .p-chips { margin-top: 22px; }
-.p-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
-@media (max-width: 700px) { .p-pair { grid-template-columns: 1fr; } }
+.p-brand { font-size: clamp(24px, 2.8vw, 36px); font-weight: 700; letter-spacing: -.03em; color: #ffffff; line-height: 1.1; }
+.p-tagline { margin-top: 8px; font-size: clamp(18px, 2vw, 24px); font-weight: 500; letter-spacing: -.015em; color: var(--v-sky); line-height: 1.3; }
+.v-hero h1 { margin-top: 22px; }
+.p-receipt { position: relative; margin-top: 56px; background: #ffffff; color: #0f172a; border-radius: 8px 8px 0 0; padding: 22px 30px 24px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0; font-family: "Courier Prime", ui-monospace, monospace; font-size: 24px; font-weight: 700; line-height: 1.2; box-shadow: 0 40px 90px -30px rgba(5, 11, 42, .75); }
+.p-receipt::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 12px; background: linear-gradient(135deg, #ffffff 50%, transparent 50%) 0 0/24px 12px repeat-x, linear-gradient(225deg, #ffffff 50%, transparent 50%) 0 0/24px 12px repeat-x; }
+.p-receipt div { padding: 12px 26px; border-left: 2px dashed #cbd5e1; display: flex; align-items: baseline; gap: 12px; }
+.p-receipt div:first-child { border-left: 0; padding-left: 0; }
+.p-receipt i { flex: 1; border-bottom: 3px dotted #94a3b8; min-width: 16px; }
+.p-receipt .p-tot { border-left: 0; background: #0a1648; color: #ffffff; border-radius: 8px; }
+.p-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.p-sw { padding: 26px; gap: 12px; }
+.p-sw .acts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 10px; }
+.p-sw .acts .v-btn { min-height: 46px; font-size: 16px; padding: 0 20px; }
+.p-sw .acts .v-btn .ic { width: 18px; height: 18px; }
+.p-state { display: inline-block; align-self: flex-start; padding: 3px 12px; border-radius: 999px; background: var(--band2); color: var(--acc); font-size: 14px; font-weight: 500; }
+.p-lit { animation: p-lit 3.6s ease-in-out infinite; }
+@keyframes p-lit { 50% { opacity: .35; } }
+@media (max-width: 980px) {
+  .p-receipt { grid-template-columns: 1fr; margin-top: 44px; padding: 16px 22px 20px; max-width: 420px; margin-inline: auto; font-size: 21px; }
+  .p-receipt div { border-left: 0; padding: 12px 0; }
+  .p-receipt .p-tot { margin-top: 8px; padding: 14px 16px; }
+  .p-pair { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { .p-lit { animation: none; } }
 </style>
 </head>
 <body class="t-oscail">
-<!-- The one top bar, on every page. Wordmark left; Software (with a menu), Verification and About in the middle; Contribute and Download right.
-     The current-page markers become aria-current="page" on that page's own link. On phones the links, with Contribute, open from the menu button. -->
-<a class="skip" href="#top">Skip to content</a>
+<!-- The one top bar, on every page. Wordmark left; Software (with a menu), Verification, About and Contribute in the middle; Support and Download right.
+     The current-page markers become aria-current="page" on that page's own link. On phones the links, with Support, open from the menu button. -->
+<a class="skip" href="#programs">Skip to content</a>
 <!-- Icon sprite: every <use href="#..."> in the site points at a symbol here. Add new icons here, one <symbol> each. -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs><clipPath id="tl-c"><rect width="64" height="64" rx="14"/></clipPath><linearGradient id="tl-n" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12247c"/><stop offset="1" stop-color="#2a62ff"/></linearGradient><radialGradient id="tl-r" cx=".5" cy=".75" r=".6"><stop offset="0" stop-color="#a9c4ff"/><stop offset=".6" stop-color="#5b8dff" stop-opacity=".6"/><stop offset="1" stop-color="#5b8dff" stop-opacity="0"/></radialGradient><filter id="tl-b" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2"/></filter></defs>
@@ -79,7 +98,7 @@
 
 <header class="nav brand">
   <div class="in">
-    <a class="navmark" href="index.html" aria-label="Oscail Institute, home"><img src="img/oscail-mark.svg" width="34" height="34" alt=""><span class="bn">Oscail <small>Institute</small></span></a>
+    <a class="navmark" href="index.html" aria-label="Oscail Institute, home"><span class="bn">Oscail <small>Institute</small></span></a>
     <nav id="navLinks" aria-label="Main">
       <div class="dd">
         <a href="software.html">Software</a><button type="button" class="ddb" aria-expanded="false" aria-controls="ddSoft" aria-label="Software menu"><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></button>
@@ -87,9 +106,10 @@
       </div>
       <a href="verified.html">Verification</a>
       <a href="about.html">About</a>
-      <a class="only-m" href="support.html">Contribute</a>
+      <a href="contribute.html">Contribute</a>
+      <a class="only-m" href="support.html">Support</a>
     </nav>
-    <div class="acts"><a class="btn sup" href="support.html">Contribute</a><a class="btn dl" href="download.html">Download</a></div>
+    <div class="acts"><a class="btn sup" href="support.html">Support</a><a class="btn dl" href="#programs">Download</a></div>
     <button class="menu" type="button" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
   </div>
 </header>
@@ -100,64 +120,32 @@
 <section class="v-hero">
   <div class="v-in">
     <div class="v-top">
-      <div class="p-hero-copy">
+      <div>
+        <div class="p-brand">Oscail Institute</div>
+        <p class="p-tagline">Today's Technology Transforming Tomorrow.</p>
         <h1>Download once. <em>Own forever.</em></h1>
-        <p class="v-say">Oscail Institute is a vibe coding institute. We build free, MIT open source software that runs on your own computer, with no accounts, no subscriptions and no tracking.</p>
+      </div>
+      <div>
+        <p class="v-say">Oscail Institute is a vibe coding institute building free, MIT open source software that runs on your own computer, with no accounts, no subscriptions and no tracking.</p>
         <div class="v-actions">
-          <a class="v-btn" href="software.html">See the software<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="v-btn v-line" href="download.html"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Download Tally</a>
+          <a class="v-btn" href="#programs">See the software<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="v-btn v-line" href="support.html"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>Support Oscail</a>
         </div>
-        <span class="p-motto">[ Today's Technology Transforming Tomorrow. ]</span>
       </div>
-      <div class="p-show">
-        <div class="i-show">
-          <div class="i-win i-gloss"><div class="bar"><i></i><i></i><i></i><span>Gloss</span></div><img src="img/gloss-reading.png" width="1600" height="1000" fetchpriority="high" alt="Gloss showing a paper about seedling growth, with sentences highlighted in yellow and green and a notes panel beside the page."></div>
-          <div class="i-win i-tally"><div class="bar"><i></i><i></i><i></i><span>Tally</span></div><svg viewBox="0 0 480 300" role="img" aria-label="Tally rules out the tests that do not fit an experiment with three groups and marks Welch's ANOVA as the best fit. Below, a plot of the three groups with invented data, every value as a dot with the mean as a line." font-family="Lexend,sans-serif">
-  <rect width="480" height="300" fill="#ffffff"/>
-  <g fill="#ffffff" stroke="#e3ddd0" stroke-width="1.5"><rect x="24" y="20" width="112" height="38" rx="8"/><rect x="148" y="20" width="134" height="38" rx="8"/><rect x="294" y="20" width="162" height="38" rx="8"/></g>
-  <g fill="#8a8f99" text-anchor="middle" font-size="17" text-decoration="line-through"><text x="80" y="45">t-test</text><text x="215" y="45">Paired t</text><text x="375" y="45">Chi-square</text></g>
-  <rect x="24" y="68" width="432" height="44" rx="8" fill="#2a5b8c"/>
-  <text x="44" y="96" fill="#ffffff" font-weight="600" font-size="19">Best fit: Welch's ANOVA</text>
-  <path d="M58 132v118h398" fill="none" stroke="#1b2433" stroke-width="2" stroke-linecap="round"/>
-  <g fill="#0072B2" stroke="#ffffff" stroke-width="1.2"><circle cx="122" cy="156" r="6"/><circle cx="136" cy="168" r="6"/><circle cx="110" cy="172" r="6"/><circle cx="128" cy="144" r="6"/><circle cx="118" cy="186" r="6"/></g>
-  <g fill="#E69F00" stroke="#ffffff" stroke-width="1.2"><circle cx="250" cy="174" r="6"/><circle cx="264" cy="186" r="6"/><circle cx="238" cy="164" r="6"/><circle cx="258" cy="158" r="6"/><circle cx="246" cy="198" r="6"/></g>
-  <g fill="#CC79A7" stroke="#ffffff" stroke-width="1.2"><circle cx="380" cy="208" r="6"/><circle cx="394" cy="218" r="6"/><circle cx="368" cy="224" r="6"/><circle cx="388" cy="198" r="6"/><circle cx="376" cy="232" r="6"/></g>
-  <g stroke="#1b2433" stroke-width="3"><path d="M96 168h50M224 176h50M354 214h50"/></g>
-  <g fill="#1b2433" text-anchor="middle" font-size="15"><text x="122" y="274">Control</text><text x="250" y="274">Low dose</text><text x="380" y="274">High dose</text></g>
-</svg>
-</div>
-        </div>
-        <p class="v-caption"><span><b>Gloss</b> reads and marks up PDFs, and <b>Tally</b> works out which statistical test fits your experiment and shows the result.</span></p>
-      </div>
+    </div>
+    <div class="p-receipt" role="img" aria-label="A receipt. To download, 0 euro. To keep, 0 euro. Total, 0 euro.">
+      <div aria-hidden="true">To download<i></i>&euro;0.00</div>
+      <div aria-hidden="true">To keep<i></i>&euro;0.00</div>
+      <div class="p-tot" aria-hidden="true">Total<i></i>&euro;0.00</div>
     </div>
   </div>
 </section>
 
-<section class="v-sec v-band" id="beta">
-  <div class="v-in v-split v-even">
-    <div>
-      <h2>Tally is in Public Beta (v1.0-beta).</h2>
-      <p>Tally launches as a Public Beta from Oscail Institute, a vibe coding institute opening barriers so everyone can access the software they need. It is ready to use now, and the people who use it help shape what comes next.</p>
-    </div>
-    <ul class="v-points">
-      <li><b>Ready to use.</b> Plan, analyse and report real experiments today.</li>
-      <li><b>Verified.</b> Every calculation is verified against R and SciPy with automated tests.</li>
-      <li><b>Shaped by you.</b> Check critical publication results, test your own workflows and <a href="support.html#test">send us feedback</a>.</li>
-    </ul>
-  </div>
-</section>
-
-<section class="v-sec" id="software">
+<section class="v-sec" id="programs">
   <div class="v-in">
     <div class="v-head v-centre"><h2>Two programs, live now.</h2></div>
     <div class="p-pair">
-      <a class="i-prog" href="gloss.html">
-        <div class="pic"><img src="img/gloss-reading.png" width="1600" height="1000" alt="Gloss showing a paper about seedling growth, with sentences highlighted and a notes panel beside the page." loading="lazy"></div>
-        <div class="nm"><img src="img/gloss-logo.svg" width="44" height="44" alt=""><h3>Gloss</h3></div>
-        <p>Read, mark up and prepare PDFs.</p>
-        <span class="go">See Gloss<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-      </a>
-      <a class="i-prog" href="tally.html">
+      <div class="i-prog p-sw">
         <div class="pic"><svg viewBox="0 0 480 300" role="img" aria-label="Tally rules out the tests that do not fit an experiment with three groups and marks Welch's ANOVA as the best fit. Below, a plot of the three groups with invented data, every value as a dot with the mean as a line." font-family="Lexend,sans-serif">
   <rect width="480" height="300" fill="#ffffff"/>
   <g fill="#ffffff" stroke="#e3ddd0" stroke-width="1.5"><rect x="24" y="20" width="112" height="38" rx="8"/><rect x="148" y="20" width="134" height="38" rx="8"/><rect x="294" y="20" width="162" height="38" rx="8"/></g>
@@ -173,11 +161,24 @@
 </svg>
 </div>
         <div class="nm"><img src="logos/tally.svg" width="44" height="44" alt=""><h3>Tally</h3></div>
-        <p>You do not have to pick the statistical test. Describe your experiment and data, and Tally chooses, runs, checks and writes it up.</p>
-        <span class="go">See Tally<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-      </a>
+        <span class="p-state">Public Beta, v1.0-beta</span>
+        <p>You do not have to pick the statistical test. Describe your experiment and data, and Tally chooses, runs, checks and writes it up. More than 220 tests, verified against R and SciPy.</p>
+        <div class="acts">
+          <a class="v-btn" href="download.html"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Download Tally</a>
+          <a class="v-btn v-line" href="tally.html">About Tally<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="i-prog p-sw">
+        <div class="pic"><img src="img/gloss-reading.png" width="1600" height="1000" alt="Gloss showing a paper about seedling growth, with sentences highlighted in yellow and green and a notes panel beside the page." loading="lazy"></div>
+        <div class="nm"><img src="img/gloss-logo.svg" width="44" height="44" alt=""><h3>Gloss</h3></div>
+        <span class="p-state">v1.0.0, available now</span>
+        <p>Read, mark up, export notes across PDFs and permanently redact what must stay private. No installer, pen-drive ready, works completely offline in 38 languages.</p>
+        <div class="acts">
+          <a class="v-btn" href="gloss.html#download"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Download Gloss</a>
+          <a class="v-btn v-line" href="gloss.html">About Gloss<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
     </div>
-    <p class="v-centre"><a class="i-link" href="software.html">All software<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
   </div>
 </section>
 
@@ -200,16 +201,16 @@
       </defs>
       <use href="#p-win" x="24" y="40"/><use href="#p-win" x="198" y="40"/><use href="#p-win" x="372" y="40"/><use href="#p-win" x="546" y="40"/>
       <use href="#p-win" x="24" y="230"/><use href="#p-win" x="198" y="230"/><use href="#p-win" x="546" y="230"/>
-      <g class="p-lit" stroke="#2a5b8c" stroke-width="5" stroke-linecap="round">
+      <g class="p-lit" stroke="#2a62ff" stroke-width="5" stroke-linecap="round">
         <path d="M447 196v-22M381 208l-14-16M513 208l14-16M356 262h-20M538 262h20"/>
       </g>
       <g transform="translate(362 212)">
         <rect width="170" height="136" rx="8" fill="#ffffff" stroke="#1b2433" stroke-width="2.5"/>
         <path d="M0 28h170" stroke="#1b2433" stroke-width="2.5"/>
-        <rect x="1.25" y="1.25" width="167.5" height="26" rx="7" fill="#2a5b8c"/>
+        <rect x="1.25" y="1.25" width="167.5" height="26" rx="7" fill="#2a62ff"/>
         <path d="M0 28h170" stroke="#1b2433" stroke-width="2.5"/>
         <rect width="170" height="136" rx="8" fill="none" stroke="#1b2433" stroke-width="2.5"/>
-        <circle cx="17" cy="14" r="4" fill="#1b2433"/><circle cx="32" cy="14" r="4" fill="#1b2433"/>
+        <circle cx="17" cy="14" r="4" fill="#ffffff"/><circle cx="32" cy="14" r="4" fill="#ffffff"/>
         <circle cx="52" cy="82" r="26" fill="#e8eef5" stroke="#1b2433" stroke-width="2.5"/>
         <path d="M40 82l9 9 16-19" fill="none" stroke="#1b2433" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
         <g stroke="#1b2433" stroke-width="6" stroke-linecap="round"><path d="M96 66h54M96 86h54M96 106h30"/></g>
@@ -223,6 +224,7 @@
     <div>
       <h2>Research you can repeat.<br>Software you keep.</h2>
       <p>Tally records the plan for a study before the data arrive, so another person can repeat it. Your copy of each program lives on your own computer.</p>
+      <a class="i-link" href="verified.html">How Tally is verified<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
     <svg class="v-scene" viewBox="0 30 720 260" role="img" aria-label="Two drawings side by side. On the left, a study and its repeat show the same result, joined by an arrow and a tick. On the right, a laptop with a key on its screen.">
       <g font-family="Lexend,sans-serif" font-weight="600" font-size="28" text-anchor="middle" fill="#1b2433">
@@ -245,7 +247,7 @@
           <rect x="482" y="76" width="200" height="140" rx="8" fill="#ffffff"/>
           <path d="M460 216h244l-14 30H474z" fill="#efebe2"/>
           <path d="M556 146h76v20m-22-20v14" fill="none" stroke-width="7"/>
-          <circle cx="540" cy="146" r="22" fill="#2a5b8c"/><circle cx="540" cy="146" r="7" fill="#ffffff"/>
+          <circle cx="540" cy="146" r="22" fill="#2a62ff"/><circle cx="540" cy="146" r="7" fill="#ffffff"/>
         </g>
       </g>
     </svg>
@@ -266,8 +268,11 @@
 <section class="v-close">
   <div class="v-in">
     <h2>Keep Oscail free and open.</h2>
-    <p>Your support pays for the work.</p>
-    <a class="v-btn" href="support.html"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>Contribute</a>
+    <p>Every tool is MIT open source. Fund the work or help build, translate and test it.</p>
+    <div class="v-actions" style="justify-content:center">
+      <a class="v-btn" href="support.html"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>Support Oscail</a>
+      <a class="v-btn v-line" href="contribute.html">Contribute</a>
+    </div>
   </div>
 </section>
 
@@ -277,10 +282,10 @@
 <footer>
   <div class="in">
     <div class="cols">
-      <div><span class="brandrow"><img src="img/oscail-mark.svg" width="30" height="30" alt=""><span class="bn">Oscail <small>Institute</small></span></span><span>A vibe coding institute. Today's Technology Transforming Tomorrow.</span></div>
-      <div><b>Software</b><a href="software.html">All software</a><a href="tally.html">Tally</a><a href="gloss.html">Gloss</a><a href="download.html">Download</a></div>
+      <div><span class="brandrow"><span class="bn">Oscail <small>Institute</small></span></span><span>A vibe coding institute. Today's Technology Transforming Tomorrow.</span></div>
+      <div><b>Software</b><a href="software.html">All software</a><a href="tally.html">Tally</a><a href="gloss.html">Gloss</a><a href="download.html">Download Tally</a><a href="gloss.html#download">Download Gloss</a></div>
       <div><b>Verification</b><a href="verified.html">How Tally is verified</a><a href="verified.html#sources">Sources</a></div>
-      <div><b>Institute</b><a href="about.html">About and mission</a><a href="support.html">Contribute</a><a href="construction-site.html">Construction site</a><a href="https://github.com/danielbradyis/tally">Tally on GitHub</a><a href="https://github.com/danielbradyis/Gloss">Gloss on GitHub</a><a href="mailto:tally@oscail.app">tally@oscail.app</a></div>
+      <div><b>Institute</b><a href="about.html">About and mission</a><a href="support.html">Support</a><a href="contribute.html">Contribute</a><a href="construction-site.html">Construction site</a><a href="https://github.com/danielbradyis/tally">Tally on GitHub</a><a href="https://github.com/danielbradyis/Gloss">Gloss on GitHub</a><a href="mailto:tally@oscail.app">tally@oscail.app</a><a href="mailto:gloss@oscail.app">gloss@oscail.app</a></div>
     </div>
     <div class="base"><span>MIT licence. Online features send data only with your consent.</span><span>Copyright (c) 2026 Daniel Brady</span></div>
   </div>
