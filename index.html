@@ -4,8 +4,8 @@
 <!-- Shared head: meta, favicon, fonts, the shared stylesheet. The page's own <style> goes after the head marker. -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Oscail Institute is a vibe coding institute building free, MIT open source software that runs on your own computer. No accounts, no subscriptions, no tracking.">
-<title>Oscail Institute: free software that stays yours</title>
+<meta name="description" content="Oscail Institute builds free, offline software from the ground up for real work. No accounts, no subscriptions, and your files stay on your own computer.">
+<title>Oscail Institute: free software built to keep</title>
 <link rel="icon" href="logos/tally.svg">
 <!-- MIT License, Copyright (c) 2026 Daniel Brady.
      Fonts: Lexend and Courier Prime (tagline) are bundled in fonts/ (SIL Open Font License); no font host is contacted. -->
@@ -16,28 +16,31 @@
 <link rel="stylesheet" href="inst.css">
 
 <style>
-.p-brand { font-size: clamp(24px, 2.8vw, 36px); font-weight: 700; letter-spacing: -.03em; color: #ffffff; line-height: 1.1; }
-.p-tagline { margin-top: 8px; font-size: clamp(18px, 2vw, 24px); font-weight: 500; letter-spacing: -.015em; color: var(--v-sky); line-height: 1.3; }
-.v-hero h1 { margin-top: 22px; }
-.p-receipt { position: relative; margin-top: 56px; background: #ffffff; color: #0f172a; border-radius: 8px 8px 0 0; padding: 22px 30px 24px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0; font-family: "Courier Prime", ui-monospace, monospace; font-size: 24px; font-weight: 700; line-height: 1.2; box-shadow: 0 40px 90px -30px rgba(5, 11, 42, .75); }
-.p-receipt::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 12px; background: linear-gradient(135deg, #ffffff 50%, transparent 50%) 0 0/24px 12px repeat-x, linear-gradient(225deg, #ffffff 50%, transparent 50%) 0 0/24px 12px repeat-x; }
-.p-receipt div { padding: 12px 26px; border-left: 2px dashed #cbd5e1; display: flex; align-items: baseline; gap: 12px; }
-.p-receipt div:first-child { border-left: 0; padding-left: 0; }
-.p-receipt i { flex: 1; border-bottom: 3px dotted #94a3b8; min-width: 16px; }
-.p-receipt .p-tot { border-left: 0; background: #0a1648; color: #ffffff; border-radius: 8px; }
+.p-hero { text-align: center; }
+.p-hero .v-in { max-width: 1120px; padding-block: 68px 56px; }
+.p-eyebrow { display: inline-block; font-size: clamp(16px, 1.5vw, 19px); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--v-sky); }
+.p-hero h1 { margin: 16px auto 0; max-width: 14ch; font-size: clamp(42px, 6.2vw, 76px); line-height: 1.03; }
+.p-tagline { margin: 20px auto 0; max-width: 34ch; font-size: clamp(20px, 2.3vw, 28px); font-weight: 500; letter-spacing: -.015em; color: #dbe7ff; line-height: 1.3; }
+.p-lead { margin: 18px auto 0; max-width: 54ch; font-size: clamp(17px, 1.45vw, 20px); line-height: 1.55; color: #b7ccfa; font-weight: 300; }
+.p-hero .v-actions { justify-content: center; margin-top: 30px; }
+
+/* Flagship software showcase right at the top */
+.p-showcase { padding-top: 48px; }
 .p-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
 .p-sw { padding: 26px; gap: 12px; }
-.p-sw .acts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 10px; }
+.p-sw .pic { aspect-ratio: 16/10; border-radius: 14px; }
+.p-sw .acts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 12px; }
 .p-sw .acts .v-btn { min-height: 46px; font-size: 16px; padding: 0 20px; }
 .p-sw .acts .v-btn .ic { width: 18px; height: 18px; }
 .p-state { display: inline-block; align-self: flex-start; padding: 3px 12px; border-radius: 999px; background: var(--band2); color: var(--acc); font-size: 14px; font-weight: 500; }
 .p-lit { animation: p-lit 3.6s ease-in-out infinite; }
 @keyframes p-lit { 50% { opacity: .35; } }
-@media (max-width: 980px) {
-  .p-receipt { grid-template-columns: 1fr; margin-top: 44px; padding: 16px 22px 20px; max-width: 420px; margin-inline: auto; font-size: 21px; }
-  .p-receipt div { border-left: 0; padding: 12px 0; }
-  .p-receipt .p-tot { margin-top: 8px; padding: 14px 16px; }
+@media (max-width: 900px) {
   .p-pair { grid-template-columns: 1fr; }
+}
+@media (max-width: 620px) {
+  .p-hero .v-in { padding-block: 44px 44px; }
+  .p-showcase { padding-top: 32px; }
 }
 @media (prefers-reduced-motion: reduce) { .p-lit { animation: none; } }
 </style>
@@ -117,33 +120,21 @@
 
 <main id="top">
 
-<section class="v-hero">
+<section class="v-hero p-hero">
   <div class="v-in">
-    <div class="v-top">
-      <div>
-        <div class="p-brand">Oscail Institute</div>
-        <p class="p-tagline">Today's Technology Transforming Tomorrow.</p>
-        <h1>Download once. <em>Own forever.</em></h1>
-      </div>
-      <div>
-        <p class="v-say">Oscail Institute is a vibe coding institute building free, MIT open source software that runs on your own computer, with no accounts, no subscriptions and no tracking.</p>
-        <div class="v-actions">
-          <a class="v-btn" href="#programs">See the software<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="v-btn v-line" href="support.html"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>Support Oscail</a>
-        </div>
-      </div>
-    </div>
-    <div class="p-receipt" role="img" aria-label="A receipt. To download, 0 euro. To keep, 0 euro. Total, 0 euro.">
-      <div aria-hidden="true">To download<i></i>&euro;0.00</div>
-      <div aria-hidden="true">To keep<i></i>&euro;0.00</div>
-      <div class="p-tot" aria-hidden="true">Total<i></i>&euro;0.00</div>
+    <div class="p-eyebrow">Oscail Institute</div>
+    <h1>Download once. <em>Own forever.</em></h1>
+    <p class="p-tagline">Today's Technology Transforming Tomorrow.</p>
+    <p class="p-lead">Free software built from the ground up for real work. Everything runs offline on your own computer, with no accounts, no subscriptions and no tracking.</p>
+    <div class="v-actions">
+      <a class="v-btn" href="#programs">Get the software<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="v-btn v-line" href="about.html">About the Institute</a>
     </div>
   </div>
 </section>
 
-<section class="v-sec" id="programs">
+<section class="v-sec p-showcase" id="programs">
   <div class="v-in">
-    <div class="v-head v-centre"><h2>Two programs, live now.</h2></div>
     <div class="p-pair">
       <div class="i-prog p-sw">
         <div class="pic"><svg viewBox="0 0 480 300" role="img" aria-label="Tally rules out the tests that do not fit an experiment with three groups and marks Welch's ANOVA as the best fit. Below, a plot of the three groups with invented data, every value as a dot with the mean as a line." font-family="Lexend,sans-serif">
@@ -162,20 +153,20 @@
 </div>
         <div class="nm"><img src="logos/tally.svg" width="44" height="44" alt=""><h3>Tally</h3></div>
         <span class="p-state">Public Beta, v1.0-beta</span>
-        <p>You do not have to pick the statistical test. Describe your experiment and data, and Tally chooses, runs, checks and writes it up. More than 220 tests, verified against R and SciPy.</p>
+        <p>You do not have to pick the statistical test. Describe your experiment and data, and Tally rules out what does not fit, runs the analysis and writes it up.</p>
         <div class="acts">
-          <a class="v-btn" href="download.html"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Download Tally</a>
-          <a class="v-btn v-line" href="tally.html">About Tally<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="v-btn" href="https://github.com/danielbradyis/tally/releases/download/v1.0-beta/Tally_1.0.0-beta.1_x64-setup.exe"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Download Tally</a>
+          <a class="v-btn v-line" href="tally.html">Explore Tally<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </div>
       <div class="i-prog p-sw">
-        <div class="pic"><img src="img/gloss-reading.png" width="1600" height="1000" alt="Gloss showing a paper about seedling growth, with sentences highlighted in yellow and green and a notes panel beside the page." loading="lazy"></div>
+        <div class="pic"><img src="img/gloss-reading.png" width="1600" height="1000" fetchpriority="high" alt="Gloss showing a paper about seedling growth, with sentences highlighted in yellow and green and a notes panel beside the page."></div>
         <div class="nm"><img src="img/gloss-logo.svg" width="44" height="44" alt=""><h3>Gloss</h3></div>
         <span class="p-state">v1.0.0, available now</span>
-        <p>Read, mark up, export notes across PDFs and permanently redact what must stay private. No installer, pen-drive ready, works completely offline in 38 languages.</p>
+        <p>Read, highlight, gather notes across PDFs and permanently redact sensitive pages. No installer, pen-drive ready, works completely offline in 38 languages.</p>
         <div class="acts">
           <a class="v-btn" href="gloss.html#download"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Download Gloss</a>
-          <a class="v-btn v-line" href="gloss.html">About Gloss<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="v-btn v-line" href="gloss.html">Explore Gloss<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </div>
     </div>
@@ -185,10 +176,10 @@
 <section class="v-sec v-band">
   <div class="v-in v-split">
     <div>
-      <h2>A no-clones zone. Every program fills a gap.</h2>
-      <p>As a vibe coding institute, we build from the ground up around real human needs instead of copying existing software. Every tool is verified with automated tests and shared openly.</p>
-      <p>We are opening barriers so anyone can build or improve the software they need. Contributors bring their own AI accounts, because Oscail Institute cannot supply AI tokens or API credits.</p>
-      <a class="i-link" href="about.html">About Oscail Institute and our mission<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <h2>A no-clones zone. Every program fills a real gap.</h2>
+      <p>We do not copy paid software. Every Oscail program starts from a real need people face in their work, built cleanly from the ground up and checked with thousands of automated tests.</p>
+      <p>Every statistical calculation in Tally is verified against R and SciPy. Every file you open stays on your own computer.</p>
+      <a class="i-link" href="about.html">Read our mission<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
     <svg class="v-scene" viewBox="0 20 720 350" role="img" aria-label="Seven identical grey program windows in two rows, and one window that is different: brightly lit, with its own shape inside.">
       <defs>
@@ -223,7 +214,7 @@
   <div class="v-in v-split v-flip v-even">
     <div>
       <h2>Research you can repeat.<br>Software you keep.</h2>
-      <p>Tally records the plan for a study before the data arrive, so another person can repeat it. Your copy of each program lives on your own computer.</p>
+      <p>Plan a study before collecting data, seal the plan on your own machine, and verify every result with automated reference checks.</p>
       <a class="i-link" href="verified.html">How Tally is verified<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
     <svg class="v-scene" viewBox="0 30 720 260" role="img" aria-label="Two drawings side by side. On the left, a study and its repeat show the same result, joined by an arrow and a tick. On the right, a laptop with a key on its screen.">
@@ -258,7 +249,7 @@
   <div class="v-in v-split v-even">
     <div>
       <h2>Open building blocks.</h2>
-      <p>Parts of our programs are published on their own, so a vibe-coder or developer can drop them into software of their own.</p>
+      <p>As a vibe coding institute, we publish the modular pieces behind our programs openly so anyone can inspect them or drop them into new tools.</p>
       <a class="i-link" href="construction-site.html">Visit the construction site<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
     <div class="i-chiprow" aria-label="Building blocks available today"><span>Layout grid</span><span>Randomiser</span><span>Save format</span><span>Icons</span><span>Theme</span></div>
@@ -267,8 +258,8 @@
 
 <section class="v-close">
   <div class="v-in">
-    <h2>Keep Oscail free and open.</h2>
-    <p>Every tool is MIT open source. Fund the work or help build, translate and test it.</p>
+    <h2>Keep Oscail free and independent.</h2>
+    <p>Fund development directly on Ko-fi, or help translate, test and design the programs.</p>
     <div class="v-actions" style="justify-content:center">
       <a class="v-btn" href="support.html"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>Support Oscail</a>
       <a class="v-btn v-line" href="contribute.html">Contribute</a>
