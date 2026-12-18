@@ -47,7 +47,17 @@
 .v-close.p-close .v-btn { box-shadow: 0 14px 40px -12px rgba(120, 53, 15, .7); }
 .v-close.p-close .v-btn:focus-visible { outline-color: #0f172a; }
 .p-mugsvg { display: block; width: 100%; max-width: 440px; margin-inline: auto; }
-@media (max-width: 620px) { .p-lab { font-size: 30px; } .p-free { font-size: 27px; } .p-stamp { padding: 8px 12px; max-width: 86%; } .p-stampwrap { margin-top: 18px; padding-bottom: 6px; } }
+/* quick ways to contribute right after hero */
+.p-quick { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 32px; }
+.p-qcard { background: #ffffff; border: 1.5px solid var(--v-line); border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 8px; }
+.p-qcard h3 { font-size: 19px; color: var(--head); }
+.p-qcard p { font-size: 15px; line-height: 1.45; color: var(--v-text); flex: 1; }
+.p-qlinks { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; font-size: 15px; font-weight: 600; }
+.p-qlinks a { color: var(--acc); text-underline-offset: 4px; }
+.p-mailbar { margin-top: 26px; padding: 16px 20px; border-radius: 14px; background: #ffffff; border: 1.5px solid var(--v-line); font-size: 15.5px; line-height: 1.5; color: var(--v-text); text-align: center; }
+.p-mailbar a { color: var(--acc); font-weight: 600; }
+@media (max-width: 900px) { .p-quick { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 620px) { .p-quick { grid-template-columns: 1fr; } .p-lab { font-size: 30px; } .p-free { font-size: 27px; } .p-stamp { padding: 8px 12px; max-width: 86%; } .p-stampwrap { margin-top: 18px; padding-bottom: 6px; } }
 @media (max-width: 760px) {
   .p-flow { grid-template-columns: 1fr; margin-top: 44px; }
   .p-flow > .p-next { transform: rotate(90deg); margin-inline: auto; }
@@ -160,6 +170,50 @@
   </div>
 </section>
 
+<section class="v-sec v-band" id="ways">
+  <div class="v-in">
+    <div class="v-head v-centre">
+      <h2>Pick how you want to help.</h2>
+      <p>Jump straight to the files, links or email address you need.</p>
+    </div>
+    <div class="p-quick">
+      <div class="p-qcard">
+        <h3>Translate Gloss</h3>
+        <p>Download a fillable PDF for any of 38 languages (or a blank form for a new one), edit as much or as little as you like, and email it back.</p>
+        <div class="p-qlinks"><a href="https://github.com/danielbradyis/Gloss/tree/main/User-Contributions">Download language forms</a><a href="mailto:gloss@oscail.app?subject=Gloss%20translation">Email completed PDF</a></div>
+      </div>
+      <div class="p-qcard">
+        <h3>Test Tally Public Beta</h3>
+        <p>Run a real workflow with Trial notes turned on and send us the exported .txt notes.</p>
+        <div class="p-qlinks"><a href="https://drive.google.com/drive/folders/1najJSbfggNG818cOqpl8VgxUxNhZNY6T">Public Beta Hub</a><a href="#test">How to send notes</a></div>
+      </div>
+      <div class="p-qcard">
+        <h3>Co-develop a Tally Patch</h3>
+        <p>Join or lead a specialist field patch. Meaningful contributions earn co-authorship with ORCID and CRediT.</p>
+        <div class="p-qlinks"><a href="https://docs.google.com/spreadsheets/d/1foTpZeksnEtLp2O_ZFp81o46U-f9VnkuuDLwBp6YJ7Y">Master Patch Registry</a><a href="#patch">How patches work</a></div>
+      </div>
+      <div class="p-qcard">
+        <h3>Fund development</h3>
+        <p>One scientist runs Oscail Institute with near-zero server costs. Support buys development time and code signing.</p>
+        <div class="p-qlinks"><a href="https://ko-fi.com/oscailoffice">Support on Ko-fi</a><a href="#money">Where it goes</a></div>
+      </div>
+      <div class="p-qcard">
+        <h3>Design, UI/UX or build</h3>
+        <p>Spot confusing screens, suggest layouts or icons, or share a tested Field Patch or tool.</p>
+        <div class="p-qlinks"><a href="#design">UI/UX feedback</a><a href="#build">Build and share</a></div>
+      </div>
+      <div class="p-qcard">
+        <h3>Share the programs</h3>
+        <p>Tell a colleague, student or lab group about Tally and Gloss.</p>
+        <div class="p-qlinks"><a href="software.html">See Tally and Gloss</a><a href="#get">Contributor credit</a></div>
+      </div>
+    </div>
+    <div class="p-mailbar" id="contact">
+      <b>Send anything directly by email:</b> <a href="mailto:tally@oscail.app">tally@oscail.app</a> (Tally, patches and general) &middot; <a href="mailto:gloss@oscail.app">gloss@oscail.app</a> (Gloss feedback and translations). Because <code>@oscail.app</code> uses a <code>.app</code> domain, please check your spam folder for our replies.
+    </div>
+  </div>
+</section>
+
 <section class="v-sec p-cream" id="money">
   <div class="v-in v-split v-even">
     <div>
@@ -182,14 +236,6 @@
         <g text-anchor="middle"><text x="195" y="30" font-size="24">Running costs, near zero</text><text x="195" y="218" font-size="27">Development time</text></g>
       </svg>
     </div>
-  </div>
-</section>
-
-<section class="v-sec" id="contact">
-  <div class="v-in v-centre">
-    <h2>Write to us.</h2>
-    <p>Write to <a href="mailto:tally@oscail.app">tally@oscail.app</a> for Tally and general enquiries, or <a href="mailto:gloss@oscail.app">gloss@oscail.app</a> for Gloss.</p>
-    <p><b>Note:</b> Because <code>@oscail.app</code> uses a <code>.app</code> domain, our replies sometimes land in spam folders. Please check your spam folder for emails from <code>oscail.app</code>.</p>
   </div>
 </section>
 
@@ -279,9 +325,9 @@
       <div class="v-cardx">
         <div class="v-pic p-pic"><svg class="p-draw" viewBox="0 0 320 200" role="img" aria-label="Three tiles: a tick for testing, a globe for translation, and angle brackets for code."><rect class="s" x="30" y="60" width="80" height="80" rx="8" fill="#ffffff"/><path class="s n" d="M52 102l14 14 24-30"/><rect class="s" x="120" y="60" width="80" height="80" rx="8" fill="#dff3f8"/><circle class="s" cx="160" cy="100" r="24" fill="#ffffff"/><path class="s n" d="M136 100h48M160 76c-14 14-14 34 0 48M160 76c14 14 14 34 0 48"/><rect class="s" x="210" y="60" width="80" height="80" rx="8" fill="#e8eef5"/><path class="s n" d="M238 86l-14 14 14 14M262 86l14 14-14 14M255 80l-10 40"/></svg></div>
         <h3>Translate it</h3>
-        <p>Bring the programs into your own language, or suggest a feature you need.</p>
-        <a class="p-go" href="https://github.com/danielbradyis/Gloss/tree/main/User-Contributions"><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg>Gloss translation forms (38 languages)</a>
-        <a class="p-go" href="https://github.com/danielbradyis/tally"><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg>Tally on GitHub</a>
+        <p>Gloss already ships in 38 languages (including UK and US English). Download a fillable PDF form for your language, verify or improve any lines you want, and email it to <a href="mailto:gloss@oscail.app?subject=Gloss%20translation">gloss@oscail.app</a>. Verified edits are bundled into the next Gloss update and credited.</p>
+        <a class="p-go" href="https://github.com/danielbradyis/Gloss/tree/main/User-Contributions"><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg>Download Gloss translation forms</a>
+        <a class="p-go" href="mailto:gloss@oscail.app?subject=Gloss%20translation"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>Email a completed translation PDF</a>
       </div>
     </div>
   </div>
