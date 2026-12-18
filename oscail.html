@@ -112,19 +112,30 @@ body.t-oscail { background: #ffffff; }
   flex-direction: column;
   align-items: center;
 }
-.ed-art img {
+.ed-art svg.ed-diagram {
   display: block;
   width: 100%;
-  max-width: 590px;
+  max-width: 560px;
   height: auto;
-  -webkit-mask-image: radial-gradient(ellipse 88% 86% at 50% 50%, #000 72%, transparent 100%);
-  mask-image: radial-gradient(ellipse 88% 86% at 50% 50%, #000 72%, transparent 100%);
+  overflow: visible;
+}
+.ed-art svg.ed-diagram a.ed-node {
+  cursor: pointer;
+}
+.ed-art svg.ed-diagram a.ed-node .ed-card {
+  transition: fill .18s ease, stroke .18s ease;
+}
+.ed-art svg.ed-diagram a.ed-node:hover .ed-card,
+.ed-art svg.ed-diagram a.ed-node:focus-visible .ed-card {
+  fill: #102057;
+  stroke: #ffffff;
 }
 .ed-art figcaption {
-  margin-top: 10px;
+  margin-top: 12px;
+  padding-left: 28px;
   font-family: "Courier Prime", ui-monospace, monospace;
-  font-size: 12.5px;
-  letter-spacing: .04em;
+  font-size: 12px;
+  letter-spacing: .03em;
   color: #87a2d9;
   text-align: center;
 }
@@ -339,7 +350,7 @@ body.t-oscail { background: #ffffff; }
     gap: 36px;
   }
   .ed-hero h1 { max-width: 18ch; }
-  .ed-art img { max-width: 480px; }
+  .ed-art svg.ed-diagram { max-width: 540px; }
   .ed-prin {
     grid-template-columns: 1fr;
     margin-top: 12px;
@@ -426,18 +437,18 @@ body.t-oscail { background: #ffffff; }
 
 <header class="nav brand">
   <div class="in">
-    <a class="navmark" href="index.html" aria-label="Oscail Institute, home"><img src="img/oscail-logo-dark.svg" width="34" height="34" alt=""><span class="bn">Oscail <small>Institute</small></span></a>
+    <a class="navmark" href="/" aria-label="Oscail Institute, home"><img src="img/oscail-logo-dark.svg" width="34" height="34" alt=""><span class="bn">Oscail <small>Institute</small></span></a>
     <nav id="navLinks" aria-label="Main">
       <div class="dd">
-        <a href="software.html">Software</a><button type="button" class="ddb" aria-expanded="false" aria-controls="ddSoft" aria-label="Software menu"><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></button>
-        <div class="ddm" id="ddSoft"><a href="tally.html"><b>Tally</b><span>Statistics from design to report</span></a><a href="gloss.html"><b>Gloss</b><span>Read, mark up and prepare PDFs</span></a></div>
+        <a href="/software">Software</a><button type="button" class="ddb" aria-expanded="false" aria-controls="ddSoft" aria-label="Software menu"><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></button>
+        <div class="ddm" id="ddSoft"><a href="/tally"><b>Tally</b><span>Statistics from design to report</span></a><a href="/gloss"><b>Gloss</b><span>Read, mark up and prepare PDFs</span></a></div>
       </div>
-      <a href="verified.html">Verification</a>
-      <a href="about.html">About</a>
-      <a href="contribute.html">Contribute</a>
-      <a class="only-m" href="support.html">Support</a>
+      <a href="/verified">Verification</a>
+      <a href="/about">About</a>
+      <a href="/contribute">Contribute</a>
+      <a class="only-m" href="/support">Support</a>
     </nav>
-    <div class="acts"><a class="btn sup" href="support.html">Support</a><a class="btn dl" href="#releases">Download</a></div>
+    <div class="acts"><a class="btn sup" href="/support">Support</a><a class="btn dl" href="#releases">Download</a></div>
     <button class="menu" type="button" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
   </div>
 </header>
@@ -456,13 +467,181 @@ body.t-oscail { background: #ffffff; }
       <p class="ed-lead">An independent open-source software institute. We build free, offline tools from the ground up around real human needs, verified with automated tests and shared openly forever.</p>
       <div class="ed-actions">
         <a class="ed-primary" href="#releases">Explore software<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        <a class="ed-link-dark" href="about.html">About the institute</a>
-        <a class="ed-link-dark" href="verified.html">How we verify</a>
+        <a class="ed-link-dark" href="/about">About the institute</a>
+        <a class="ed-link-dark" href="/verified">How we verify</a>
       </div>
     </div>
     <figure class="ed-art">
-      <img src="img/oscail-hero.jpg" width="1152" height="864" fetchpriority="high" alt="Geometric scientific figure of concentric measurement rings, radial arcs and four warm amber focal points on deep midnight navy.">
-      <figcaption>Independent &middot; Offline-first &middot; MIT licence</figcaption>
+      <svg class="ed-diagram" viewBox="0 0 560 476" width="560" height="476" role="img" aria-label="How Oscail Institute works: open MIT building blocks feed into standalone tools Gloss and Tally, verified by more than 16,600 automated tests against R and SciPy, running offline on your own computer with no accounts or paywalls.">
+        <defs>
+          <clipPath id="ed-clip-gloss">
+            <rect x="48" y="152" width="240" height="98" rx="10"/>
+          </clipPath>
+          <clipPath id="ed-clip-tally">
+            <rect x="304" y="152" width="240" height="98" rx="10"/>
+          </clipPath>
+          <marker id="ed-arr-teal" viewBox="0 0 8 8" refX="4" refY="7" markerWidth="7" markerHeight="7" orient="0">
+            <path d="M1 1.5 L4 6.5 L7 1.5" fill="none" stroke="#22b8cf" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </marker>
+          <marker id="ed-arr-blue" viewBox="0 0 8 8" refX="4" refY="7" markerWidth="7" markerHeight="7" orient="0">
+            <path d="M1 1.5 L4 6.5 L7 1.5" fill="none" stroke="#5b8cff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </marker>
+          <marker id="ed-arr-amber" viewBox="0 0 8 8" refX="4" refY="7" markerWidth="7" markerHeight="7" orient="0">
+            <path d="M1 1.5 L4 6.5 L7 1.5" fill="none" stroke="#f5a524" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </marker>
+          <marker id="ed-arr-ice" viewBox="0 0 8 8" refX="4" refY="7" markerWidth="7" markerHeight="7" orient="0">
+            <path d="M1 1.5 L4 6.5 L7 1.5" fill="none" stroke="#dbe7ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </marker>
+        </defs>
+
+        <!-- Clean vertical step-rail segments between step numbers -->
+        <line x1="20" y1="32" x2="20" y2="160" stroke="rgba(130, 172, 255, 0.2)" stroke-width="1" stroke-dasharray="2 4"/>
+        <line x1="20" y1="184" x2="20" y2="302" stroke="rgba(130, 172, 255, 0.2)" stroke-width="1" stroke-dasharray="2 4"/>
+        <line x1="20" y1="326" x2="20" y2="408" stroke="rgba(130, 172, 255, 0.2)" stroke-width="1" stroke-dasharray="2 4"/>
+
+        <!-- ==================== TIER 01: OPEN BUILDING BLOCKS ==================== -->
+        <text x="20" y="24" text-anchor="middle" font-family="Courier Prime, ui-monospace, monospace" font-size="12" font-weight="700" fill="#5b8cff">01</text>
+        <text x="48" y="24" font-family="Courier Prime, ui-monospace, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#89a8e0">OPEN BUILDING BLOCKS</text>
+        <text x="544" y="24" text-anchor="end" font-family="Courier Prime, ui-monospace, monospace" font-size="11" letter-spacing="0.8" fill="#6384c4">MIT LICENCE</text>
+
+        <a class="ed-node" href="/construction-site" aria-label="Open building blocks on the construction site">
+          <!-- Tile 1: Randomiser -->
+          <rect class="ed-card" x="48" y="36" width="116" height="68" rx="8" fill="#0b1742" stroke="rgba(130, 172, 255, 0.24)" stroke-width="1"/>
+          <g transform="translate(95, 48)">
+            <rect x="1" y="1" width="8" height="8" rx="2" fill="none" stroke="#89a8e0" stroke-width="1.4"/>
+            <rect x="13" y="1" width="8" height="8" rx="2" fill="#f5a524" fill-opacity="0.2" stroke="#f5a524" stroke-width="1.4"/>
+            <rect x="1" y="13" width="8" height="8" rx="2" fill="#22b8cf" fill-opacity="0.2" stroke="#22b8cf" stroke-width="1.4"/>
+            <rect x="13" y="13" width="8" height="8" rx="2" fill="none" stroke="#89a8e0" stroke-width="1.4"/>
+          </g>
+          <text x="106" y="91" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.5" font-weight="500" fill="#e6eeff">Randomiser</text>
+          <circle cx="106" cy="104" r="2.5" fill="#5b8cff"/>
+
+          <!-- Tile 2: Layout grid -->
+          <rect class="ed-card" x="174.5" y="36" width="116" height="68" rx="8" fill="#0b1742" stroke="rgba(130, 172, 255, 0.24)" stroke-width="1"/>
+          <g transform="translate(221.5, 48)">
+            <rect x="1" y="1" width="20" height="7" rx="1.5" fill="#5b8cff" fill-opacity="0.22" stroke="#5b8cff" stroke-width="1.4"/>
+            <rect x="1" y="11" width="9" height="10" rx="1.5" fill="none" stroke="#89a8e0" stroke-width="1.4"/>
+            <rect x="13" y="11" width="8" height="10" rx="1.5" fill="none" stroke="#22b8cf" stroke-width="1.4"/>
+          </g>
+          <text x="232.5" y="91" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.5" font-weight="500" fill="#e6eeff">Layout grid</text>
+          <circle cx="232.5" cy="104" r="2.5" fill="#5b8cff"/>
+
+          <!-- Tile 3: Save format -->
+          <rect class="ed-card" x="301.5" y="36" width="116" height="68" rx="8" fill="#0b1742" stroke="rgba(130, 172, 255, 0.24)" stroke-width="1"/>
+          <g transform="translate(348.5, 48)">
+            <path d="M4 1h10l5 5v15H4z" fill="none" stroke="#89a8e0" stroke-width="1.4" stroke-linejoin="round"/>
+            <path d="M14 1v5h5" fill="none" stroke="#22b8cf" stroke-width="1.4" stroke-linejoin="round"/>
+            <line x1="7.5" y1="11.5" x2="15.5" y2="11.5" stroke="#5b8cff" stroke-width="1.4" stroke-linecap="round"/>
+            <line x1="7.5" y1="15.5" x2="13" y2="15.5" stroke="#89a8e0" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+          <text x="359.5" y="91" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.5" font-weight="500" fill="#e6eeff">Save format</text>
+          <circle cx="359.5" cy="104" r="2.5" fill="#5b8cff"/>
+
+          <!-- Tile 4: Theme & icons -->
+          <rect class="ed-card" x="428" y="36" width="116" height="68" rx="8" fill="#0b1742" stroke="rgba(130, 172, 255, 0.24)" stroke-width="1"/>
+          <g transform="translate(475, 48)">
+            <circle cx="7.5" cy="8.5" r="5.5" fill="#22b8cf" fill-opacity="0.18" stroke="#22b8cf" stroke-width="1.4"/>
+            <rect x="10.5" y="10.5" width="9.5" height="9.5" rx="2" fill="#0b1742" stroke="#e6eeff" stroke-width="1.4"/>
+            <circle cx="15.25" cy="15.25" r="1.6" fill="#f5a524"/>
+          </g>
+          <text x="486" y="91" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.5" font-weight="500" fill="#e6eeff">Theme &amp; icons</text>
+          <circle cx="486" cy="104" r="2.5" fill="#5b8cff"/>
+        </a>
+
+        <!-- ==================== CONNECTOR 01 -> 02 ==================== -->
+        <path d="M106 106.5 V121 H486 V106.5 M232.5 106.5 V121 M359.5 106.5 V121" fill="none" stroke="rgba(122, 165, 255, 0.42)" stroke-width="1.25"/>
+        <line x1="168" y1="121" x2="168" y2="149" stroke="#22b8cf" stroke-width="1.5" marker-end="url(#ed-arr-teal)"/>
+        <circle cx="168" cy="121" r="2.8" fill="#22b8cf"/>
+        <line x1="424" y1="121" x2="424" y2="149" stroke="#5b8cff" stroke-width="1.5" marker-end="url(#ed-arr-blue)"/>
+        <circle cx="424" cy="121" r="2.8" fill="#5b8cff"/>
+
+        <!-- ==================== TIER 02: STANDALONE TOOLS ==================== -->
+        <text x="20" y="176" text-anchor="middle" font-family="Courier Prime, ui-monospace, monospace" font-size="12" font-weight="700" fill="#22b8cf">02</text>
+
+        <!-- Gloss card -->
+        <a class="ed-node" href="/gloss" aria-label="Gloss PDF reader and notes">
+          <rect class="ed-card" x="48" y="152" width="240" height="98" rx="10" fill="#0b1742" stroke="rgba(34, 184, 207, 0.38)" stroke-width="1.2"/>
+          <rect x="48" y="152" width="240" height="3.5" fill="#22b8cf" clip-path="url(#ed-clip-gloss)"/>
+          <g transform="translate(64, 171)">
+            <rect x="0" y="0" width="36" height="36" rx="8" fill="rgba(34, 184, 207, 0.14)" stroke="rgba(34, 184, 207, 0.45)" stroke-width="1"/>
+            <path d="M11 8h10l6 6v14a1.5 1.5 0 0 1-1.5 1.5h-14.5A1.5 1.5 0 0 1 9.5 28V9.5A1.5 1.5 0 0 1 11 8z" fill="none" stroke="#e6eeff" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M21 8v6h6" fill="none" stroke="#22b8cf" stroke-width="1.5" stroke-linejoin="round"/>
+            <rect x="13" y="19" width="10" height="3.5" rx="1" fill="#22b8cf"/>
+          </g>
+          <text x="112" y="187" font-family="Lexend, sans-serif" font-size="18.5" font-weight="600" fill="#ffffff">Gloss</text>
+          <text x="272" y="185" text-anchor="end" font-family="Courier Prime, ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#22b8cf">v1.0.0</text>
+          <text x="112" y="206" font-family="Lexend, sans-serif" font-size="13" font-weight="300" fill="#bfd1f7">PDF reader &amp; notes</text>
+          <line x1="64" y1="221" x2="272" y2="221" stroke="rgba(130, 172, 255, 0.16)" stroke-width="1"/>
+          <text x="64" y="238" font-family="Courier Prime, ui-monospace, monospace" font-size="11" fill="#89a8e0">Portable &#183; Redact &#183; 38 languages</text>
+        </a>
+
+        <!-- Tally card -->
+        <a class="ed-node" href="/tally" aria-label="Tally experimental design and statistics">
+          <rect class="ed-card" x="304" y="152" width="240" height="98" rx="10" fill="#0b1742" stroke="rgba(91, 140, 255, 0.42)" stroke-width="1.2"/>
+          <rect x="304" y="152" width="240" height="3.5" fill="#5b8cff" clip-path="url(#ed-clip-tally)"/>
+          <g transform="translate(320, 171)">
+            <rect x="0" y="0" width="36" height="36" rx="8" fill="rgba(91, 140, 255, 0.16)" stroke="rgba(91, 140, 255, 0.48)" stroke-width="1"/>
+            <line x1="9" y1="26" x2="27" y2="26" stroke="#89a8e0" stroke-width="1.4" stroke-linecap="round"/>
+            <line x1="13" y1="12" x2="13" y2="22" stroke="#5b8cff" stroke-width="1.6" stroke-linecap="round"/>
+            <circle cx="13" cy="17" r="2.2" fill="#e6eeff"/>
+            <line x1="18.5" y1="9" x2="18.5" y2="20" stroke="#22b8cf" stroke-width="1.6" stroke-linecap="round"/>
+            <circle cx="18.5" cy="14" r="2.2" fill="#f5a524"/>
+            <line x1="24" y1="14" x2="24" y2="23" stroke="#5b8cff" stroke-width="1.6" stroke-linecap="round"/>
+            <circle cx="24" cy="18.5" r="2.2" fill="#e6eeff"/>
+          </g>
+          <text x="368" y="187" font-family="Lexend, sans-serif" font-size="18.5" font-weight="600" fill="#ffffff">Tally</text>
+          <text x="528" y="185" text-anchor="end" font-family="Courier Prime, ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#7aa5ff">v1.0-beta</text>
+          <text x="368" y="206" font-family="Lexend, sans-serif" font-size="13" font-weight="300" fill="#bfd1f7">Design &amp; statistics</text>
+          <line x1="320" y1="221" x2="528" y2="221" stroke="rgba(130, 172, 255, 0.16)" stroke-width="1"/>
+          <text x="320" y="238" font-family="Courier Prime, ui-monospace, monospace" font-size="11" fill="#89a8e0">220+ methods &#183; Plain language</text>
+        </a>
+
+        <!-- ==================== CONNECTOR 02 -> 03 ==================== -->
+        <path d="M168 250 V266 H424 V250" fill="none" stroke="rgba(122, 165, 255, 0.42)" stroke-width="1.25"/>
+        <line x1="296" y1="266" x2="296" y2="287" stroke="#f5a524" stroke-width="1.5" marker-end="url(#ed-arr-amber)"/>
+        <circle cx="296" cy="266" r="2.8" fill="#f5a524"/>
+
+        <!-- ==================== TIER 03: VERIFIED BY AUTOMATED TESTS ==================== -->
+        <text x="20" y="318" text-anchor="middle" font-family="Courier Prime, ui-monospace, monospace" font-size="12" font-weight="700" fill="#f5a524">03</text>
+
+        <a class="ed-node" href="/verified" aria-label="How Oscail verifies its software with automated tests">
+          <rect class="ed-card" x="48" y="290" width="496" height="78" rx="10" fill="#0b1742" stroke="rgba(245, 165, 36, 0.44)" stroke-width="1.2"/>
+          <g transform="translate(64, 307)">
+            <rect x="0" y="0" width="38" height="38" rx="8" fill="rgba(245, 165, 36, 0.12)" stroke="rgba(245, 165, 36, 0.48)" stroke-width="1"/>
+            <path d="M11.5 19.5 L16.8 24.8 L27 13.5" fill="none" stroke="#f5a524" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <text x="116" y="320" font-family="Lexend, sans-serif" font-size="15.5" font-weight="600" fill="#ffffff">Verified by automated tests</text>
+          <text x="528" y="320" text-anchor="end" font-family="Courier Prime, ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#f5a524">16,600+ checks</text>
+          <text x="116" y="341" font-family="Lexend, sans-serif" font-size="13" font-weight="300" fill="#bfd1f7">Methods checked against R, SciPy, statsmodels &amp; mpmath</text>
+          <g stroke="rgba(245, 165, 36, 0.34)" stroke-width="1">
+            <line x1="116" y1="356" x2="528" y2="356" stroke-opacity="0.35"/>
+            <line x1="116" y1="352" x2="116" y2="356"/>
+            <line x1="185" y1="353" x2="185" y2="356"/>
+            <line x1="254" y1="352" x2="254" y2="356"/>
+            <line x1="322" y1="353" x2="322" y2="356"/>
+            <line x1="391" y1="352" x2="391" y2="356"/>
+            <line x1="460" y1="353" x2="460" y2="356"/>
+            <line x1="528" y1="352" x2="528" y2="356"/>
+          </g>
+        </a>
+
+        <!-- ==================== CONNECTOR 03 -> 04 ==================== -->
+        <line x1="296" y1="368" x2="296" y2="393" stroke="#dbe7ff" stroke-width="1.5" marker-end="url(#ed-arr-ice)"/>
+
+        <!-- ==================== TIER 04: YOUR COMPUTER, OFFLINE ==================== -->
+        <text x="20" y="424" text-anchor="middle" font-family="Courier Prime, ui-monospace, monospace" font-size="12" font-weight="700" fill="#dbe7ff">04</text>
+
+        <rect x="48" y="396" width="496" height="74" rx="10" fill="#0f1f54" stroke="rgba(219, 231, 255, 0.36)" stroke-width="1.2"/>
+        <g transform="translate(64, 414)">
+          <rect x="0" y="0" width="38" height="38" rx="8" fill="rgba(219, 231, 255, 0.1)" stroke="rgba(219, 231, 255, 0.32)" stroke-width="1"/>
+          <rect x="9" y="10" width="20" height="13" rx="2" fill="none" stroke="#e6eeff" stroke-width="1.5"/>
+          <line x1="6.5" y1="26.5" x2="31.5" y2="26.5" stroke="#e6eeff" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="19" cy="16.5" r="2.2" fill="#22b8cf"/>
+        </g>
+        <text x="116" y="427" font-family="Lexend, sans-serif" font-size="15.5" font-weight="600" fill="#ffffff">Runs locally on your computer</text>
+        <text x="116" y="449" font-family="Courier Prime, ui-monospace, monospace" font-size="12" fill="#a8c4f7">Offline-first  &#183;  No accounts  &#183;  No paywalls  &#183;  &#8364;0</text>
+      </svg>
+      <figcaption>Fig. 1 &middot; How Oscail software is built, verified and shared</figcaption>
     </figure>
   </div>
 </section>
@@ -471,7 +650,7 @@ body.t-oscail { background: #ffffff; }
   <div class="ed-in">
     <div class="ed-head">
       <h2>How Oscail works</h2>
-      <a class="ed-link" href="about.html">Read our mission<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="ed-link" href="/about">Read our mission<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
     <div class="ed-prin">
       <div class="ed-prin-item">
@@ -497,7 +676,7 @@ body.t-oscail { background: #ffffff; }
   <div class="ed-in">
     <div class="ed-head">
       <h2>Current releases</h2>
-      <a class="ed-link" href="software.html">All software<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="ed-link" href="/software">All software<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
     <ul class="ed-list">
       <li class="ed-row">
@@ -510,8 +689,8 @@ body.t-oscail { background: #ffffff; }
         </div>
         <p class="ed-desc">Offline PDF reader, multi-document note-taker and permanent redactor. Portable with no installer required, pen-drive ready, and translated into 38 languages.</p>
         <div class="ed-row-acts">
-          <a class="ed-dl" href="gloss.html#download"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Download</a>
-          <a class="ed-link" href="gloss.html">About Gloss</a>
+          <a class="ed-dl" href="/gloss#download"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Download</a>
+          <a class="ed-link" href="/gloss">About Gloss</a>
           <a class="ed-link" href="https://github.com/danielbradyis/Gloss">GitHub</a>
         </div>
       </li>
@@ -526,7 +705,7 @@ body.t-oscail { background: #ffffff; }
         <p class="ed-desc">Experimental design, statistical analysis and reporting. Describe your experiment and data in plain words instead of hunting for a test; more than 220 methods verified against R and SciPy.</p>
         <div class="ed-row-acts">
           <a class="ed-dl" href="https://github.com/danielbradyis/tally/releases/download/v1.0-beta/Tally_1.0.0-beta.1_x64-setup.exe"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Download</a>
-          <a class="ed-link" href="tally.html">About Tally</a>
+          <a class="ed-link" href="/tally">About Tally</a>
           <a class="ed-link" href="https://github.com/danielbradyis/tally">GitHub</a>
         </div>
       </li>
@@ -547,7 +726,7 @@ body.t-oscail { background: #ffffff; }
         </div>
         <p class="ed-desc">Standalone open modular pieces behind our software, including the randomiser, layout grid, save format, theme and icon set, published so anyone can inspect or reuse them.</p>
         <div class="ed-row-acts">
-          <a class="ed-link" href="construction-site.html">Construction site<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="ed-link" href="/construction-site">Construction site<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </li>
     </ul>
@@ -560,12 +739,12 @@ body.t-oscail { background: #ffffff; }
       <div class="ed-col">
         <h2>Contribute to the work</h2>
         <p>Help translate Gloss or Tally into your language, co-develop a specialist Tally Patch with ORCID and CRediT authorship, test beta releases, or improve interface and figure design.</p>
-        <a class="ed-link" href="contribute.html">View open jobs and files<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="ed-link" href="/contribute">View open jobs and files<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
       <div class="ed-col">
         <h2>Support independence</h2>
         <p>Oscail Institute is independent and free of investor or advertising pressure. Contributions cover Windows and macOS code-signing certificates and keep every release free forever.</p>
-        <a class="ed-link" href="support.html">Support Oscail Institute<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="ed-link" href="/support">Support Oscail Institute<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
     </div>
   </div>
@@ -578,9 +757,9 @@ body.t-oscail { background: #ffffff; }
   <div class="in">
     <div class="cols">
       <div><span class="brandrow"><img src="img/oscail-logo.svg" width="32" height="32" alt=""><span class="bn">Oscail <small>Institute</small></span></span><span>An independent open-source software institute. Today's Technology Transforming Tomorrow.</span></div>
-      <div><b>Software</b><a href="software.html">All software</a><a href="tally.html">Tally</a><a href="gloss.html">Gloss</a><a href="download.html">Download Tally</a><a href="gloss.html#download">Download Gloss</a></div>
-      <div><b>Verification</b><a href="verified.html">How Tally is verified</a><a href="verified.html#sources">Sources</a></div>
-      <div><b>Institute</b><a href="about.html">About and mission</a><a href="support.html">Support</a><a href="contribute.html">Contribute</a><a href="construction-site.html">Construction site</a><a href="https://github.com/danielbradyis/tally">Tally on GitHub</a><a href="https://github.com/danielbradyis/Gloss">Gloss on GitHub</a><a href="mailto:tally@oscail.app">tally@oscail.app</a><a href="mailto:gloss@oscail.app">gloss@oscail.app</a></div>
+      <div><b>Software</b><a href="/software">All software</a><a href="/tally">Tally</a><a href="/gloss">Gloss</a><a href="/download">Download Tally</a><a href="/gloss#download">Download Gloss</a></div>
+      <div><b>Verification</b><a href="/verified">How Tally is verified</a><a href="/verified#sources">Sources</a></div>
+      <div><b>Institute</b><a href="/about">About and mission</a><a href="/support">Support</a><a href="/contribute">Contribute</a><a href="/construction-site">Construction site</a><a href="https://github.com/danielbradyis/tally">Tally on GitHub</a><a href="https://github.com/danielbradyis/Gloss">Gloss on GitHub</a><a href="mailto:tally@oscail.app">tally@oscail.app</a><a href="mailto:gloss@oscail.app">gloss@oscail.app</a></div>
     </div>
     <div class="base"><span>MIT licence. Online features send data only with your consent.</span><span>Copyright (c) 2026 Daniel Brady</span></div>
   </div>

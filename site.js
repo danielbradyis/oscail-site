@@ -2,6 +2,12 @@
    MIT License, Copyright (c) 2026 Daniel Brady.
    Page-only scripts (figures, scroll-in effects) stay in the page's own <script>. */
 (function () {
+  /* keep web addresses clean without .html when served over HTTP(S) */
+  if (/^https?:$/.test(location.protocol) && /\.html$/i.test(location.pathname)) {
+    const cleanPath = location.pathname.replace(/\/(index|oscail)\.html$/i, '/').replace(/\.html$/i, '');
+    try { history.replaceState(null, '', cleanPath + location.search + location.hash); } catch (_) {}
+  }
+
   const nav = document.querySelector('.nav');
   if (!nav) return;
   const mark = nav.querySelector('.navmark'), mb = document.getElementById('menuBtn'), links = document.getElementById('navLinks');
