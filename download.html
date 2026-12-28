@@ -35,6 +35,11 @@
   .p-more .v-btn, .v-top .v-btn { width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { .p-drop { animation: none; } }
+/* beta banner, Tally and download pages */
+.p-beta { background: #ffd166; color: #0f172a; border-bottom: 2.5px solid #0f172a; font-size: 17px; line-height: 1.45; }
+.p-beta p { max-width: 1180px; margin: 0 auto; padding: 14px 24px; text-align: center; color: inherit; text-wrap: balance; }
+.p-beta b { font-weight: 700; }
+.p-beta a { color: inherit; font-weight: 600; text-decoration: underline; }
 </style>
 </head>
 <body>
@@ -113,6 +118,8 @@
 
 
 <main id="top">
+
+<aside class="p-beta" aria-label="Beta notice"><p><b>Tally is in beta.</b> Please confirm your results independently and tell us what you find: <a href="mailto:tally@oscail.app">tally@oscail.app</a>. Your feedback shapes the next version.</p></aside>
 
 <section class="v-hero">
   <div class="v-in">
