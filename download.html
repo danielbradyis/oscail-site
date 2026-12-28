@@ -40,6 +40,13 @@
 .p-beta p { max-width: 1180px; margin: 0 auto; padding: 14px 24px; text-align: center; color: inherit; text-wrap: balance; }
 .p-beta b { font-weight: 700; }
 .p-beta a { color: inherit; font-weight: 600; text-decoration: underline; }
+/* update steps with screenshots */
+.p-upd { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; margin-top: 32px; list-style: none; padding: 0; }
+.p-upd li { background: #ffffff; border: 2px solid #0f172a; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
+.p-upd b { font-size: 18px; color: #0f172a; }
+.p-upd p { margin: 0; font-size: 15.5px; line-height: 1.5; color: #334155; }
+.p-upd img { width: 100%; height: auto; border: 1.5px solid #cbd5e1; border-radius: 8px; display: block; margin-top: auto; }
+@media (max-width: 780px) { .p-upd { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -200,6 +207,27 @@
       </li>
       <li><b>Open Tally</b>Start it from the Start menu, then describe your first experiment in plain words.
         <svg viewBox="0 0 300 170" aria-hidden="true" focusable="false"><g font-family="Lexend,sans-serif"><rect x="1.5" y="1.5" width="297" height="167" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="2.5"/><path d="M1.5 30h297" stroke="#0f172a" stroke-width="2.5"/><rect x="12" y="9" width="14" height="14" rx="4" fill="#2a5b8c"/><text x="34" y="21" font-size="12" font-weight="600" fill="#0f172a">Tally</text><g font-size="11" fill="#64748b"><text x="22" y="56">Who</text><text x="22" y="100">You change</text><text x="22" y="144">You measure</text></g><g font-size="14" font-weight="600" fill="#0f172a"><text x="110" y="57">Year 9 pupils</text><text x="110" y="101">Teaching method</text><text x="110" y="145">Maths test score</text></g><path d="M22 72h256M22 116h256" stroke="#dbe4f5" stroke-width="1.5"/></g></svg>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="v-sec v-band" id="updates">
+  <div class="v-in">
+    <div class="v-head v-centre">
+      <h2>Check for updates regularly.</h2>
+      <p style="max-width:44em">We push updates to Tally regularly during the Public Beta. Please check for updates very regularly (weekly or more) so you always have the latest fixes, tests and improvements. Tally never connects to the internet in the background without asking you first.</p>
+    </div>
+    <ol class="p-upd">
+      <li>
+        <b>1. Open Help, then About Tally</b>
+        <p>Click <strong>Help</strong> in the top-right corner of the Tally window and choose <strong>About Tally</strong>.</p>
+        <img src="img/tally-help-about.png" alt="Tally window with the Help menu open showing About Tally at the bottom" loading="lazy">
+      </li>
+      <li>
+        <b>2. Click Check for updates</b>
+        <p>In the <strong>About Tally</strong> window, click <strong>Check for updates</strong>. Every update is verified against our signing key before anything installs.</p>
+        <img src="img/tally-check-updates.png" alt="About Tally window showing the Check for updates button" loading="lazy">
       </li>
     </ol>
   </div>
