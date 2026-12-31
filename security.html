@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Security, privacy and university IT guide for Oscail Institute software (Tally and Gloss). 100% offline, open source, zero telemetry, with SHA-256 checksums and a zero-install browser option.">
+<title>Security &amp; University IT · Oscail Institute</title>
+<link rel="icon" href="img/oscail-favicon.svg">
+<!-- MIT License, Copyright (c) 2026 Daniel Brady.
+     Fonts: Lexend and Courier Prime are bundled in fonts/ (SIL Open Font License); no font host is contacted. -->
+<link rel="preload" href="fonts/lexend-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="v7.css">
+<link rel="stylesheet" href="inst.css">
+
+<style>
+.s-mono { font-family: "Courier Prime", ui-monospace, monospace; font-size: 14px; word-break: break-all; background: #f2f6ff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 10px 14px; color: #0f172a; display: block; margin-top: 8px; }
+.s-tab { width: 100%; border-collapse: collapse; background: #ffffff; border: 2px solid #0f172a; border-radius: 12px; overflow: hidden; margin-top: 24px; }
+.s-tab th, .s-tab td { text-align: left; padding: 14px 18px; border-bottom: 1px solid #cbd5e1; font-size: 15.5px; line-height: 1.5; vertical-align: top; }
+.s-tab th { width: 28%; font-weight: 700; color: #0f172a; background: #f8fafc; }
+.s-tab tr:last-child th, .s-tab tr:last-child td { border-bottom: 0; }
+.s-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 28px; }
+.s-card { background: #ffffff; border: 2px solid #0f172a; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 10px; }
+.s-card h3 { font-size: 19px; color: #0f172a; margin: 0; }
+.s-card p { margin: 0; font-size: 15.5px; line-height: 1.55; color: #334155; }
+.s-card a { color: var(--acc); font-weight: 600; }
+@media (max-width: 780px) {
+  .s-grid { grid-template-columns: 1fr; }
+  .s-tab th, .s-tab td { display: block; width: 100%; padding: 10px 14px; }
+  .s-tab th { border-bottom: 0; padding-bottom: 4px; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M4 14.5V20h13a3 3 0 0 0 3-3v-2.5"/><path d="M12 3.5v13M8 14l4 2.5 4-2.5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="M9.5 6l6 6-6 6"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><path d="M4 20.5v-6a3 3 0 0 1 3-3h13v6a3 3 0 0 1-3 3z"/><path d="M9 9V6.5a3 3 0 0 1 6 0V9"/><circle cx="12" cy="16" r="0.5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 14l5 3 10-10"/></symbol>
+</svg>
+
+<header class="nav brand">
+  <div class="in">
+    <a class="navmark" href="/" aria-label="Oscail Institute, home"><img src="img/oscail-logo-dark.svg" width="34" height="34" alt=""><span class="bn">Oscail <small>Institute</small></span></a>
+    <nav id="navLinks" aria-label="Main">
+      <div class="dd">
+        <a href="/software">Software</a><button type="button" class="ddb" aria-expanded="false" aria-controls="ddSoft" aria-label="Software menu"><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></button>
+        <div class="ddm" id="ddSoft"><a href="/tally"><b>Tally</b><span>Statistics from design to report</span></a><a href="/gloss"><b>Gloss</b><span>Read, mark up and prepare PDFs</span></a></div>
+      </div>
+      <a href="/verified">Verification</a>
+      <a href="/about">About</a>
+      <a href="/contribute">Contribute</a>
+      <a class="only-m" href="/support">Support</a>
+    </nav>
+    <div class="acts"><a class="btn sup" href="/support">Support</a><a class="btn dl" href="/download">Download</a></div>
+    <button class="menu" type="button" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="v-hero">
+  <div class="v-in">
+    <div class="v-top">
+      <div>
+        <h1>Security &amp; <em>University IT.</em></h1>
+      </div>
+      <div>
+        <p class="v-say">A plain-language summary you can share with colleagues, IT teams and Data Protection Officers.</p>
+        <a class="v-btn" href="https://github.com/danielbradyis/tally/releases/download/v1.0.0-beta.2/Tally-1.0.0-beta.2-Mac-and-Web.html"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Zero-install browser file</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="v-sec v-band" id="summary">
+  <div class="v-in">
+    <div class="v-head">
+      <h2>At a glance for IT &amp; Data Protection Officers.</h2>
+      <p>Both <strong>Tally</strong> (statistics) and <strong>Gloss</strong> (PDF reading and redaction) are designed from the ground up for sensitive academic, clinical and unpublished research data.</p>
+    </div>
+    <table class="s-tab">
+      <tbody>
+        <tr>
+          <th>Where your data live</th>
+          <td>100% on your own computer. Neither Tally nor Gloss uploads datasets, PDFs, results or figures to any server.</td>
+        </tr>
+        <tr>
+          <th>Accounts &amp; telemetry</th>
+          <td>None. No sign-up, no login, no analytics, no crash reporters and no tracking cookies.</td>
+        </tr>
+        <tr>
+          <th>Network access</th>
+          <td>Runs completely offline. Tally only contacts GitHub when you explicitly click <strong>Help &gt; About Tally &gt; Check for updates</strong>, and every update is verified against Oscail Institute's embedded signing key before installing.</td>
+        </tr>
+        <tr>
+          <th>GDPR &amp; ethics compliance</th>
+          <td>Because no personal or research data leave the user's device, Oscail Institute never acts as a data processor and receives zero user data.</td>
+        </tr>
+        <tr>
+          <th>Administrator rights</th>
+          <td>Not required. The Windows installer installs per-user, and Tally also ships as a single self-contained HTML file that runs directly inside Chrome, Edge or Firefox with zero installation.</td>
+        </tr>
+        <tr>
+          <th>Source code &amp; licence</th>
+          <td>Fully open source under the MIT licence: <a href="https://github.com/danielbradyis/tally">github.com/danielbradyis/tally</a> and <a href="https://github.com/danielbradyis/Gloss">github.com/danielbradyis/Gloss</a>.</td>
+        </tr>
+        <tr>
+          <th>Security contact</th>
+          <td><a href="mailto:tally@oscail.app">tally@oscail.app</a> (Tally) or <a href="mailto:gloss@oscail.app">gloss@oscail.app</a> (Gloss).</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="v-sec v-tint" id="smartscreen">
+  <div class="v-in">
+    <div class="v-head">
+      <h2>Why Windows shows a blue warning box (and how to skip installing).</h2>
+    </div>
+    <div class="s-grid">
+      <div class="s-card">
+        <h3>Why "Windows protected your PC" appears</h3>
+        <p>Windows SmartScreen shows a blue warning box for every new free, open-source Windows installer until it is signed with a commercial Microsoft code-signing certificate. The message means the publisher is new to Microsoft, not that a virus was found.</p>
+        <p>We are working towards adding commercial code signing as community support grows.</p>
+      </div>
+      <div class="s-card">
+        <h3>Option for locked-down university laptops</h3>
+        <p>If you prefer not to install an <code>.exe</code> file (or your university computer blocks installers), download the single-file offline HTML version instead: <a href="https://github.com/danielbradyis/tally/releases/download/v1.0.0-beta.2/Tally-1.0.0-beta.2-Mac-and-Web.html">Tally-1.0.0-beta.2-Mac-and-Web.html</a>.</p>
+        <p>Double-click it to open Tally directly inside your web browser. Nothing is installed, no administrator rights are needed, and it runs inside your browser's built-in sandbox.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="v-sec v-band" id="verify">
+  <div class="v-in">
+    <div class="v-head">
+      <h2>Verify your download independently (v1.0.0-beta.2).</h2>
+      <p>Every public release includes SHA-256 checksums so you or your IT team can verify that a downloaded file is bit-for-bit identical to the official release on GitHub.</p>
+    </div>
+    <div class="s-grid">
+      <div class="s-card">
+        <h3>Windows installer (<code>Tally-1.0.0-beta.2-Setup.exe</code>)</h3>
+        <p>SHA-256 checksum:</p>
+        <code class="s-mono">de32a226befb38158900668e06f74d1c10d42818d7345454c87c084d99289ed9</code>
+        <p>Check in Windows PowerShell:</p>
+        <code class="s-mono">Get-FileHash .\Tally-1.0.0-beta.2-Setup.exe -Algorithm SHA256</code>
+        <p><a href="https://www.virustotal.com/gui/file/de32a226befb38158900668e06f74d1c10d42818d7345454c87c084d99289ed9" rel="noopener">Inspect this hash on VirusTotal</a> · <a href="https://github.com/danielbradyis/tally/releases/tag/v1.0.0-beta.2" rel="noopener">GitHub Release &amp; SHA256SUMS.txt</a></p>
+      </div>
+      <div class="s-card">
+        <h3>Offline browser file (<code>Tally-1.0.0-beta.2-Mac-and-Web.html</code>)</h3>
+        <p>SHA-256 checksum:</p>
+        <code class="s-mono">81c5aada32d2507c64ed22b3f995554283d55cb936c92f6754919a822713e56c</code>
+        <p>Check in Windows PowerShell:</p>
+        <code class="s-mono">Get-FileHash .\Tally-1.0.0-beta.2-Mac-and-Web.html -Algorithm SHA256</code>
+        <p>Works offline on Windows, macOS and Linux in Chrome, Edge, Firefox or Safari.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="v-close">
+  <div class="v-in">
+    <h2>Open code, verified numbers, zero cloud.</h2>
+    <p>Questions from your IT team or department are always welcome at <a href="mailto:tally@oscail.app" style="color:#ffffff;text-decoration:underline">tally@oscail.app</a>.</p>
+    <div class="p-more" style="display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:34px">
+      <a class="v-btn" style="margin-top:0" href="/download"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Download Tally</a>
+      <a class="v-btn" style="margin-top:0;background:transparent;color:#ffffff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.7)" href="/verified"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>How Tally is verified</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="in">
+    <div class="cols">
+      <div><span class="brandrow"><img src="img/oscail-logo.svg" width="32" height="32" alt=""><span class="bn">Oscail <small>Institute</small></span></span><span>An independent open-source software institute. Today's Technology Transforming Tomorrow.</span></div>
+      <div><b>Software</b><a href="/software">All software</a><a href="/tally">Tally</a><a href="/gloss">Gloss</a><a href="/download">Download Tally</a><a href="/gloss#download">Download Gloss</a></div>
+      <div><b>Verification</b><a href="/verified">How Tally is verified</a><a href="/verified#sources">Sources</a><a href="/security">Security &amp; University IT</a></div>
+      <div><b>Institute</b><a href="/about">About and mission</a><a href="/support">Support</a><a href="/contribute">Contribute</a><a href="/construction-site">Construction site</a><a href="https://github.com/danielbradyis/tally">Tally on GitHub</a><a href="https://github.com/danielbradyis/Gloss">Gloss on GitHub</a><a href="mailto:tally@oscail.app">tally@oscail.app</a><a href="mailto:gloss@oscail.app">gloss@oscail.app</a></div>
+    </div>
+    <div class="base"><span>MIT licence. Online features send data only with your consent.</span><span>Copyright (c) 2026 Daniel Brady</span></div>
+  </div>
+</footer>
+<script src="site.js"></script>
+
+</body>
+</html>
