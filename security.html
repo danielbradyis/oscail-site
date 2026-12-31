@@ -79,38 +79,42 @@
 <section class="v-sec v-band" id="summary">
   <div class="v-in">
     <div class="v-head">
-      <h2>At a glance for IT &amp; Data Protection Officers.</h2>
-      <p>Both <strong>Tally</strong> (statistics) and <strong>Gloss</strong> (PDF reading and redaction) are designed from the ground up for sensitive academic, clinical and unpublished research data.</p>
+      <h2>At a glance for universities, IT teams &amp; Data Protection Officers.</h2>
+      <p>Both <strong>Tally</strong> (statistics) and <strong>Gloss</strong> (PDF reading and redaction) are designed from the ground up for sensitive academic, clinical and unpublished research data. This checklist answers the standard institutional software review (HECVAT / DPIA) questions.</p>
     </div>
     <table class="s-tab">
       <tbody>
         <tr>
-          <th>Where your data live</th>
-          <td>100% on your own computer. Neither Tally nor Gloss uploads datasets, PDFs, results or figures to any server.</td>
+          <th>1. Open source (MIT licence)</th>
+          <td>100% open source under the permissive MIT licence. Your IT or security team can inspect every line of source code or build from source: <a href="https://github.com/danielbradyis/tally">github.com/danielbradyis/tally</a> and <a href="https://github.com/danielbradyis/Gloss">github.com/danielbradyis/Gloss</a>.</td>
         </tr>
         <tr>
-          <th>Accounts &amp; telemetry</th>
-          <td>None. No sign-up, no login, no analytics, no crash reporters and no tracking cookies.</td>
+          <th>2. Network isolation &amp; telemetry</th>
+          <td>Runs 100% offline and air-gapped. Zero accounts, zero licence servers, zero analytics, zero crash reporters and zero tracking cookies. Optional update checks are off by default and contact GitHub only when the user chooses, sending no personal or research data.</td>
         </tr>
         <tr>
-          <th>Network access</th>
-          <td>Runs completely offline. Tally only contacts GitHub when you explicitly click <strong>Help &gt; About Tally &gt; Check for updates</strong>, and every update is verified against Oscail Institute's embedded signing key before installing.</td>
+          <th>3. Where data live &amp; GDPR / DPIA</th>
+          <td>All datasets, PDFs, results and figures stay 100% on the user's own device. Because no institutional or personal data ever leave the computer, Oscail Institute never acts as a data processor and receives zero user data (no cloud Data Processing Agreement required).</td>
         </tr>
         <tr>
-          <th>GDPR &amp; ethics compliance</th>
-          <td>Because no personal or research data leave the user's device, Oscail Institute never acts as a data processor and receives zero user data.</td>
+          <th>4. Installation &amp; privileges</th>
+          <td>No administrator rights required. The Windows installer installs per-user with no background services or system-wide drivers. For locked-down laptops or USB pen-drive use, Tally also ships as a single self-contained HTML file that runs directly inside Chrome, Edge, Firefox or Safari with zero installation.</td>
         </tr>
         <tr>
-          <th>Administrator rights</th>
-          <td>Not required. The Windows installer installs per-user, and Tally also ships as a single self-contained HTML file that runs directly inside Chrome, Edge or Firefox with zero installation.</td>
+          <th>5. Local footprint &amp; clean removal</th>
+          <td>Settings and working projects stay strictly in standard user-level storage. Tally includes a one-click <strong>Reset local data</strong> option to clear stored projects cleanly, and standard Windows uninstall removes the desktop application completely.</td>
         </tr>
         <tr>
-          <th>Source code &amp; licence</th>
-          <td>Fully open source under the MIT licence: <a href="https://github.com/danielbradyis/tally">github.com/danielbradyis/tally</a> and <a href="https://github.com/danielbradyis/Gloss">github.com/danielbradyis/Gloss</a>.</td>
+          <th>6. Integrity &amp; third-party licences</th>
+          <td>Every release publishes SHA-256 checksums and VirusTotal links. In-app updates are cryptographically verified against Oscail Institute's embedded public signing key before installing. Every install includes <code>THIRD_PARTY_LICENSES.md</code> and <code>THIRD_PARTY_NOTICES.txt</code> listing all bundled dependencies.</td>
         </tr>
         <tr>
-          <th>Security contact</th>
-          <td><a href="mailto:tally@oscail.app">tally@oscail.app</a> (Tally) or <a href="mailto:gloss@oscail.app">gloss@oscail.app</a> (Gloss).</td>
+          <th>7. Accessibility</th>
+          <td>Full keyboard navigation (including F6 panel switching), high-contrast Day and Night themes, and built-in interface scaling from 75% to 160%.</td>
+        </tr>
+        <tr>
+          <th>8. Security &amp; vulnerability contact</th>
+          <td>Direct security contact and issue tracking: <a href="mailto:tally@oscail.app">tally@oscail.app</a> (Tally) or <a href="mailto:gloss@oscail.app">gloss@oscail.app</a> (Gloss), plus public <a href="https://github.com/danielbradyis/tally/issues">GitHub Issues</a>.</td>
         </tr>
       </tbody>
     </table>
