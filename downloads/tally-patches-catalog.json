@@ -1,7 +1,7 @@
 {
   "schema": "tally-patch-catalog-v1",
   "generated_at": "2027-01-02",
-  "version": "1.0.0-beta.1",
+  "version": "0.9.1",
   "repository": "https://github.com/danielbradyis/tally-patches",
   "licence": "MIT",
   "count": 115,
@@ -46,7 +46,7 @@
       "summary": "Sound pressure levels (dB), call frequency and duration parameters, and repeated individual or recording-site nesting",
       "category": "Life Sciences & Biology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "4d879ad509230f8a2d865234c89230629dea9db7228ab18932072eee2eec3f59",
       "bytes": 5594,
       "papers_audited": 1012,
@@ -54,7 +54,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/acoustics-bioacoustics/acoustics-bioacoustics.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/acoustics-bioacoustics/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Acoustics%20%26%20Bioacoustics%20(acoustics-bioacoustics)&body=Patch%3A%20Acoustics%20%26%20Bioacoustics%20(%60acoustics-bioacoustics%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/acoustics-bioacoustics/acoustics-bioacoustics.tallypatch"
     },
     {
       "id": "agronomy",
@@ -64,7 +66,7 @@
       "summary": "On-farm and plot field trials, factorial fertiliser/crop designs, disease progress, and yield stability",
       "category": "Ecology, Agriculture & Earth",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "80aedc19fb4a3e7c4c5f5b5e97863464f65b126e0f422bc76b2b952bb1796304",
       "bytes": 5937,
       "papers_audited": 1032,
@@ -72,7 +74,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/agronomy/agronomy.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/agronomy/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Agronomy%20(agronomy)&body=Patch%3A%20Agronomy%20(%60agronomy%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/agronomy/agronomy.tallypatch"
     },
     {
       "id": "anaesthesiology-pain",
@@ -82,7 +86,7 @@
       "summary": "VAS/NRS ordinal pain scores, sensory/motor block duration, opioid-sparing trials, and withdrawal-threshold assays",
       "category": "Medicine & Clinical",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "e253071c9622edac061586e1d7fbcf65b7735b9b0d79bfea975580020e397e30",
       "bytes": 4864,
       "papers_audited": 1014,
@@ -90,7 +94,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/anaesthesiology-pain/anaesthesiology-pain.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/anaesthesiology-pain/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Anaesthesiology%20%26%20Pain%20Research%20(anaesthesiology-pain)&body=Patch%3A%20Anaesthesiology%20%26%20Pain%20Research%20(%60anaesthesiology-pain%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/anaesthesiology-pain/anaesthesiology-pain.tallypatch"
     },
     {
       "id": "animal-behaviour",
@@ -100,7 +106,7 @@
       "summary": "Focal behavioural observations, latency/duration events, repeated individual trials, and ethogram scores",
       "category": "Life Sciences & Biology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "34705f2c0781d1833e84a1975858c054accf6ae00dc24299b9b85edb6c0def86",
       "bytes": 5445,
       "papers_audited": 1009,
@@ -108,7 +114,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/animal-behaviour/animal-behaviour.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/animal-behaviour/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Animal%20Behaviour%20%26%20Ethology%20(animal-behaviour)&body=Patch%3A%20Animal%20Behaviour%20%26%20Ethology%20(%60animal-behaviour%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/animal-behaviour/animal-behaviour.tallypatch"
     },
     {
       "id": "aquaculture",
@@ -118,7 +126,7 @@
       "summary": "Tank-nested growth trials, feed conversion, stocking density, survival, and water-quality monitoring",
       "category": "Ecology, Agriculture & Earth",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "7b8e82179786d762374bd9e83245a28bc8b2d8b6881f9c53606e7ac382f1fdf1",
       "bytes": 6200,
       "papers_audited": 1016,
@@ -126,7 +134,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/aquaculture/aquaculture.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/aquaculture/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Aquaculture%20(aquaculture)&body=Patch%3A%20Aquaculture%20(%60aquaculture%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/aquaculture/aquaculture.tallypatch"
     },
     {
       "id": "digital-humanities",
@@ -136,7 +146,7 @@
       "summary": "Historical record coding, manuscript/collection analysis, stylometry, and cultural dataset exploration",
       "category": "Social Sciences & Humanities",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "ffea2e684c6819f429fdf031723218949d81c9c19d427e90bed1c405bda68d12",
       "bytes": 3290,
       "papers_audited": 1022,
@@ -144,7 +154,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/digital-humanities/digital-humanities.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/digital-humanities/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Archival%20%26%20Digital%20Humanities%20(digital-humanities)&body=Patch%3A%20Archival%20%26%20Digital%20Humanities%20(%60digital-humanities%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/digital-humanities/digital-humanities.tallypatch"
     },
     {
       "id": "biochemistry-patch",
@@ -154,7 +166,7 @@
       "summary": "Protein quantification (Bradford/BCA), metabolite assays, binding/stability curves, buffer and pH designs, and standard-curve calibration",
       "category": "Lab & Analytical Techniques",
       "layer": "technique",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "6922072bb9b290748fd25488e76fd0d14335c2c2bc0eb662f4ef7f433b85b958",
       "bytes": 9864,
       "papers_audited": 1103,
@@ -162,7 +174,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/biochemistry/biochemistry.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/biochemistry/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Biochemistry%20(biochemistry)&body=Patch%3A%20Biochemistry%20(%60biochemistry%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/biochemistry/biochemistry.tallypatch"
     },
     {
       "id": "biomaterials",
@@ -172,7 +186,7 @@
       "summary": "Hydrogels, scaffolds, biocompatibility, swelling/degradation kinetics, and drug-release profiles built on Materials Science and Spectroscopy",
       "category": "Chemistry, Physics & Materials",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "b4cab34e3404c0deb176fc62ac158dc38c489798e89a53b56b00add44db151f1",
       "bytes": 4850,
       "papers_audited": 1011,
@@ -180,7 +194,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/biomaterials/biomaterials.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/biomaterials/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Biomaterials%20(biomaterials)&body=Patch%3A%20Biomaterials%20(%60biomaterials%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/biomaterials/biomaterials.tallypatch"
     },
     {
       "id": "biomechanics",
@@ -190,7 +206,7 @@
       "summary": "Force/kinematic waveforms, bilateral limb comparisons, repeated gait trials, and movement variability",
       "category": "Life Sciences & Biology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "7eff831ede0a81ea30368b3cf2d0af6c88dc2cdec75042f0f4f178d8e052f0e9",
       "bytes": 5662,
       "papers_audited": 1012,
@@ -198,7 +214,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/biomechanics/biomechanics.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/biomechanics/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Biomechanics%20(biomechanics)&body=Patch%3A%20Biomechanics%20(%60biomechanics%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/biomechanics/biomechanics.tallypatch"
     },
     {
       "id": "cardiovascular-metabolic",
@@ -208,7 +226,7 @@
       "summary": "Blood pressure and ECG telemetry, glucose tolerance AUC, lipid/metabolic panels, and litter or cage nesting",
       "category": "Medicine & Clinical",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "9d95661e552e81b619ebcdb48e9f736104cdc2e95709b40f24a89c5c3a87b853",
       "bytes": 5998,
       "papers_audited": 1011,
@@ -216,7 +234,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/cardiovascular-metabolic/cardiovascular-metabolic.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/cardiovascular-metabolic/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Cardiovascular%20%26%20Metabolic%20Research%20(cardiovascular-metabolic)&body=Patch%3A%20Cardiovascular%20%26%20Metabolic%20Research%20(%60cardiovascular-metabolic%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/cardiovascular-metabolic/cardiovascular-metabolic.tallypatch"
     },
     {
       "id": "catalysis-chem-eng",
@@ -226,7 +246,7 @@
       "summary": "Conversion and selectivity kinetics, turnover frequency, catalyst stability cycles, and reaction optimisation DOE",
       "category": "Chemistry, Physics & Materials",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "bb7c69c7511a69ad71f959d8165650057face66aa3a0302e484d7b91615a1bf4",
       "bytes": 6067,
       "papers_audited": 1015,
@@ -234,7 +254,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/catalysis-chem-eng/catalysis-chem-eng.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/catalysis-chem-eng/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Catalysis%20%26%20Chemical%20Engineering%20(catalysis-chem-eng)&body=Patch%3A%20Catalysis%20%26%20Chemical%20Engineering%20(%60catalysis-chem-eng%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/catalysis-chem-eng/catalysis-chem-eng.tallypatch"
     },
     {
       "id": "cell-biology",
@@ -244,7 +266,7 @@
       "summary": "Cell viability, proliferation, doubling time, plate-based imaging/fluorescence assays, and passage-nested replicates",
       "category": "Lab & Analytical Techniques",
       "layer": "technique",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "1e72a48d4e43a89028ec6105435fd9b7fa0c840a9f1030b46753eee5628d6a20",
       "bytes": 5916,
       "papers_audited": 1030,
@@ -252,7 +274,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/cell-biology/cell-biology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/cell-biology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Cell%20Biology%20(cell-biology)&body=Patch%3A%20Cell%20Biology%20(%60cell-biology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/cell-biology/cell-biology.tallypatch"
     },
     {
       "id": "chromatography",
@@ -262,7 +286,7 @@
       "summary": "Peak area calibration, retention time repeatability, method validation, matrix effects, and purity assays",
       "category": "Lab & Analytical Techniques",
       "layer": "technique",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "053fe69b6b7b307595950dc9a2ff004981f3f727fcfd6073b4945187cf673d50",
       "bytes": 5554,
       "papers_audited": 1005,
@@ -270,7 +294,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/chromatography/chromatography.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/chromatography/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Chromatography%20(chromatography)&body=Patch%3A%20Chromatography%20(%60chromatography%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/chromatography/chromatography.tallypatch"
     },
     {
       "id": "chronobiology",
@@ -280,7 +306,7 @@
       "summary": "Circadian and biological rhythms, phase/amplitude estimation, actograms, and circular event times",
       "category": "Life Sciences & Biology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "ba737b168f938cef7c8de134a3688d486d6a9e24556051a9a80e91c72618f031",
       "bytes": 5864,
       "papers_audited": 1020,
@@ -288,7 +314,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/chronobiology/chronobiology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/chronobiology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Chronobiology%20(chronobiology)&body=Patch%3A%20Chronobiology%20(%60chronobiology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/chronobiology/chronobiology.tallypatch"
     },
     {
       "id": "climate-science",
@@ -298,7 +326,7 @@
       "summary": "Long-term climate anomalies, autocorrelation-aware trends, extreme events, and spatial station records",
       "category": "Ecology, Agriculture & Earth",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "e52ce399f6de6ab09001d2373033443df86f50fac08c8efeefded9d07e5fb4fe",
       "bytes": 4725,
       "papers_audited": 1023,
@@ -306,7 +334,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/climate-science/climate-science.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/climate-science/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Climate%20%26%20Atmospheric%20Science%20(climate-science)&body=Patch%3A%20Climate%20%26%20Atmospheric%20Science%20(%60climate-science%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/climate-science/climate-science.tallypatch"
     },
     {
       "id": "clinical-trials",
@@ -316,7 +346,7 @@
       "summary": "Randomised parallel and crossover trials, survival endpoints, equivalence/non-inferiority, and baseline reporting",
       "category": "Medicine & Clinical",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "581c737bf25c7ad66095bb5e791b8e9dbd039c8e4802e4779928b729da9543c4",
       "bytes": 4274,
       "papers_audited": 1019,
@@ -324,7 +354,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/clinical-trials/clinical-trials.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/clinical-trials/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Clinical%20Trials%20(clinical-trials)&body=Patch%3A%20Clinical%20Trials%20(%60clinical-trials%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/clinical-trials/clinical-trials.tallypatch"
     },
     {
       "id": "corpus-linguistics",
@@ -334,7 +366,7 @@
       "summary": "Text corpora, keyness, collocation, dispersion, inter-annotator agreement, and corpus comparisons",
       "category": "Social Sciences & Humanities",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "cbe8f64f6c60a0c9daea39e4d293c90315b61789ce9de71f55828170b4ef20af",
       "bytes": 4210,
       "papers_audited": 1058,
@@ -342,7 +374,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/corpus-linguistics/corpus-linguistics.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/corpus-linguistics/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Corpus%20Linguistics%20(corpus-linguistics)&body=Patch%3A%20Corpus%20Linguistics%20(%60corpus-linguistics%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/corpus-linguistics/corpus-linguistics.tallypatch"
     },
     {
       "id": "dentistry",
@@ -352,7 +386,7 @@
       "summary": "Tooth, quadrant, and mouth hierarchical clustering, periodontal probing, caries indices, and dental material bond strength",
       "category": "Medicine & Clinical",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "7a2e716aae72818153ea59a0367cdcd4099f2e7a6e90e1509b5906cadba4d611",
       "bytes": 4795,
       "papers_audited": 1046,
@@ -360,7 +394,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/dentistry/dentistry.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/dentistry/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Dentistry%20%26%20Oral%20Health%20(dentistry)&body=Patch%3A%20Dentistry%20%26%20Oral%20Health%20(%60dentistry%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/dentistry/dentistry.tallypatch"
     },
     {
       "id": "dermatology",
@@ -370,7 +406,7 @@
       "summary": "Skin barrier and TEWL measurements, wound-healing trajectories, erythema/clinical scoring, and split-body paired trials",
       "category": "Medicine & Clinical",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "4d2d6f7a7f02981774971adc8af964d885c72b3403c80de8cbcd8aefa8d09fd1",
       "bytes": 4421,
       "papers_audited": 1040,
@@ -378,7 +414,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/dermatology/dermatology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/dermatology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Dermatology%20(dermatology)&body=Patch%3A%20Dermatology%20(%60dermatology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/dermatology/dermatology.tallypatch"
     },
     {
       "id": "developmental-biology",
@@ -388,7 +426,7 @@
       "summary": "Embryonic staging, clutch and litter nesting, morphogen dose-response, phenotype proportions, and survival",
       "category": "Life Sciences & Biology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "7b1dd759043ce14f3333eca08fb2831716ace3994336983782625f430815372a",
       "bytes": 5288,
       "papers_audited": 1016,
@@ -396,7 +434,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/developmental-biology/developmental-biology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/developmental-biology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Developmental%20Biology%20(developmental-biology)&body=Patch%3A%20Developmental%20Biology%20(%60developmental-biology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/developmental-biology/developmental-biology.tallypatch"
     },
     {
       "id": "ecology",
@@ -406,7 +446,7 @@
       "summary": "Species richness and diversity, community ordination, occupancy, abundance, mark-recapture, and trophic ecology",
       "category": "Ecology, Agriculture & Earth",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "a1fbb573bffcbaee14d2c196fcc2d2ead5ddc65af176923435f03c348a13853b",
       "bytes": 5848,
       "papers_audited": 1020,
@@ -414,7 +454,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/ecology/ecology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/ecology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Ecology%20(ecology)&body=Patch%3A%20Ecology%20(%60ecology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/ecology/ecology.tallypatch"
     },
     {
       "id": "econometrics",
@@ -424,7 +466,7 @@
       "summary": "Panel fixed/random effects, difference-in-differences, instrumental variables, synthetic control, and causal inference",
       "category": "Social Sciences & Humanities",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "a2f997b4dc2def73093e9bf60c08e6a29f6949d32a02ce04d368333b06d8bea3",
       "bytes": 4534,
       "papers_audited": 1020,
@@ -432,7 +474,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/econometrics/econometrics.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/econometrics/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Econometrics%20(econometrics)&body=Patch%3A%20Econometrics%20(%60econometrics%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/econometrics/econometrics.tallypatch"
     },
     {
       "id": "ecotoxicology",
@@ -442,7 +486,7 @@
       "summary": "Dose-response toxicity, benchmark doses, NOEC/LOEC, bioaccumulation, and environmental hazard bioassays",
       "category": "Ecology, Agriculture & Earth",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "a4f53ebee90e90e9fbb1584b289cc2823d37a39a48264b432070c2e99e1a2556",
       "bytes": 6117,
       "papers_audited": 1115,
@@ -450,7 +494,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/ecotoxicology/ecotoxicology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/ecotoxicology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Ecotoxicology%20(ecotoxicology)&body=Patch%3A%20Ecotoxicology%20(%60ecotoxicology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/ecotoxicology/ecotoxicology.tallypatch"
     },
     {
       "id": "education-research",
@@ -460,7 +506,7 @@
       "summary": "Clustered classroom trials, hierarchical student/school models, pre-post gain, and intervention evaluation",
       "category": "Social Sciences & Humanities",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "5e817537ec3943d47d0a0163a46e2ff4b05a15f62c1846169949ae4bcdebd11b",
       "bytes": 3423,
       "papers_audited": 1016,
@@ -468,7 +514,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/education-research/education-research.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/education-research/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Education%20Research%20(education-research)&body=Patch%3A%20Education%20Research%20(%60education-research%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/education-research/education-research.tallypatch"
     },
     {
       "id": "electrochemistry-biosensors",
@@ -478,7 +526,7 @@
       "summary": "Cyclic voltammetry, electrochemical impedance, calibration sensitivity, LOD/LLOQ, and electrode repeatability",
       "category": "Lab & Analytical Techniques",
       "layer": "technique",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "ebaaa32f3d17fbcae3eddc6a8ce0f821bd339f5d5116bab44f6e4cdc5111e650",
       "bytes": 5372,
       "papers_audited": 1008,
@@ -486,7 +534,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/electrochemistry-biosensors/electrochemistry-biosensors.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/electrochemistry-biosensors/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Electrochemistry%20%26%20Biosensors%20(electrochemistry-biosensors)&body=Patch%3A%20Electrochemistry%20%26%20Biosensors%20(%60electrochemistry-biosensors%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/electrochemistry-biosensors/electrochemistry-biosensors.tallypatch"
     },
     {
       "id": "electrophysiology",
@@ -496,7 +546,7 @@
       "summary": "Patch-clamp and TEVC current-voltage curves, Boltzmann activation/inactivation, IC50 channel block, and kinetics",
       "category": "Lab & Analytical Techniques",
       "layer": "technique",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "853251dc84d5b8e18afc191600c3175db179d47a95ab6122cb0090c317e67b20",
       "bytes": 6020,
       "papers_audited": 1008,
@@ -504,7 +554,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/electrophysiology/electrophysiology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/electrophysiology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Electrophysiology%20(electrophysiology)&body=Patch%3A%20Electrophysiology%20(%60electrophysiology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/electrophysiology/electrophysiology.tallypatch"
     },
     {
       "id": "endocrinology",
@@ -514,7 +566,7 @@
       "summary": "Hormone immunoassays, pulsatile and circadian hormone profiles, insulin/thyroid/steroid dose-response, and repeated-measures panels",
       "category": "Medicine & Clinical",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "aedf35f1c9e2c1355eddac3080a155a19563001fca36efb81b394d0179140131",
       "bytes": 5637,
       "papers_audited": 1010,
@@ -522,7 +574,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/endocrinology/endocrinology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/endocrinology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Endocrinology%20(endocrinology)&body=Patch%3A%20Endocrinology%20(%60endocrinology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/endocrinology/endocrinology.tallypatch"
     },
     {
       "id": "battery-energy-storage",
@@ -532,7 +586,7 @@
       "summary": "Cycle-life capacity fade, Coulombic efficiency, impedance spectroscopy, rate capability, and cell-to-cell variability",
       "category": "Chemistry, Physics & Materials",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "09646cc12f870029bee6adee34fe5e321f14cc11b531179b0c432c488cf69ece",
       "bytes": 5329,
       "papers_audited": 1026,
@@ -540,7 +594,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/battery-energy-storage/battery-energy-storage.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/battery-energy-storage/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Energy%20Storage%20%26%20Battery%20Science%20(battery-energy-storage)&body=Patch%3A%20Energy%20Storage%20%26%20Battery%20Science%20(%60battery-energy-storage%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/battery-energy-storage/battery-energy-storage.tallypatch"
     },
     {
       "id": "entomology",
@@ -550,7 +606,7 @@
       "summary": "Insect bioassays, cage/colony nesting, mortality dose-response, host-choice trials, and life tables",
       "category": "Life Sciences & Biology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "c0ee33434294a08cca70b29f6cf5c9986c6de2d414881b6454a649e1ddbeb16b",
       "bytes": 6446,
       "papers_audited": 1077,
@@ -558,7 +614,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/entomology/entomology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/entomology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Entomology%20(entomology)&body=Patch%3A%20Entomology%20(%60entomology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/entomology/entomology.tallypatch"
     },
     {
       "id": "environmental-engineering",
@@ -568,7 +626,7 @@
       "summary": "Adsorption isotherms and kinetics, contaminant removal percentages, breakthrough curves, and reactor trials",
       "category": "Engineering & Technology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "89d895e629518d2311f1629ddd0603103f6f2a44830e47834a3f865bf4cbee63",
       "bytes": 6033,
       "papers_audited": 1006,
@@ -576,7 +634,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/environmental-engineering/environmental-engineering.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/environmental-engineering/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Environmental%20Engineering%20%26%20Water%20Treatment%20(environmental-engineering)&body=Patch%3A%20Environmental%20Engineering%20%26%20Water%20Treatment%20(%60environmental-engineering%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/environmental-engineering/environmental-engineering.tallypatch"
     },
     {
       "id": "enzymology",
@@ -586,7 +646,7 @@
       "summary": "Michaelis-Menten kinetics, enzyme inhibition (Ki), substrate binding, and progress-curve analysis",
       "category": "Lab & Analytical Techniques",
       "layer": "technique",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "49fba38710de53d341d3301ed25d1d0dedd51cb9b98f34c4fa8da3546f253088",
       "bytes": 8621,
       "papers_audited": 1026,
@@ -594,7 +654,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/enzymology/enzymology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/enzymology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Enzymology%20(enzymology)&body=Patch%3A%20Enzymology%20(%60enzymology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/enzymology/enzymology.tallypatch"
     },
     {
       "id": "epidemiology",
@@ -604,7 +666,7 @@
       "summary": "Diagnostic accuracy, ROC comparison, risk ratios, confounder adjustment, causal graphs, and sensitivity analysis",
       "category": "Medicine & Clinical",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "479cf945724cc4750af36657f8873272955859f02f72735560419bd54205c58a",
       "bytes": 5333,
       "papers_audited": 1008,
@@ -612,7 +674,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/epidemiology/epidemiology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/epidemiology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Epidemiology%20(epidemiology)&body=Patch%3A%20Epidemiology%20(%60epidemiology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/epidemiology/epidemiology.tallypatch"
     },
     {
       "id": "evolutionary-biology",
@@ -622,7 +686,7 @@
       "summary": "Comparative cross-species traits, selection gradients, fitness assays, and evolutionary divergence",
       "category": "Life Sciences & Biology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "b35757483ff5ed17e3ab575c45d72dffe3811d90635c4e2e88be8bf54848cf34",
       "bytes": 5555,
       "papers_audited": 1027,
@@ -630,7 +694,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/evolutionary-biology/evolutionary-biology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/evolutionary-biology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Evolutionary%20Biology%20(evolutionary-biology)&body=Patch%3A%20Evolutionary%20Biology%20(%60evolutionary-biology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/evolutionary-biology/evolutionary-biology.tallypatch"
     },
     {
       "id": "exercise-physiology",
@@ -640,7 +706,7 @@
       "summary": "VO2max, metabolic/lactate thresholds, repeated training interventions, and recovery time courses",
       "category": "Life Sciences & Biology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "8866bf63ad60bfb012828705920d2d536ebf22b8c7ca5f21405b3134b37d2cde",
       "bytes": 5728,
       "papers_audited": 1012,
@@ -648,7 +714,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/exercise-physiology/exercise-physiology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/exercise-physiology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Exercise%20Physiology%20(exercise-physiology)&body=Patch%3A%20Exercise%20Physiology%20(%60exercise-physiology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/exercise-physiology/exercise-physiology.tallypatch"
     },
     {
       "id": "fisheries-science",
@@ -658,7 +726,7 @@
       "summary": "Catch-per-unit-effort (CPUE), length-weight allometry, von Bertalanffy growth curves, gear selectivity, and stock surveys",
       "category": "Ecology, Agriculture & Earth",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "0963490031dd56e364e2e2977e14bc5474c7a6f538931dcfe833e51cfb885b3c",
       "bytes": 6167,
       "papers_audited": 1000,
@@ -666,7 +734,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/fisheries-science/fisheries-science.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/fisheries-science/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Fisheries%20Science%20(fisheries-science)&body=Patch%3A%20Fisheries%20Science%20(%60fisheries-science%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/fisheries-science/fisheries-science.tallypatch"
     },
     {
       "id": "flow-cytometry",
@@ -676,7 +746,7 @@
       "summary": "Gated population percentages, fluorescence intensity distributions, batch normalisation, and multi-panel comparisons",
       "category": "Lab & Analytical Techniques",
       "layer": "technique",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "5741470202954c045d8dd65d0c0af27ed8cd3e58a4ee96f72d076f4bc66a5bbd",
       "bytes": 5829,
       "papers_audited": 1028,
@@ -684,7 +754,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/flow-cytometry/flow-cytometry.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/flow-cytometry/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Flow%20Cytometry%20(flow-cytometry)&body=Patch%3A%20Flow%20Cytometry%20(%60flow-cytometry%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/flow-cytometry/flow-cytometry.tallypatch"
     },
     {
       "id": "food-science",
@@ -694,7 +766,7 @@
       "summary": "Shelf-life kinetics, microbial safety counts, texture/colour profiling, and formulation trials",
       "category": "Ecology, Agriculture & Earth",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "b80da9d15005b5a76aa65d98c68dc32a6434512ebbd6e5b9bc32a8ebe2ad93c9",
       "bytes": 6286,
       "papers_audited": 1020,
@@ -702,7 +774,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/food-science/food-science.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/food-science/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Food%20Science%20(food-science)&body=Patch%3A%20Food%20Science%20(%60food-science%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/food-science/food-science.tallypatch"
     },
     {
       "id": "forestry",
@@ -712,7 +786,7 @@
       "summary": "Allometric growth curves, stand and plot mixed models, tree-ring chronologies, and survival/mortality analysis",
       "category": "Ecology, Agriculture & Earth",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "20050ec4b32ae81acfbd46e7b9a63471fa13494fb4dd074f33dcca4ae73ebbda",
       "bytes": 5737,
       "papers_audited": 1034,
@@ -720,7 +794,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/forestry/forestry.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/forestry/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Forestry%20%26%20Silviculture%20(forestry)&body=Patch%3A%20Forestry%20%26%20Silviculture%20(%60forestry%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/forestry/forestry.tallypatch"
     },
     {
       "id": "gastroenterology",
@@ -730,7 +806,7 @@
       "summary": "Mucosal healing endpoints, endoscopic scoring, gut motility, microbiome-linked clinical cohorts, and GI trials",
       "category": "Medicine & Clinical",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "1049d4eebf64f6836a7ad0c7a620763bf739c7a48a63d6d46e26aa7777a2ab36",
       "bytes": 4912,
       "papers_audited": 1024,
@@ -738,7 +814,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/gastroenterology/gastroenterology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/gastroenterology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Gastroenterology%20(gastroenterology)&body=Patch%3A%20Gastroenterology%20(%60gastroenterology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/gastroenterology/gastroenterology.tallypatch"
     },
     {
       "id": "genomics",
@@ -748,7 +826,7 @@
       "summary": "Variant and copy-number statistics, GWAS/association summaries, assembly QC, and sample-vs-lane nesting (notes big-data engine roadmap)",
       "category": "Life Sciences & Biology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "3648ca6fc313521478fcce4ca15d56138f445a846db1155bbe7c805649a49089",
       "bytes": 5389,
       "papers_audited": 1000,
@@ -756,7 +834,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/genomics/genomics.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/genomics/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Genomics%20(genomics)&body=Patch%3A%20Genomics%20(%60genomics%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/genomics/genomics.tallypatch"
     },
     {
       "id": "geochemistry",
@@ -766,7 +846,7 @@
       "summary": "Elemental ratios, compositional rock/soil data, isotope mixing, and below-detection trace measurements",
       "category": "Ecology, Agriculture & Earth",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "a8b619386647b44a2c31644d1704929d376073dbec7fc4cdac2d1d4b0f6e99f1",
       "bytes": 6134,
       "papers_audited": 1026,
@@ -774,7 +854,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/geochemistry/geochemistry.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/geochemistry/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Geochemistry%20(geochemistry)&body=Patch%3A%20Geochemistry%20(%60geochemistry%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/geochemistry/geochemistry.tallypatch"
     },
     {
       "id": "geology-sedimentology",
@@ -784,7 +866,7 @@
       "summary": "Grain-size distributions, stratigraphic sections, rock strength mechanics, and compositional mineral proportions",
       "category": "Ecology, Agriculture & Earth",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "4d99420b6125c5b2f6818ca87c6cfcb071ff11278d00cd750da3d81a6f7aa913",
       "bytes": 6426,
       "papers_audited": 1022,
@@ -792,7 +874,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/geology-sedimentology/geology-sedimentology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/geology-sedimentology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Geology%20%26%20Sedimentology%20(geology-sedimentology)&body=Patch%3A%20Geology%20%26%20Sedimentology%20(%60geology-sedimentology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/geology-sedimentology/geology-sedimentology.tallypatch"
     },
     {
       "id": "geriatrics-ageing",
@@ -802,7 +886,7 @@
       "summary": "Lifespan and healthspan survival curves, frailty indices, longitudinal cognitive/functional decline, and competing risks",
       "category": "Medicine & Clinical",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "cc53a64d3e672b46b0429ab4cc4a20d10722dd2525cfb4469c432b60d47e8e4f",
       "bytes": 5741,
       "papers_audited": 1000,
@@ -810,7 +894,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/geriatrics-ageing/geriatrics-ageing.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/geriatrics-ageing/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Geriatrics%20%26%20Ageing%20Biology%20(geriatrics-ageing)&body=Patch%3A%20Geriatrics%20%26%20Ageing%20Biology%20(%60geriatrics-ageing%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/geriatrics-ageing/geriatrics-ageing.tallypatch"
     },
     {
       "id": "haematology",
@@ -820,7 +906,7 @@
       "summary": "Blood cell counts, coagulation and clotting kinetics, haemostasis assays, and skewed clinical biomarker comparisons",
       "category": "Medicine & Clinical",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "c8ddcc0090bc52056e26d456b641ebd4229c1a2a7d2544baecce0cab7f4435b7",
       "bytes": 5638,
       "papers_audited": 1036,
@@ -828,7 +914,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/haematology/haematology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/haematology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Haematology%20(haematology)&body=Patch%3A%20Haematology%20(%60haematology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/haematology/haematology.tallypatch"
     },
     {
       "id": "hepatology",
@@ -838,7 +926,7 @@
       "summary": "Right-skewed liver enzymes (ALT/AST/bilirubin), fibrosis and steatosis scores, cirrhosis survival, and transplant outcomes",
       "category": "Medicine & Clinical",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "094e7531e38716bee9163178f10ad5ffd812eafd0372babfedf7beff54839fe7",
       "bytes": 5647,
       "papers_audited": 1037,
@@ -846,7 +934,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/hepatology/hepatology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/hepatology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Hepatology%20(hepatology)&body=Patch%3A%20Hepatology%20(%60hepatology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/hepatology/hepatology.tallypatch"
     },
     {
       "id": "horticulture-viticulture",
@@ -856,7 +946,7 @@
       "summary": "Fruit quality and Brix/acidity, post-harvest shelf-life, orchard block and tree nesting, and rootstock/cultivar trials",
       "category": "Ecology, Agriculture & Earth",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "eeaa9c4093577e102c917ed1c6dbddecea4e1d71ee0ea5e0000a2d4c0d0d6a02",
       "bytes": 6252,
       "papers_audited": 1042,
@@ -864,7 +954,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/horticulture-viticulture/horticulture-viticulture.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/horticulture-viticulture/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Horticulture%20%26%20Viticulture%20(horticulture-viticulture)&body=Patch%3A%20Horticulture%20%26%20Viticulture%20(%60horticulture-viticulture%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/horticulture-viticulture/horticulture-viticulture.tallypatch"
     },
     {
       "id": "human-computer-interaction",
@@ -874,7 +966,7 @@
       "summary": "Task completion time (skewed), error counts, within-subject crossover usability trials, and SUS/Likert scale ratings",
       "category": "Engineering & Technology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "e0a8a7f13ea6a46effb5e4d0f6654320fe78091b4b9d4805d2ea3f9e3e633588",
       "bytes": 3459,
       "papers_audited": 1008,
@@ -882,7 +974,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/human-computer-interaction/human-computer-interaction.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/human-computer-interaction/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Human-Computer%20Interaction%20(HCI)%20(human-computer-interaction)&body=Patch%3A%20Human-Computer%20Interaction%20(HCI)%20(%60human-computer-interaction%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/human-computer-interaction/human-computer-interaction.tallypatch"
     },
     {
       "id": "hydrology",
@@ -892,7 +986,7 @@
       "summary": "Seasonal and monotonic trend detection, water quality, censored below-detection measurements, and extremes",
       "category": "Ecology, Agriculture & Earth",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "dda1b2368f92887077540c4ce51f5a520ff207e762ff76bc24a4e27f16001e9e",
       "bytes": 6083,
       "papers_audited": 1023,
@@ -900,7 +994,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/hydrology/hydrology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/hydrology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Hydrology%20%26%20Environmental%20Trends%20(hydrology)&body=Patch%3A%20Hydrology%20%26%20Environmental%20Trends%20(%60hydrology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/hydrology/hydrology.tallypatch"
     },
     {
       "id": "immunology",
@@ -910,7 +1006,7 @@
       "summary": "ELISA standard curves, cytokine panels, neutralisation titres, vaccine response, and immune-cell assays",
       "category": "Lab & Analytical Techniques",
       "layer": "technique",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "d866436e36d97eeb90416786475845def03adaa0194cc647369bd64a6c1009d1",
       "bytes": 5621,
       "papers_audited": 1017,
@@ -918,7 +1014,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/immunology/immunology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/immunology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Immunology%20(immunology)&body=Patch%3A%20Immunology%20(%60immunology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/immunology/immunology.tallypatch"
     },
     {
       "id": "industrial-doe",
@@ -928,7 +1026,7 @@
       "summary": "Fractional factorial, response surface, mixture, and split-plot industrial experimental designs",
       "category": "Engineering & Technology",
       "layer": "technique",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "5a407f51d1603bca25da3c7831874544893cd70ec6d431602aef18a33155b345",
       "bytes": 7259,
       "papers_audited": 1035,
@@ -936,7 +1034,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/industrial-doe/industrial-doe.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/industrial-doe/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Industrial%20DOE%20(industrial-doe)&body=Patch%3A%20Industrial%20DOE%20(%60industrial-doe%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/industrial-doe/industrial-doe.tallypatch"
     },
     {
       "id": "infectious-disease",
@@ -946,7 +1046,7 @@
       "summary": "Log-scale viral titres (PFU/TCID50), plaque reduction neutralisation (PRNT50), and infection survival models",
       "category": "Medicine & Clinical",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "f7071a6731463c2ff30e453ade4a804555ee51af41caab77e0e3af74274fcdac",
       "bytes": 5709,
       "papers_audited": 1000,
@@ -954,7 +1054,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/infectious-disease/infectious-disease.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/infectious-disease/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Infectious%20Disease%20%26%20Virology%20(infectious-disease)&body=Patch%3A%20Infectious%20Disease%20%26%20Virology%20(%60infectious-disease%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/infectious-disease/infectious-disease.tallypatch"
     },
     {
       "id": "limnology",
@@ -964,7 +1066,7 @@
       "summary": "Lake and stream trophic indices, plankton community counts, depth profiles, and seasonal water-quality trends",
       "category": "Ecology, Agriculture & Earth",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "f1bf7c0cb6ba89692ec5bdefb0412f0187ea05be49799b09229e0be3ee2965ab",
       "bytes": 6163,
       "papers_audited": 1000,
@@ -972,7 +1074,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/limnology/limnology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/limnology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Limnology%20%26%20Freshwater%20Ecology%20(limnology)&body=Patch%3A%20Limnology%20%26%20Freshwater%20Ecology%20(%60limnology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/limnology/limnology.tallypatch"
     },
     {
       "id": "lipidomics",
@@ -982,7 +1086,7 @@
       "summary": "Lipid class and acyl-chain quantification, compositional and log-scale comparisons, QC drift correction, and multiple testing",
       "category": "Life Sciences & Biology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "1e782f00e930a247f3d4f918290bdfde910d03bc0c140e73ea6986e5b084b1e8",
       "bytes": 5316,
       "papers_audited": 1019,
@@ -990,7 +1094,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/lipidomics/lipidomics.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/lipidomics/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Lipidomics%20(lipidomics)&body=Patch%3A%20Lipidomics%20(%60lipidomics%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/lipidomics/lipidomics.tallypatch"
     },
     {
       "id": "marine-biology",
@@ -1000,7 +1106,7 @@
       "summary": "Oceanographic/depth-stratified sampling, benthic communities, larval assays, and coastal ecology",
       "category": "Ecology, Agriculture & Earth",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "329bba012a6ea2f3f16954301bee1b19f572709f5ea1c4edd4063d73fe97cdcb",
       "bytes": 5904,
       "papers_audited": 1022,
@@ -1008,7 +1114,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/marine-biology/marine-biology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/marine-biology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Marine%20Biology%20(marine-biology)&body=Patch%3A%20Marine%20Biology%20(%60marine-biology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/marine-biology/marine-biology.tallypatch"
     },
     {
       "id": "marketing-research",
@@ -1018,7 +1126,7 @@
       "summary": "A/B testing, conjoint preference, customer retention/churn, and conversion experiments",
       "category": "Social Sciences & Humanities",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "8975a17e4c18048d5ebde06181de63e148f0bb071a3e522fe3e3ab7ba664e818",
       "bytes": 3708,
       "papers_audited": 1001,
@@ -1026,7 +1134,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/marketing-research/marketing-research.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/marketing-research/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Marketing%20%26%20Consumer%20Research%20(marketing-research)&body=Patch%3A%20Marketing%20%26%20Consumer%20Research%20(%60marketing-research%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/marketing-research/marketing-research.tallypatch"
     },
     {
       "id": "mass-spectrometry-proteomics",
@@ -1036,7 +1146,7 @@
       "summary": "LC-MS, GC-MS, and MALDI-TOF instrument calibration, spectral QC, LOD/LLOQ, isotope ratios, and matrix suppression",
       "category": "Lab & Analytical Techniques",
       "layer": "technique",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "9a2bcff5a004aef9325dedea9cb61355e8bdb1049d9a89ef9f2fde973c6da985",
       "bytes": 12559,
       "papers_audited": 1026,
@@ -1044,7 +1154,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/mass-spectrometry/mass-spectrometry.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/mass-spectrometry/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Mass%20Spectrometry%20(mass-spectrometry)&body=Patch%3A%20Mass%20Spectrometry%20(%60mass-spectrometry%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/mass-spectrometry/mass-spectrometry.tallypatch"
     },
     {
       "id": "materials-science",
@@ -1054,7 +1166,7 @@
       "summary": "Mechanical strength, stress-strain curves, fatigue, thermal properties, and formulation comparisons",
       "category": "Chemistry, Physics & Materials",
       "layer": "technique",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "749675b54c2c66e7c888b59e8d239535d3814f0b621f74106d1035c021b94e87",
       "bytes": 5973,
       "papers_audited": 1097,
@@ -1062,7 +1174,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/materials-science/materials-science.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/materials-science/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Materials%20Science%20(materials-science)&body=Patch%3A%20Materials%20Science%20(%60materials-science%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/materials-science/materials-science.tallypatch"
     },
     {
       "id": "mechanical-civil-engineering",
@@ -1072,7 +1186,7 @@
       "summary": "Structural load and deflection testing, concrete/composite strength, vibration/fatigue, and tolerance analysis",
       "category": "Engineering & Technology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "a9debb0415dbac2dd8dcca3a71fd8e2c887e454252d4b60906fd3871d2d445c3",
       "bytes": 5894,
       "papers_audited": 1022,
@@ -1080,7 +1194,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/mechanical-civil-engineering/mechanical-civil-engineering.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/mechanical-civil-engineering/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Mechanical%20%26%20Civil%20Engineering%20(mechanical-civil-engineering)&body=Patch%3A%20Mechanical%20%26%20Civil%20Engineering%20(%60mechanical-civil-engineering%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/mechanical-civil-engineering/mechanical-civil-engineering.tallypatch"
     },
     {
       "id": "metabolomics",
@@ -1090,7 +1206,7 @@
       "summary": "LC-MS/GC-MS/NMR metabolite tables, pooled QC drift correction, log/Pareto scaling, PCA/PLS-DA, and multiple testing",
       "category": "Life Sciences & Biology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "ea396b4085352adc4d5ee92a2bd7a2d1e6a3762326655046a61af8d1b0d7dbeb",
       "bytes": 4873,
       "papers_audited": 1041,
@@ -1098,7 +1214,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/metabolomics/metabolomics.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/metabolomics/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Metabolomics%20(metabolomics)&body=Patch%3A%20Metabolomics%20(%60metabolomics%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/metabolomics/metabolomics.tallypatch"
     },
     {
       "id": "microbiology",
@@ -1108,7 +1226,7 @@
       "summary": "CFU and MPN counts, optical density growth curves, antimicrobial MIC, and kill kinetics",
       "category": "Lab & Analytical Techniques",
       "layer": "technique",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "4ae355e4341e0b102c785c26d46fa8d740c2754682692d8bd557a6fdbd666a59",
       "bytes": 6180,
       "papers_audited": 1000,
@@ -1116,7 +1234,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/microbiology/microbiology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/microbiology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Microbiology%20(microbiology)&body=Patch%3A%20Microbiology%20(%60microbiology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/microbiology/microbiology.tallypatch"
     },
     {
       "id": "microbiome",
@@ -1126,7 +1246,7 @@
       "summary": "16S and shotgun alpha/beta diversity, PERMANOVA, compositional log-ratio differential abundance, and batch effects",
       "category": "Life Sciences & Biology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "07f4d9900ebbe3669182b22bc1b9a33f3f89168c8e8d75a3c69845afc4eafc93",
       "bytes": 5703,
       "papers_audited": 1015,
@@ -1134,7 +1254,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/microbiome/microbiome.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/microbiome/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Microbiome%20%26%20Metagenomics%20(microbiome)&body=Patch%3A%20Microbiome%20%26%20Metagenomics%20(%60microbiome%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/microbiome/microbiome.tallypatch"
     },
     {
       "id": "microscopy",
@@ -1144,7 +1266,7 @@
       "summary": "Optical, fluorescence, confocal, and EM morphometry, ROI and field-of-view nesting per animal or slide, and blinded scoring",
       "category": "Lab & Analytical Techniques",
       "layer": "technique",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "c1befb68dfd4eda2b7b631dbffb5116d8c2ee590a48642fba19942fddc8f8be9",
       "bytes": 5787,
       "papers_audited": 1004,
@@ -1152,7 +1274,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/microscopy/microscopy.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/microscopy/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Microscopy%20(microscopy)&body=Patch%3A%20Microscopy%20(%60microscopy%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/microscopy/microscopy.tallypatch"
     },
     {
       "id": "molecular-biology",
@@ -1162,7 +1286,7 @@
       "summary": "qPCR quantification and efficiency, Western blot densitometry, plate assays, standard curves, and cell counts",
       "category": "Lab & Analytical Techniques",
       "layer": "technique",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "9bc8ec677a5ead0c5817e2fdb199d3dfd6d433642e6c52b89517871cedaa0349",
       "bytes": 5814,
       "papers_audited": 1015,
@@ -1170,7 +1294,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/molecular-biology/molecular-biology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/molecular-biology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Molecular%20Biology%20(molecular-biology)&body=Patch%3A%20Molecular%20Biology%20(%60molecular-biology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/molecular-biology/molecular-biology.tallypatch"
     },
     {
       "id": "mycology",
@@ -1180,7 +1306,7 @@
       "summary": "Antifungal MIC/MFC, radial hyphal growth curves, spore germination percentages, and mycotoxin quantification",
       "category": "Life Sciences & Biology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "a6f0ff9f5db396b3be22d6133b613a0d2ee090e2571bcd7ff256487f5de0a472",
       "bytes": 6559,
       "papers_audited": 1026,
@@ -1188,7 +1314,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/mycology/mycology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/mycology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Mycology%20%26%20Fungal%20Biology%20(mycology)&body=Patch%3A%20Mycology%20%26%20Fungal%20Biology%20(%60mycology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/mycology/mycology.tallypatch"
     },
     {
       "id": "nanotechnology",
@@ -1198,7 +1326,7 @@
       "summary": "Particle size (DLS/PDI), zeta potential, surface area (BET), batch repeatability, and nanotoxicity dose-response",
       "category": "Chemistry, Physics & Materials",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "f46402a440a00190375f7cc7b10d0affd02d16938735661668a215a59f98737c",
       "bytes": 6567,
       "papers_audited": 1040,
@@ -1206,7 +1334,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/nanotechnology/nanotechnology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/nanotechnology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Nanotechnology%20%26%20Nanomaterials%20(nanotechnology)&body=Patch%3A%20Nanotechnology%20%26%20Nanomaterials%20(%60nanotechnology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/nanotechnology/nanotechnology.tallypatch"
     },
     {
       "id": "nephrology",
@@ -1216,7 +1346,7 @@
       "summary": "Longitudinal eGFR trajectories, log-scale creatinine and albuminuria, acute kidney injury endpoints, and dialysis/transplant survival",
       "category": "Medicine & Clinical",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "0ff1b8b11b1ef95c29a20cc379c58eaf43720bb77f03afbb923ffe796327e3fe",
       "bytes": 4849,
       "papers_audited": 1035,
@@ -1224,7 +1354,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/nephrology/nephrology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/nephrology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Nephrology%20(nephrology)&body=Patch%3A%20Nephrology%20(%60nephrology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/nephrology/nephrology.tallypatch"
     },
     {
       "id": "neuroscience",
@@ -1234,7 +1366,7 @@
       "summary": "Neural firing and behavioural readouts, nested animal/cell hierarchies, longitudinal tracking, and lesion studies",
       "category": "Life Sciences & Biology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "89a1f02f82084018a2522faf7bc063fdc837dcc9e3d2d2abe8f0033e22d45d6a",
       "bytes": 5807,
       "papers_audited": 1002,
@@ -1242,7 +1374,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/neuroscience/neuroscience.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/neuroscience/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Neuroscience%20(neuroscience)&body=Patch%3A%20Neuroscience%20(%60neuroscience%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/neuroscience/neuroscience.tallypatch"
     },
     {
       "id": "nutrition-dietetics",
@@ -1252,7 +1386,7 @@
       "summary": "Dietary intervention trials, crossover studies, biomarker panels, and nutrient intake-response models",
       "category": "Medicine & Clinical",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "75832c65833f6c647e69ae8a5e589d258db6dcbd8c9248067de3fc63b7d1d709",
       "bytes": 5020,
       "papers_audited": 1040,
@@ -1260,7 +1394,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/nutrition-dietetics/nutrition-dietetics.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/nutrition-dietetics/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Nutrition%20%26%20Dietetics%20(nutrition-dietetics)&body=Patch%3A%20Nutrition%20%26%20Dietetics%20(%60nutrition-dietetics%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/nutrition-dietetics/nutrition-dietetics.tallypatch"
     },
     {
       "id": "obstetrics-fertility",
@@ -1270,7 +1406,7 @@
       "summary": "IVF/ART embryo-within-patient nesting, gestational trajectories, birthweight percentiles, and maternal/neonatal outcomes",
       "category": "Medicine & Clinical",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "e120f94b21acde8588240122cab284da7b4b036af279a724b9d88a35e29b643f",
       "bytes": 5109,
       "papers_audited": 1012,
@@ -1278,7 +1414,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/obstetrics-fertility/obstetrics-fertility.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/obstetrics-fertility/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Obstetrics%20%26%20Gynaecology%20(obstetrics-fertility)&body=Patch%3A%20Obstetrics%20%26%20Gynaecology%20(%60obstetrics-fertility%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/obstetrics-fertility/obstetrics-fertility.tallypatch"
     },
     {
       "id": "oceanography",
@@ -1288,7 +1426,7 @@
       "summary": "Temperature, salinity, and chlorophyll depth profiles, cruise transects, biogeochemical fluxes, and spatial-temporal series",
       "category": "Ecology, Agriculture & Earth",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "9e458cec25031b59576b60cd29fa5d13676ec52c17dea4a432df788851906427",
       "bytes": 4679,
       "papers_audited": 1000,
@@ -1296,7 +1434,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/oceanography/oceanography.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/oceanography/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Oceanography%20(oceanography)&body=Patch%3A%20Oceanography%20(%60oceanography%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/oceanography/oceanography.tallypatch"
     },
     {
       "id": "oncology",
@@ -1306,7 +1446,7 @@
       "summary": "Tumour growth trajectories, xenograft nesting, IC50 drug screens, Kaplan-Meier/Cox survival, and combination synergy",
       "category": "Medicine & Clinical",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "87db65ec09574c2f0a4b8ba461ece696ddd77a66d9472816d5f08186cb717d96",
       "bytes": 5600,
       "papers_audited": 1020,
@@ -1314,7 +1454,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/oncology/oncology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/oncology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Oncology%20%26%20Cancer%20Biology%20(oncology)&body=Patch%3A%20Oncology%20%26%20Cancer%20Biology%20(%60oncology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/oncology/oncology.tallypatch"
     },
     {
       "id": "operations-quality",
@@ -1324,7 +1466,7 @@
       "summary": "Queueing/throughput metrics, defect rates, capability studies, and continuous improvement experiments",
       "category": "Engineering & Technology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "85989ec84c9732cbc2263fbc03c4e84ac6e893dfb03939f779c8b00db3c4fc3b",
       "bytes": 8347,
       "papers_audited": 1012,
@@ -1332,7 +1474,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/operations-quality/operations-quality.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/operations-quality/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Operations%20%26%20Industrial%20Quality%20(operations-quality)&body=Patch%3A%20Operations%20%26%20Industrial%20Quality%20(%60operations-quality%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/operations-quality/operations-quality.tallypatch"
     },
     {
       "id": "ophthalmology",
@@ -1342,7 +1486,7 @@
       "summary": "Visual acuity (logMAR), intraocular pressure, OCT thickness, and paired-eye inter-eye correlation nesting",
       "category": "Medicine & Clinical",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "eb36f819f48c3d2776122d4b4ecd7afda1e86b36c32018bea30cf51d88949f62",
       "bytes": 4580,
       "papers_audited": 1034,
@@ -1350,7 +1494,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/ophthalmology/ophthalmology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/ophthalmology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Ophthalmology%20(ophthalmology)&body=Patch%3A%20Ophthalmology%20(%60ophthalmology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/ophthalmology/ophthalmology.tallypatch"
     },
     {
       "id": "optics-photonics",
@@ -1360,7 +1506,7 @@
       "summary": "Laser power and linewidth stability, detector signal-to-noise, transmission/reflectance curves, and sensor calibration",
       "category": "Chemistry, Physics & Materials",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "efa89f94adbd3fad47091d034b88857e025e1205d42e3647724d12ebf282373f",
       "bytes": 9699,
       "papers_audited": 1000,
@@ -1368,7 +1514,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/optics-photonics/optics-photonics.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/optics-photonics/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Optics%20%26%20Photonics%20(optics-photonics)&body=Patch%3A%20Optics%20%26%20Photonics%20(%60optics-photonics%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/optics-photonics/optics-photonics.tallypatch"
     },
     {
       "id": "orthopaedics",
@@ -1378,7 +1526,7 @@
       "summary": "Joint and implant survival, range-of-motion and functional scores, bone mineral density, and bilateral limb nesting",
       "category": "Medicine & Clinical",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "3d0f18ffc9597e57a20e6e8a9e66366fb113cd655150681356e28dc6f01dbbaf",
       "bytes": 5966,
       "papers_audited": 1013,
@@ -1386,7 +1534,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/orthopaedics/orthopaedics.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/orthopaedics/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Orthopaedics%20(orthopaedics)&body=Patch%3A%20Orthopaedics%20(%60orthopaedics%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/orthopaedics/orthopaedics.tallypatch"
     },
     {
       "id": "paediatrics",
@@ -1396,7 +1546,7 @@
       "summary": "Age- and sex-adjusted growth z-scores, developmental milestones, paediatric weight-based dosing, and clustered trials",
       "category": "Medicine & Clinical",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "36f00b5a1a5d0bd2eae4d9daee769eb59e1a824b7c9c09a1ce903364a09ece15",
       "bytes": 5003,
       "papers_audited": 1010,
@@ -1404,7 +1554,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/paediatrics/paediatrics.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/paediatrics/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Paediatrics%20(paediatrics)&body=Patch%3A%20Paediatrics%20(%60paediatrics%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/paediatrics/paediatrics.tallypatch"
     },
     {
       "id": "palaeontology",
@@ -1414,7 +1566,7 @@
       "summary": "Allometric scaling, morphometric comparisons, stratigraphic diversity curves, and taphonomic/sampling bias",
       "category": "Life Sciences & Biology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "ca21f16412f4c773f279776bfc05b638f9dcaf3edbdf21cf5ce526c2c4f15d30",
       "bytes": 5574,
       "papers_audited": 1030,
@@ -1422,7 +1574,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/palaeontology/palaeontology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/palaeontology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Palaeontology%20(palaeontology)&body=Patch%3A%20Palaeontology%20(%60palaeontology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/palaeontology/palaeontology.tallypatch"
     },
     {
       "id": "parasitology",
@@ -1432,7 +1586,7 @@
       "summary": "Overdispersed parasite load and egg counts (negative binomial), host-cluster nesting, and antiparasitic IC50/ED50 assays",
       "category": "Life Sciences & Biology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "a20bb05301dcd6562ca17672234745e7272b1241b798a6effdf5e1f74e5a4d10",
       "bytes": 6343,
       "papers_audited": 1000,
@@ -1440,7 +1594,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/parasitology/parasitology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/parasitology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Parasitology%20(parasitology)&body=Patch%3A%20Parasitology%20(%60parasitology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/parasitology/parasitology.tallypatch"
     },
     {
       "id": "pharmaceutics",
@@ -1450,7 +1606,7 @@
       "summary": "Dissolution profiles (f2 similarity), nanoparticle size/PDI/zeta potential, stability shelf-life, and formulation DOE",
       "category": "Medicine & Clinical",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "403aa33d715b314a5f29f2c8130d87adcfeab2a7f8d2c010262e2e21b551b2cb",
       "bytes": 6378,
       "papers_audited": 1020,
@@ -1458,7 +1614,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/pharmaceutics/pharmaceutics.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/pharmaceutics/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Pharmaceutics%20%26%20Drug%20Delivery%20(pharmaceutics)&body=Patch%3A%20Pharmaceutics%20%26%20Drug%20Delivery%20(%60pharmaceutics%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/pharmaceutics/pharmaceutics.tallypatch"
     },
     {
       "id": "pharmacokinetics",
@@ -1468,7 +1626,7 @@
       "summary": "Concentration-time curves, AUC, half-life, clearance, bioequivalence, and compartmental PK/PD",
       "category": "Lab & Analytical Techniques",
       "layer": "technique",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "2e823c6fc127d17be27427ea1c3a8f3ca56841f04bd372c60dac6b6b9b74a271",
       "bytes": 6081,
       "papers_audited": 1077,
@@ -1476,7 +1634,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/pharmacokinetics/pharmacokinetics.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/pharmacokinetics/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Pharmacokinetics%20(PK%2FPD)%20(pharmacokinetics)&body=Patch%3A%20Pharmacokinetics%20(PK%2FPD)%20(%60pharmacokinetics%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/pharmacokinetics/pharmacokinetics.tallypatch"
     },
     {
       "id": "pharmacology",
@@ -1486,7 +1646,7 @@
       "summary": "Agonist/antagonist dose-response (EC50/IC50), Schild regression, receptor binding, and drug synergy",
       "category": "Lab & Analytical Techniques",
       "layer": "technique",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "68bae518b57d6ef1c82fa8455abe9199af8668b29f8f693d0dbd3753df111d7f",
       "bytes": 6094,
       "papers_audited": 1017,
@@ -1494,7 +1654,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/pharmacology/pharmacology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/pharmacology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Pharmacology%20(pharmacology)&body=Patch%3A%20Pharmacology%20(%60pharmacology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/pharmacology/pharmacology.tallypatch"
     },
     {
       "id": "photovoltaics-solar",
@@ -1504,7 +1666,7 @@
       "summary": "Power conversion efficiency (PCE), J-V curve parameters, operational stability degradation, and substrate/device nesting",
       "category": "Chemistry, Physics & Materials",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "1c81f188e19b42a86590ed97bdc1d681cab6e4fcff728a80c35962e5699bb2b2",
       "bytes": 5342,
       "papers_audited": 1025,
@@ -1512,7 +1674,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/photovoltaics-solar/photovoltaics-solar.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/photovoltaics-solar/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Photovoltaics%20%26%20Solar%20Energy%20(photovoltaics-solar)&body=Patch%3A%20Photovoltaics%20%26%20Solar%20Energy%20(%60photovoltaics-solar%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/photovoltaics-solar/photovoltaics-solar.tallypatch"
     },
     {
       "id": "plant-animal-breeding",
@@ -1522,7 +1686,7 @@
       "summary": "Genotype-by-environment trials, stability analysis, selection indices, heritability, and breeding values",
       "category": "Ecology, Agriculture & Earth",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "a05eb4d3f1522d5d9dda60e3790fd68a6d6de133a642ea388c835ddc9deacbb0",
       "bytes": 5635,
       "papers_audited": 1064,
@@ -1530,7 +1694,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/plant-animal-breeding/plant-animal-breeding.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/plant-animal-breeding/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Plant%20%26%20Animal%20Breeding%20(plant-animal-breeding)&body=Patch%3A%20Plant%20%26%20Animal%20Breeding%20(%60plant-animal-breeding%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/plant-animal-breeding/plant-animal-breeding.tallypatch"
     },
     {
       "id": "plant-pathology",
@@ -1540,7 +1706,7 @@
       "summary": "Disease severity and AUDPC progress curves, fungicide EC50, host-pathogen factorial trials, and spore counts",
       "category": "Ecology, Agriculture & Earth",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "9ad9178ffd603395aef1fadc506c203a355e72b07e20f8739bc06cf90e65c44f",
       "bytes": 6831,
       "papers_audited": 1000,
@@ -1548,7 +1714,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/plant-pathology/plant-pathology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/plant-pathology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Plant%20Pathology%20(plant-pathology)&body=Patch%3A%20Plant%20Pathology%20(%60plant-pathology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/plant-pathology/plant-pathology.tallypatch"
     },
     {
       "id": "plant-science",
@@ -1558,7 +1726,7 @@
       "summary": "Photosynthesis and chlorophyll curves, germination assays, growth-chamber pot nesting, and abiotic stress physiology",
       "category": "Ecology, Agriculture & Earth",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "cfed3b68c808f0e20517f568d0a0907e258d2fff28391a84665c79dc221ec8f1",
       "bytes": 5945,
       "papers_audited": 1022,
@@ -1566,7 +1734,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/plant-science/plant-science.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/plant-science/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Plant%20Science%20%26%20Botany%20(plant-science)&body=Patch%3A%20Plant%20Science%20%26%20Botany%20(%60plant-science%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/plant-science/plant-science.tallypatch"
     },
     {
       "id": "political-science",
@@ -1576,7 +1746,7 @@
       "summary": "Survey experiments, conjoint analysis, electoral/panel time series, and institutional comparisons",
       "category": "Social Sciences & Humanities",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "82202f029910ad4012cd3957e1c33afac4dfdbf95b476b66b4dbd860bfd596f0",
       "bytes": 3602,
       "papers_audited": 1026,
@@ -1584,7 +1754,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/political-science/political-science.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/political-science/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Political%20Science%20(political-science)&body=Patch%3A%20Political%20Science%20(%60political-science%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/political-science/political-science.tallypatch"
     },
     {
       "id": "polymer-science",
@@ -1594,7 +1766,7 @@
       "summary": "GPC molecular weight distributions, glass transition (Tg), tensile and rheology curves, and thermal degradation kinetics",
       "category": "Chemistry, Physics & Materials",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "0969c7b6775df630b20d9d94f050b71c421dce00d0a19080cc140225fd4cf7d4",
       "bytes": 6383,
       "papers_audited": 1056,
@@ -1602,7 +1774,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/polymer-science/polymer-science.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/polymer-science/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Polymer%20Science%20(polymer-science)&body=Patch%3A%20Polymer%20Science%20(%60polymer-science%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/polymer-science/polymer-science.tallypatch"
     },
     {
       "id": "population-genetics",
@@ -1612,7 +1786,7 @@
       "summary": "Allele frequencies, population structure, diversity indices, linkage, effective population size, and QTL/GWAS",
       "category": "Life Sciences & Biology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "8430fff11d18281edc593133a1469ac549dc229367013596faee32b7e5ab5fdc",
       "bytes": 5311,
       "papers_audited": 1012,
@@ -1620,7 +1794,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/population-genetics/population-genetics.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/population-genetics/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Population%20Genetics%20(population-genetics)&body=Patch%3A%20Population%20Genetics%20(%60population-genetics%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/population-genetics/population-genetics.tallypatch"
     },
     {
       "id": "proteomics",
@@ -1630,7 +1806,7 @@
       "summary": "Label-free and TMT/iTRAQ protein quantification, missingness/imputation, differential abundance, and pathway summaries (taps into Mass Spectrometry & Chromatography)",
       "category": "Life Sciences & Biology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "34b82a08136ed0210f4eead5ef395871223537c85c52a17ee9f8ef909edc29cd",
       "bytes": 5232,
       "papers_audited": 1027,
@@ -1638,7 +1814,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/proteomics/proteomics.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/proteomics/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Proteomics%20(proteomics)&body=Patch%3A%20Proteomics%20(%60proteomics%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/proteomics/proteomics.tallypatch"
     },
     {
       "id": "psychology-patch",
@@ -1648,7 +1826,7 @@
       "summary": "Experimental psychology designs, repeated measures, mixed models, interaction slopes, and effect sizes",
       "category": "Social Sciences & Humanities",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "079541b3f6ae19cb2ffa467ce14a2d1042e5ad061353a64f6d063ea0b7e06682",
       "bytes": 3424,
       "papers_audited": 1010,
@@ -1656,7 +1834,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/psychology/psychology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/psychology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Psychology%20(psychology)&body=Patch%3A%20Psychology%20(%60psychology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/psychology/psychology.tallypatch"
     },
     {
       "id": "psychometrics",
@@ -1666,7 +1846,7 @@
       "summary": "Scale reliability, factor structure, item response, measurement invariance, and test validation",
       "category": "Social Sciences & Humanities",
       "layer": "technique",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "4e9f5d5b24aa0cba7732a72d7b5d497a652771da18c253c0808fe2a314375493",
       "bytes": 3427,
       "papers_audited": 1008,
@@ -1674,7 +1854,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/psychometrics/psychometrics.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/psychometrics/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Psychometrics%20(psychometrics)&body=Patch%3A%20Psychometrics%20(%60psychometrics%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/psychometrics/psychometrics.tallypatch"
     },
     {
       "id": "public-health",
@@ -1684,7 +1866,7 @@
       "summary": "Interrupted time series, cluster-randomised community trials, age-standardised rates, and observational adjustment",
       "category": "Medicine & Clinical",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "95f676ce88c507968d8ec9b9c06547b1dde92c8337c2035a0a298112b6c1fca5",
       "bytes": 5706,
       "papers_audited": 1002,
@@ -1692,7 +1874,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/public-health/public-health.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/public-health/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Public%20Health%20%26%20Health%20Services%20(public-health)&body=Patch%3A%20Public%20Health%20%26%20Health%20Services%20(%60public-health%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/public-health/public-health.tallypatch"
     },
     {
       "id": "pulmonology",
@@ -1702,7 +1886,7 @@
       "summary": "Spirometry (FEV1/FVC), airway hyperresponsiveness curves, BAL cell counts, exacerbation rates, and survival endpoints",
       "category": "Medicine & Clinical",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "49afffb2e1432a930abc7d22450952d899691692af9c555d21622bcb9bb7310a",
       "bytes": 5810,
       "papers_audited": 1022,
@@ -1710,7 +1894,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/pulmonology/pulmonology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/pulmonology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Pulmonology%20%26%20Respiratory%20Medicine%20(pulmonology)&body=Patch%3A%20Pulmonology%20%26%20Respiratory%20Medicine%20(%60pulmonology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/pulmonology/pulmonology.tallypatch"
     },
     {
       "id": "quality-control",
@@ -1720,7 +1906,7 @@
       "summary": "Control charts, process capability, method validation, repeatability, and analytical QC",
       "category": "Lab & Analytical Techniques",
       "layer": "technique",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "9a99d45a043966c55f603c45bbf05c2f4d5b6d54d2165dd03cb4e3c47a89e8d2",
       "bytes": 8273,
       "papers_audited": 1121,
@@ -1728,7 +1914,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/quality-control/quality-control.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/quality-control/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Quality%20Control%20(GLP%20%2F%20GMP)%20(quality-control)&body=Patch%3A%20Quality%20Control%20(GLP%20%2F%20GMP)%20(%60quality-control%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/quality-control/quality-control.tallypatch"
     },
     {
       "id": "radiology",
@@ -1738,7 +1926,7 @@
       "summary": "Diagnostic accuracy (ROC/AUC), multi-reader multi-case agreement, radiomics feature comparisons, and calibration",
       "category": "Medicine & Clinical",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "50685b573d40d18571dd12e8c731282f05f303b5d25a0bd09d7b22508642c9df",
       "bytes": 5484,
       "papers_audited": 1025,
@@ -1746,7 +1934,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/radiology/radiology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/radiology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Radiology%20%26%20Medical%20Imaging%20(radiology)&body=Patch%3A%20Radiology%20%26%20Medical%20Imaging%20(%60radiology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/radiology/radiology.tallypatch"
     },
     {
       "id": "reliability-engineering",
@@ -1756,7 +1946,7 @@
       "summary": "Time-to-failure life data, Weibull/accelerated life testing, repairable systems, fatigue, and MTBF",
       "category": "Engineering & Technology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "942e67896457250fd39d45f13e3a0a2b96a0b9596704f6e58711efa1d1744f5b",
       "bytes": 5775,
       "papers_audited": 1005,
@@ -1764,7 +1954,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/reliability-engineering/reliability-engineering.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/reliability-engineering/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Reliability%20Engineering%20(reliability-engineering)&body=Patch%3A%20Reliability%20Engineering%20(%60reliability-engineering%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/reliability-engineering/reliability-engineering.tallypatch"
     },
     {
       "id": "rheumatology",
@@ -1774,7 +1966,7 @@
       "summary": "Disease activity scores (DAS28), tender/swollen joint counts, synovial cytokine panels, and biologic treatment response",
       "category": "Medicine & Clinical",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "77ba1ad220029628c860696aa82ff5551746e898968247fa00e4108671ca19bb",
       "bytes": 5293,
       "papers_audited": 1015,
@@ -1782,7 +1974,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/rheumatology/rheumatology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/rheumatology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Rheumatology%20(rheumatology)&body=Patch%3A%20Rheumatology%20(%60rheumatology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/rheumatology/rheumatology.tallypatch"
     },
     {
       "id": "robotics-control",
@@ -1792,7 +1986,7 @@
       "summary": "Trajectory tracking error (RMSE), repeatability and precision trials, latency benchmarks, and task success rates",
       "category": "Engineering & Technology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "69a468cbf9994df37de117ec67c71a338d4bf55603b8e3f7ff382ff88d2de148",
       "bytes": 5727,
       "papers_audited": 1018,
@@ -1800,7 +1994,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/robotics-control/robotics-control.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/robotics-control/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Robotics%20%26%20Control%20Engineering%20(robotics-control)&body=Patch%3A%20Robotics%20%26%20Control%20Engineering%20(%60robotics-control%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/robotics-control/robotics-control.tallypatch"
     },
     {
       "id": "sensory-science",
@@ -1810,7 +2006,7 @@
       "summary": "Trained panel ratings, triangle/discrimination tests, preference ranking, and assessor agreement",
       "category": "Social Sciences & Humanities",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "768c465a2225f7553373651439339988647e12ee78d8c526e6cd6fda5dd7d31f",
       "bytes": 3543,
       "papers_audited": 1015,
@@ -1818,7 +2014,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/sensory-science/sensory-science.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/sensory-science/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Sensory%20Science%20(sensory-science)&body=Patch%3A%20Sensory%20Science%20(%60sensory-science%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/sensory-science/sensory-science.tallypatch"
     },
     {
       "id": "sericulture",
@@ -1828,7 +2026,7 @@
       "summary": "Bombyx mori rearing, larval growth and cocoon/silk yield, genetic engineering/breeding, chemical treatments, and infection/3Rs model studies",
       "category": "Life Sciences & Biology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "d27444eb03c0e7042e72ee89360ae3e155c55a02743ab5c4063486bf6881d9a7",
       "bytes": 5924,
       "papers_audited": 703,
@@ -1836,7 +2034,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/sericulture/sericulture.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/sericulture/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Sericulture%20%26%20Domestic%20Silkworms%20(sericulture)&body=Patch%3A%20Sericulture%20%26%20Domestic%20Silkworms%20(%60sericulture%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/sericulture/sericulture.tallypatch"
     },
     {
       "id": "silk-biomaterials",
@@ -1846,7 +2046,7 @@
       "summary": "Silk fibroin and sericin hydrogels, scaffolds, compressive mechanics, degradation, and release profiles",
       "category": "Chemistry, Physics & Materials",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "7e9d694aa2d5fce76a87a1b5a4a433899777c5d1b976a747c71ba5335c186510",
       "bytes": 5020,
       "papers_audited": 1036,
@@ -1854,7 +2054,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/silk-biomaterials/silk-biomaterials.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/silk-biomaterials/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Silk%20Biomaterials%20(silk-biomaterials)&body=Patch%3A%20Silk%20Biomaterials%20(%60silk-biomaterials%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/silk-biomaterials/silk-biomaterials.tallypatch"
     },
     {
       "id": "sociology",
@@ -1864,7 +2066,7 @@
       "summary": "Complex survey designs, weighted population estimates, multilevel social models, and categorical outcomes",
       "category": "Social Sciences & Humanities",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "46c3093fb245fcc2be6d572a76ab03adac04bfa508716bee2fa7e322c8370fe2",
       "bytes": 3133,
       "papers_audited": 1038,
@@ -1872,7 +2074,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/sociology/sociology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/sociology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Sociology%20(sociology)&body=Patch%3A%20Sociology%20(%60sociology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/sociology/sociology.tallypatch"
     },
     {
       "id": "soil-science",
@@ -1882,7 +2086,7 @@
       "summary": "Soil nutrient and carbon depth profiles, plot/core nesting, incubation time courses, and microbial respiration",
       "category": "Ecology, Agriculture & Earth",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "c8b262583253fc6e57108efa3be09c07dfaf1495b1c83b2f1041d3c5517fe279",
       "bytes": 5994,
       "papers_audited": 1012,
@@ -1890,7 +2094,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/soil-science/soil-science.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/soil-science/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Soil%20Science%20%26%20Biogeochemistry%20(soil-science)&body=Patch%3A%20Soil%20Science%20%26%20Biogeochemistry%20(%60soil-science%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/soil-science/soil-science.tallypatch"
     },
     {
       "id": "spatial-statistics",
@@ -1900,7 +2106,7 @@
       "summary": "Spatial autocorrelation, variograms, kriging, point patterns, and geographic clustering",
       "category": "Ecology, Agriculture & Earth",
       "layer": "technique",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "0d9a88086abd0812c056a0d7e50858d60d2ecf6eed61b1d4b151c2d418cb8078",
       "bytes": 4543,
       "papers_audited": 1007,
@@ -1908,7 +2114,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/spatial-statistics/spatial-statistics.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/spatial-statistics/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Spatial%20Statistics%20(spatial-statistics)&body=Patch%3A%20Spatial%20Statistics%20(%60spatial-statistics%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/spatial-statistics/spatial-statistics.tallypatch"
     },
     {
       "id": "spectroscopy",
@@ -1918,7 +2126,7 @@
       "summary": "Spectral calibration curves, peak quantification, LOD/LLOQ, baseline/drift QC, and chemometrics",
       "category": "Lab & Analytical Techniques",
       "layer": "technique",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "7c30160064f230114a3e18c7a16d67c21eb79fde3314fadfab12e5b05a2d1d0a",
       "bytes": 9579,
       "papers_audited": 1029,
@@ -1926,7 +2134,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/spectroscopy/spectroscopy.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/spectroscopy/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Spectroscopy%20(spectroscopy)&body=Patch%3A%20Spectroscopy%20(%60spectroscopy%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/spectroscopy/spectroscopy.tallypatch"
     },
     {
       "id": "sports-science",
@@ -1936,7 +2146,7 @@
       "summary": "Athlete performance testing, reliability/typical error, crossover ergogenic trials, and load monitoring",
       "category": "Life Sciences & Biology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "6bb5b32bf09703029a026beb60ff737515729d2f7d1e62842d2210657ab6c037",
       "bytes": 4272,
       "papers_audited": 1017,
@@ -1944,7 +2154,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/sports-science/sports-science.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/sports-science/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Sports%20Science%20(sports-science)&body=Patch%3A%20Sports%20Science%20(%60sports-science%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/sports-science/sports-science.tallypatch"
     },
     {
       "id": "stem-cells",
@@ -1954,7 +2166,7 @@
       "summary": "Differentiation efficiency, donor-line and clone nesting, organoid morphometry, and passage-level replicates",
       "category": "Life Sciences & Biology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "8afb5ccfafc9b25947ac6e6c4dcf83b74943df3bb41cf3cbe2356030d3547fd9",
       "bytes": 6048,
       "papers_audited": 1067,
@@ -1962,7 +2174,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/stem-cells/stem-cells.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/stem-cells/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Stem%20Cell%20%26%20Regenerative%20Medicine%20(stem-cells)&body=Patch%3A%20Stem%20Cell%20%26%20Regenerative%20Medicine%20(%60stem-cells%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/stem-cells/stem-cells.tallypatch"
     },
     {
       "id": "structural-biophysics",
@@ -1972,7 +2186,7 @@
       "summary": "Thermal melting curves (CD/DSC Tm), SPR and ITC binding affinity (Kd), FRET, and fluorescence quenching",
       "category": "Lab & Analytical Techniques",
       "layer": "technique",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "cf0bce33f8420fdbb90f6bcd5b7020010470d38d4048cf85b768188228c3d265",
       "bytes": 10619,
       "papers_audited": 1007,
@@ -1980,7 +2194,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/structural-biophysics/structural-biophysics.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/structural-biophysics/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Structural%20Biology%20%26%20Biophysics%20(structural-biophysics)&body=Patch%3A%20Structural%20Biology%20%26%20Biophysics%20(%60structural-biophysics%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/structural-biophysics/structural-biophysics.tallypatch"
     },
     {
       "id": "textiles-fibres",
@@ -1990,7 +2206,7 @@
       "summary": "Yarn and fabric tensile strength, tenacity, elongation, abrasion resistance, and dyeing fastness trials",
       "category": "Chemistry, Physics & Materials",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "9aaccddb4926448312b145b8a4ddfaea84d0225dedda4ac3b988e734b2fa1daa",
       "bytes": 6100,
       "papers_audited": 1027,
@@ -1998,7 +2214,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/textiles-fibres/textiles-fibres.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/textiles-fibres/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Textiles%20%26%20Fibres%20(textiles-fibres)&body=Patch%3A%20Textiles%20%26%20Fibres%20(%60textiles-fibres%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/textiles-fibres/textiles-fibres.tallypatch"
     },
     {
       "id": "toxicology",
@@ -2008,7 +2226,7 @@
       "summary": "Acute and chronic toxicity, LD50/LC50, benchmark dose, safety margins, and histopathology endpoints",
       "category": "Lab & Analytical Techniques",
       "layer": "technique",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "fe3054715b7cd5f93cef61ef20bbed2985f2976c234a0d05c06d304fd4497e5b",
       "bytes": 5963,
       "papers_audited": 1014,
@@ -2016,7 +2234,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/toxicology/toxicology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/toxicology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Toxicology%20(toxicology)&body=Patch%3A%20Toxicology%20(%60toxicology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/toxicology/toxicology.tallypatch"
     },
     {
       "id": "transcriptomics",
@@ -2026,7 +2246,7 @@
       "summary": "RNA-seq differential expression, count dispersion, FDR control, batch effects, and sample-vs-lane nesting (notes big-data engine roadmap)",
       "category": "Life Sciences & Biology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "e4d5ddc3807c121caee9fb6bc1de42cc12bb2f45e5f9c1e23aa11afb6f2baca3",
       "bytes": 6027,
       "papers_audited": 1022,
@@ -2034,7 +2254,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/transcriptomics/transcriptomics.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/transcriptomics/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Transcriptomics%20(transcriptomics)&body=Patch%3A%20Transcriptomics%20(%60transcriptomics%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/transcriptomics/transcriptomics.tallypatch"
     },
     {
       "id": "transportation-traffic",
@@ -2044,7 +2266,7 @@
       "summary": "Travel-time distributions, crash count regression, before-after safety evaluations, and corridor/time-of-day clustering",
       "category": "Engineering & Technology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "bd19849d9a526666c91c56f209d78bf7902397f6a63df465f0432d4ff554cd6a",
       "bytes": 5849,
       "papers_audited": 1041,
@@ -2052,7 +2274,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/transportation-traffic/transportation-traffic.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/transportation-traffic/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Transportation%20%26%20Traffic%20Engineering%20(transportation-traffic)&body=Patch%3A%20Transportation%20%26%20Traffic%20Engineering%20(%60transportation-traffic%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/transportation-traffic/transportation-traffic.tallypatch"
     },
     {
       "id": "venom-venomics",
@@ -2062,7 +2286,7 @@
       "summary": "Venom across all venomous taxa: venomics profiling, enzymatic/cell bioassays, electrophysiology, LD50, and antivenom ED50",
       "category": "Life Sciences & Biology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "d5dabef206b1a4a80d5500f422e0cdf0ea7833d5880f96f0d842ff0a1722af74",
       "bytes": 14847,
       "papers_audited": 1000,
@@ -2070,7 +2294,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/venom/venom.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/venom/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Venom%20%26%20Venomics%20(venom)&body=Patch%3A%20Venom%20%26%20Venomics%20(%60venom%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/venom/venom.tallypatch"
     },
     {
       "id": "veterinary-science",
@@ -2080,7 +2306,7 @@
       "summary": "Herd/pen-clustered animal trials, diagnostic sensitivity/specificity, treatment efficacy, and welfare outcomes",
       "category": "Life Sciences & Biology",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "7dd60111fa01e01113b1593013dddb3a18eb4e313303cc0c222b413814e8395b",
       "bytes": 5409,
       "papers_audited": 1004,
@@ -2088,7 +2314,9 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/veterinary-science/veterinary-science.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/veterinary-science/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Veterinary%20Science%20(veterinary-science)&body=Patch%3A%20Veterinary%20Science%20(%60veterinary-science%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/veterinary-science/veterinary-science.tallypatch"
     },
     {
       "id": "wildlife-biology",
@@ -2098,7 +2326,7 @@
       "summary": "Abundance estimation, telemetry/home range, survival, mark-recapture, and habitat selection",
       "category": "Ecology, Agriculture & Earth",
       "layer": "domain",
-      "version": "1.0.0-beta.1",
+      "version": "0.9.1",
       "sha256": "05d34bd35922212e225e227a1a774f1c7429a8af37bfdbcbe3af3c776f35d4f3",
       "bytes": 6035,
       "papers_audited": 1013,
@@ -2106,7 +2334,10 @@
       "download_url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/wildlife-biology/wildlife-biology.tallypatch",
       "readme_url": "https://github.com/danielbradyis/tally-patches/blob/main/patches/wildlife-biology/README.md",
       "issue_url": "https://github.com/danielbradyis/tally-patches/issues/new?title=Patch%20edit%3A%20Wildlife%20Biology%20(wildlife-biology)&body=Patch%3A%20Wildlife%20Biology%20(%60wildlife-biology%60)%0AVersion%3A%201.0.0-beta.1%0A%0AWhat%20would%20you%20like%20to%20improve%20(vocabulary%2C%20measures%2C%20study%20options%2C%20or%20examples)%3F%0A%0A",
-      "licence": "MIT"
+      "licence": "MIT",
+      "channel": "beta",
+      "url": "https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/wildlife-biology/wildlife-biology.tallypatch"
     }
-  ]
+  ],
+  "channel": "beta"
 }
