@@ -47,6 +47,29 @@
 .p-upd p { margin: 0; font-size: 15.5px; line-height: 1.5; color: #334155; }
 .p-upd img { width: 100%; height: auto; border: 1.5px solid #cbd5e1; border-radius: 8px; display: block; margin-top: auto; }
 @media (max-width: 780px) { .p-upd { grid-template-columns: 1fr; } }
+/* Hero Field Patch picker card right beside the main Tally Download button */
+.v-top.p-dltop { grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 40px; align-items: start; }
+.p-dlmain .v-say { margin-top: 18px; max-width: 28em; }
+.p-dlmain .v-actions { margin-top: 26px; }
+.fp-card { background: #ffffff; color: #0f172a; border-radius: 20px; padding: 24px 24px 20px; border: 1.5px solid rgba(169, 196, 255, .45); box-shadow: 0 28px 60px -24px rgba(5, 11, 42, .65); display: flex; flex-direction: column; gap: 12px; }
+.fp-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.fp-head h2 { font-size: 21px; font-weight: 600; letter-spacing: -.02em; color: #0a1648; margin: 0; }
+.fp-badge { font-size: 12.5px; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: #e6eeff; color: #1b3f63; white-space: nowrap; }
+.fp-lead { margin: 0; font-size: 14.5px; line-height: 1.45; color: #334155; }
+.fp-field { display: grid; gap: 8px; }
+.fp-input, .fp-select { width: 100%; font: inherit; font-size: 15px; color: #0f172a; background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 10px; padding: 10px 12px; }
+.fp-input:focus, .fp-select:focus { outline: 2px solid var(--acc); outline-offset: 1px; border-color: var(--acc); background: #ffffff; }
+.fp-info { background: #f4f7ff; border: 1px solid #dbe4f5; border-radius: 12px; padding: 11px 13px; display: grid; gap: 4px; }
+.fp-meta { font-size: 12.5px; font-weight: 600; color: #1b3f63; }
+.fp-desc { margin: 0; font-size: 13.5px; line-height: 1.42; color: #334155; }
+.fp-dlbtn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 48px; padding: 10px 18px; border-radius: 12px; background: var(--acc); color: #ffffff; font-weight: 600; font-size: 15.5px; text-decoration: none; text-align: center; box-shadow: 0 12px 28px -12px rgba(var(--accrgb), .85); transition: transform .18s ease, background .18s ease; }
+.fp-dlbtn:hover { transform: translateY(-1px); background: #1d4ed8; }
+.fp-dlbtn:focus-visible { outline: 3px solid #0a1648; outline-offset: 2px; }
+.fp-dlbtn .ic { width: 19px; height: 19px; }
+.fp-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding-top: 4px; font-size: 13.5px; color: #475569; }
+.fp-foot a { color: var(--acc); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 980px) { .v-top.p-dltop { grid-template-columns: 1fr; gap: 28px; } }
+@media (max-width: 620px) { .fp-card { padding: 18px; border-radius: 16px; } }
 </style>
 </head>
 <body>
@@ -130,15 +153,42 @@
 
 <section class="v-hero">
   <div class="v-in">
-    <div class="v-top">
-      <div>
+    <div class="v-top p-dltop">
+      <div class="p-dlmain">
         <div class="v-lock"><img src="logos/tally.svg" width="112" height="112" alt="">Tally</div>
         <h1>Download Tally for <em>Windows.</em></h1>
+        <p class="v-say">Free statistics software for planning and analysing experiments. You do not have to pick the test: just describe your experiment and data.</p>
+        <div class="v-actions">
+          <a class="v-btn" id="get" href="https://github.com/danielbradyis/tally/releases/download/v1.0.0-beta.4/Tally_1.0.0-beta.4_x64-setup.exe"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Download for Windows</a>
+          <a class="v-btn v-line" href="https://github.com/danielbradyis/tally/releases/download/v1.0.0-beta.4/Tally-1.0.0-beta.4-Mac-and-Web.html">Mac &amp; Browser file</a>
+        </div>
       </div>
-      <div>
-        <p class="v-say">Free statistics software for planning and analysing experiments.</p>
-        <a class="v-btn" id="get" href="https://github.com/danielbradyis/tally/releases/download/v1.0.0-beta.4/Tally_1.0.0-beta.4_x64-setup.exe"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Download for Windows</a>
-      </div>
+
+      <aside class="fp-card" data-fp-widget aria-label="Download Your Field Patch">
+        <div class="fp-head">
+          <h2>Download Your Field Patch</h2>
+          <span class="fp-badge" data-fp-count>115 verified fields</span>
+        </div>
+        <p class="fp-lead">Adapt Tally's wording, units, and common outcomes to your discipline in 10 seconds. Data-only JSON, zero executable code.</p>
+        <div class="fp-field">
+          <input class="fp-input" type="search" data-fp-search placeholder="Search 115 fields (e.g. entomology, neuroscience, ecology)..." aria-label="Search field patches">
+          <select class="fp-select" data-fp-select aria-label="Choose a field patch">
+            <option value="entomology">Entomology (Life Sciences &amp; Biology)</option>
+          </select>
+        </div>
+        <div class="fp-info">
+          <div class="fp-meta" data-fp-meta>Life Sciences &amp; Biology · v1.0.0-beta.1 · 1,077 OA papers</div>
+          <p class="fp-desc" data-fp-desc>Insect bioassays, cage/colony nesting, mortality dose-response, host-choice trials, and life tables</p>
+        </div>
+        <a class="fp-dlbtn" data-fp-download href="https://raw.githubusercontent.com/danielbradyis/tally-patches/main/patches/entomology/entomology.tallypatch" download="entomology.tallypatch">
+          <svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>
+          <span data-fp-btn-label>Download Entomology (.tallypatch)</span>
+        </a>
+        <div class="fp-foot">
+          <span>Import in Tally: <strong>Tally Patches &rarr; Import</strong></span>
+          <a href="/tally-patches">All 115 patches &amp; How-To Guide</a>
+        </div>
+      </aside>
     </div>
 
     <div class="p-arrive">
@@ -315,6 +365,7 @@
   </div>
 </footer>
 <script src="site.js"></script>
+<script src="patch-picker.js"></script>
 
 </body>
 </html>

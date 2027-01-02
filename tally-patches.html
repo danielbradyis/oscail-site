@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Tally Patches adapt Tally's wording, statistical methods, worked examples and multi-reviewer translations to 116 research fields, built on 117,405 AI-coded open-access papers and 12,118 audited figures.">
-<title>Tally Patches · Field Statistics Built With Researchers · Oscail Institute</title>
+<meta name="description" content="Download verified data-only Tally Patches for 115 research fields. Adapt Tally's wording, outcome measures, and treatments to your discipline in 10 seconds.">
+<title>Tally Patches · Download Your Field Patch · Oscail Institute</title>
 <link rel="icon" href="logos/tally.svg">
 <!-- MIT License, Copyright (c) 2026 Daniel Brady.
      Fonts: Lexend and Courier Prime are bundled in fonts/ (SIL Open Font License); no font host is contacted. -->
@@ -27,23 +27,50 @@
 .tp-stat b { display: block; font-size: 28px; font-weight: 700; letter-spacing: -.03em; color: var(--acc); line-height: 1.1; }
 .tp-stat span { display: block; font-size: 13.5px; color: #475569; margin-top: 4px; }
 .tp-note { background: #f8fafc; border-left: 4px solid var(--acc); border-radius: 0 10px 10px 0; padding: 14px 18px; margin-top: 18px; font-size: 14px; line-height: 1.5; color: #334155; }
-.tp-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
-.tp-controls input, .tp-controls select { padding: 9px 13px; border-radius: 10px; border: 1.5px solid #0f172a; background: #ffffff; font: inherit; font-size: 14.5px; color: #0f172a; }
-.tp-controls input { width: 340px; max-width: 100%; }
-.tp-wrap { overflow-x: auto; background: #ffffff; border: 2px solid #0f172a; border-radius: 14px; max-height: 680px; }
-table.tp-tbl { width: 100%; border-collapse: collapse; font-size: 14px; }
-table.tp-tbl thead th { position: sticky; top: 0; background: #f8fafc; z-index: 2; text-align: left; padding: 12px 10px; font-weight: 700; color: #0f172a; border-bottom: 2px solid #0f172a; white-space: nowrap; }
-table.tp-tbl tbody td { padding: 10px 10px; border-bottom: 1px solid #e2e8f0; vertical-align: middle; color: #1e293b; }
-table.tp-tbl tbody tr:hover { background: #f8fafc; }
-.tp-num { text-align: right; font-family: "Courier Prime", ui-monospace, monospace; font-weight: 700; }
-.tp-c { text-align: center; }
-.tp-ok { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 999px; background: rgba(0, 158, 115, .15); color: #007a59; font-weight: 700; font-size: 13px; }
-.tp-dash { color: #94a3b8; font-weight: 600; }
-.tp-plan { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 700; background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; margin-left: 8px; vertical-align: middle; }
-.tp-lang { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; border: 1px solid #cbd5e1; background: #f8fafc; color: #0f172a; }
-.tp-rem { font-size: 13px; color: #475569; }
-@media (max-width: 960px) { .tp-grid6 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .tp-credit { grid-template-columns: 1fr; } .tp-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 620px) { .tp-grid6, .tp-stats { grid-template-columns: 1fr; } }
+
+/* How to Use Tally Patches strip */
+.tp-howto-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 24px; }
+.tp-step { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 8px; }
+.tp-step-num { display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 999px; background: var(--acc); color: #ffffff; font-weight: 700; font-size: 15px; }
+.tp-step h3 { font-size: 18px; margin: 4px 0 0; color: #0a1648; }
+.tp-step p { font-size: 14.5px; line-height: 1.5; margin: 0; color: #334155; }
+.tp-secbar { margin-top: 20px; background: #ffffff; border: 2px solid #0f172a; border-radius: 14px; padding: 18px 22px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; }
+.tp-secbar p { margin: 0; font-size: 14.5px; line-height: 1.5; color: #1e293b; max-width: 52em; }
+.tp-secbar-links { display: flex; flex-wrap: wrap; gap: 14px; font-size: 14.5px; font-weight: 600; }
+.tp-secbar-links a { color: var(--acc); text-decoration: underline; text-underline-offset: 3px; }
+
+/* Searchable Field Patch Directory */
+.tp-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.tp-bar-left { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; flex: 1; min-width: 0; }
+.tp-bar input, .tp-bar select { padding: 10px 14px; border-radius: 10px; border: 1.5px solid #0f172a; background: #ffffff; font: inherit; font-size: 15px; color: #0f172a; }
+.tp-bar input { width: 380px; max-width: 100%; flex: 1 1 240px; }
+.tp-count { font-size: 14px; font-weight: 600; color: #1b3f63; white-space: nowrap; }
+.tp-cats { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+.tp-cat { font: inherit; font-size: 13.5px; font-weight: 500; padding: 6px 13px; border-radius: 999px; border: 1.5px solid #cbd5e1; background: #ffffff; color: #1e293b; cursor: pointer; transition: background .15s ease, border-color .15s ease, color .15s ease; }
+.tp-cat:hover { border-color: var(--acc); color: var(--acc); }
+.tp-cat[aria-pressed="true"] { background: var(--acc); border-color: var(--acc); color: #ffffff; font-weight: 600; }
+
+.tp-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.tp-item { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 16px; padding: 18px 18px 16px; display: flex; flex-direction: column; gap: 10px; transition: border-color .15s ease, box-shadow .15s ease; }
+.tp-item:hover { border-color: var(--acc); box-shadow: 0 16px 36px -24px rgba(42, 98, 255, .45); }
+.tp-item-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.tp-item h3 { font-size: 17.5px; font-weight: 600; line-height: 1.25; margin: 0; color: #0a1648; }
+.tp-ver { flex: none; font-family: "Courier Prime", ui-monospace, monospace; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: #eef4ff; color: #1b3f63; border: 1px solid #cbd5e1; }
+.tp-cat-tag { display: inline-block; align-self: flex-start; font-size: 12px; font-weight: 600; padding: 2px 9px; border-radius: 999px; background: #f1f5f9; color: #334155; }
+.tp-item p { margin: 0; font-size: 14px; line-height: 1.48; color: #334155; flex: 1; }
+.tp-meta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-size: 12.5px; color: #475569; padding-top: 6px; border-top: 1px solid #e2e8f0; }
+.tp-meta-row a { color: #1b3f63; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.tp-acts { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 2px; }
+.tp-dl { flex: 1 1 auto; display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 40px; padding: 8px 12px; border-radius: 10px; background: var(--acc); color: #ffffff; font-size: 13.5px; font-weight: 600; text-decoration: none; white-space: nowrap; transition: background .15s ease; }
+.tp-dl:hover { background: #1d4ed8; }
+.tp-dl .ic { width: 16px; height: 16px; }
+.tp-edit { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: 8px 11px; border-radius: 10px; border: 1.5px solid #cbd5e1; background: #ffffff; color: #1e293b; font-size: 13px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.tp-edit:hover { border-color: #0f172a; color: #0f172a; }
+.tp-empty { grid-column: 1 / -1; background: #ffffff; border: 1.5px dashed #94a3b8; border-radius: 14px; padding: 28px; text-align: center; color: #334155; font-size: 15.5px; }
+
+@media (max-width: 1040px) { .tp-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 960px) { .tp-grid6, .tp-howto-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .tp-credit { grid-template-columns: 1fr; } .tp-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .tp-cards, .tp-grid6, .tp-howto-grid, .tp-stats { grid-template-columns: 1fr; } .tp-bar input { width: 100%; } }
 </style>
 </head>
 <body>
@@ -73,49 +100,114 @@ table.tp-tbl tbody tr:hover { background: #f8fafc; }
     <button class="menu" type="button" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
   </div>
 </header>
+
 <main id="top">
 
 <section class="v-hero">
   <div class="v-in">
     <div class="v-top">
       <div>
-        <h1>Your field's words, <em>built right into Tally.</em></h1>
+        <h1>Your field's words, <em>ready in 10 seconds.</em></h1>
       </div>
       <div>
-        <p class="v-say">Every research field has its own vocabulary, classic designs and reporting standards. A Tally Patch adapts Tally to your field without replacing its statistical guardrails: plain-English questions, verified methods, open-access worked examples, one-page explainers and community-reviewed translations.</p>
-        <a class="v-btn" href="mailto:tally@oscail.app?subject=Tally%20Patch%20contribution">Contribute to a Patch (tally@oscail.app)</a>
+        <p class="v-say">Download a verified, data-only Tally Patch for any of 115 research disciplines. Tally adapts its questions, units, and common outcomes to your lab while keeping every statistical guardrail intact.</p>
+        <div class="v-actions">
+          <a class="v-btn" href="#directory"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Browse &amp; download 115 patches</a>
+          <a class="v-btn v-line" href="#how-to">How to use Tally Patches</a>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="v-sec v-band" id="contents">
+<section class="v-sec v-tint" id="directory">
+  <div class="v-in">
+    <div class="v-head">
+      <h2>Field Patch Directory (v1.0.0-beta.1).</h2>
+      <p>Every <code>.tallypatch</code> file below is MIT-licensed, data-only JSON, validated directly against Tally's patch importer, and ready for 1-click download.</p>
+    </div>
+
+    <div class="tp-bar">
+      <div class="tp-bar-left">
+        <input id="q" type="search" placeholder="Search 115 fields, topics, or keywords (e.g. entomology, clinical, ecology)..." aria-label="Search Tally Patches">
+        <select id="sort" aria-label="Sort Tally Patches">
+          <option value="name">Sort: A to Z</option>
+          <option value="papers">Sort: Most OA papers audited</option>
+          <option value="category">Sort: Category</option>
+        </select>
+      </div>
+      <span class="tp-count" id="matchCount">Loading 115 verified patches...</span>
+    </div>
+
+    <div class="tp-cats" id="catBar" role="group" aria-label="Filter by discipline category"></div>
+
+    <div class="tp-cards" id="patchGrid" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="v-sec v-band" id="how-to">
+  <div class="v-in">
+    <div class="v-head">
+      <h2>How to use Tally Patches.</h2>
+      <p>Tally Patches work offline in both the Windows desktop app and the single-file browser edition. No account, no terminal, and no code to install.</p>
+    </div>
+
+    <div class="tp-howto-grid">
+      <div class="tp-step">
+        <span class="tp-step-num">1</span>
+        <h3>Download your field's <code>.tallypatch</code></h3>
+        <p>Find your discipline above and click <strong>Download .tallypatch</strong>. Each file is tiny (usually 4 to 10 KB) and works completely offline once saved.</p>
+      </div>
+      <div class="tp-step">
+        <span class="tp-step-num">2</span>
+        <h3>Import inside Tally</h3>
+        <p>Open <strong>Tally</strong>, click <strong>Tally Patches</strong> in the left rail (or <strong>Help &rarr; Tally Patches</strong>), click <strong>Import Tally Patch...</strong>, and select the file you downloaded.</p>
+      </div>
+      <div class="tp-step">
+        <span class="tp-step-num">3</span>
+        <h3>Choose your field &amp; start</h3>
+        <p>Open Tally's Field Chooser and tick your newly installed field under <strong>My word lists</strong>. Tally now speaks your lab's terms while keeping every statistical test verified against R and SciPy.</p>
+      </div>
+    </div>
+
+    <div class="tp-secbar">
+      <p><strong>Privacy &amp; security guarantee:</strong> Every Tally Patch is strictly data-only JSON with zero executable code. Tally scans every file on import, rejects code-like keys or markup, keeps spreadsheets strictly separate under <strong>Open</strong>, and publishes exact SHA-256 checksums for all 115 patches in <code>catalog.json</code>.</p>
+      <div class="tp-secbar-links">
+        <a href="https://github.com/danielbradyis/tally-patches/blob/main/docs/HOW-TO-USE-TALLY-PATCHES.md" target="_blank" rel="noopener">Full How-To Guide on GitHub</a>
+        <a href="https://github.com/danielbradyis/tally-patches" target="_blank" rel="noopener">MIT Repository (danielbradyis/tally-patches)</a>
+        <a href="https://raw.githubusercontent.com/danielbradyis/tally-patches/main/catalog.json" target="_blank" rel="noopener">catalog.json (SHA-256)</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="v-sec" id="contents">
   <div class="v-in">
     <div class="v-head">
       <h2>What goes into a complete Tally Patch.</h2>
-      <p>Each Patch is founded on systematic audits of open-access literature (aiming for 1,000 open-access papers per field) and built openly under the MIT licence.</p>
+      <p>Oscail Institute is a "no clones" zone: every Patch is built from the ground up as open modular pieces founded on systematic audits of open-access literature under the MIT licence.</p>
     </div>
 
     <div class="tp-grid6">
       <div class="tp-card">
         <h3>1. Open-access literature &amp; figure audit</h3>
-        <p>Systematic audit of open-access papers (target: 1,000 per field) and published figures to map real study designs, common statistical errors and reporting gaps.</p>
+        <p>Systematic audit of open-access papers (target: 1,000 per field) and published figures to map real study designs, common statistical errors, and reporting gaps.</p>
       </div>
       <div class="tp-card">
-        <h3>2. Field Pack wording</h3>
-        <p>Rewords Tally's plain-English questions into your field's natural terms (such as plots, wells, cohorts, patients or spectra).</p>
+        <h3>2. Field Pack wording (live today)</h3>
+        <p>Rewords Tally's plain-English questions into your field's natural terms (such as plots, wells, cohorts, patients, cages, or spectra), ready to import now.</p>
       </div>
       <div class="tp-card">
         <h3>3. Domain stats map &amp; methods</h3>
-        <p>Maps domain questions to verified statistical methods, effect sizes, post-hoc rules and reporting checklists.</p>
+        <p>Maps domain questions to verified statistical methods, effect sizes, post-hoc rules, and reporting checklists.</p>
       </div>
       <div class="tp-card">
         <h3>4. One-page explainers</h3>
-        <p>Concise, jargon-free guides explaining when to use each method, which assumptions matter and how to read the output.</p>
+        <p>Concise, jargon-free guides explaining when to use each method, which assumptions matter, and how to read the output.</p>
       </div>
       <div class="tp-card">
-        <h3>5. Worked examples &amp; Python verification</h3>
-        <p>Open-access teaching datasets (414 reference datasets, 1,136 cases, 0 mismatches) verified automatically against Python (SciPy and statsmodels), alongside Tally's core engine verification against R, SciPy and statsmodels.</p>
+        <h3>5. Worked examples &amp; automated verification</h3>
+        <p>Open-access teaching datasets verified automatically against Python (SciPy and statsmodels), alongside Tally's core engine verified against R, SciPy, statsmodels, and mpmath with automated tests.</p>
       </div>
       <div class="tp-card">
         <h3>6. Multi-reviewer translations</h3>
@@ -130,113 +222,217 @@ table.tp-tbl tbody tr:hover { background: #f8fafc; }
         <a class="v-btn v-solid" href="mailto:tally@oscail.app?subject=Tally%20Patch%20contribution">Email tally@oscail.app to join a Patch</a>
       </div>
       <ul>
-        <li><strong>Data verification and validation:</strong> You do not need to verify an entire field: checking even a small batch of AI-coded papers helps. Each paper you check is logged with your initials so every contribution is tracked fairly.</li>
-        <li><strong>Domain peer review:</strong> Check terminology, classic designs and reporting standards in your field.</li>
+        <li><strong>Suggest quick edits:</strong> Click <em>Suggest an edit</em> on any patch card above to open a pre-filled GitHub issue for vocabulary, units, or study options.</li>
+        <li><strong>Data verification and validation:</strong> You do not need to verify an entire field: checking even a small batch of AI-coded papers helps and is logged fairly.</li>
+        <li><strong>Domain peer review:</strong> Check terminology, classic designs, and reporting standards in your field.</li>
         <li><strong>Open-access benchmarks:</strong> Share CC BY or CC0 datasets so every method is verified on real published data.</li>
-        <li><strong>Translations &amp; verification:</strong> Translate and peer-review field-specific terms in your language (2+ independent reviewers required per language).</li>
-        <li><strong>Propose a new field:</strong> Missing your specialty? Write to <a href="mailto:tally@oscail.app">tally@oscail.app</a> to start a new Patch together.</li>
+        <li><strong>Translations &amp; new fields:</strong> Translate field-specific terms (2+ reviewers per language) or write to <a href="mailto:tally@oscail.app">tally@oscail.app</a> to propose a new specialty.</li>
       </ul>
     </div>
 
     <div class="tp-stats">
-      <div class="tp-stat"><b>115 + 1</b><span>Active Patches (+ 1 planned)</span></div>
-      <div class="tp-stat"><b>117,405</b><span>AI-coded OA papers (113,903 unique)</span></div>
-      <div class="tp-stat"><b>12,118</b><span>Published figures audited</span></div>
+      <div class="tp-stat"><b id="statPatches">115</b><span>Verified Patches live for download</span></div>
+      <div class="tp-stat"><b id="statPapers">117,405</b><span>AI-coded open-access papers</span></div>
+      <div class="tp-stat"><b id="statFigs">12,119</b><span>Published figures audited</span></div>
       <div class="tp-stat"><b>2+ reviewers</b><span>Required per language translation</span></div>
     </div>
 
     <div class="tp-note">
-      <strong>Transparency note on paper and figure counts:</strong> Initial literature and figure coding across the 115 active Patches was carried out by AI models, with a second model independently checking a share of each audit. No human has yet completed the blinded hand-verification sheets; <strong>data verification and validation</strong> by domain researchers is one of the main ways to contribute and earn co-authorship.
-    </div>
-  </div>
-</section>
-
-<section class="v-sec v-tint" id="directory">
-  <div class="v-in">
-    <div class="v-head">
-      <h2>All 116 Tally Patches under construction.</h2>
-      <p>A checkmark (<strong style="color:#007a59">&#10003;</strong>) indicates an initial draft exists; a dash (<strong>-</strong>) means not yet completed or awaiting community contributors. Hover over any field name to read its scope.</p>
-    </div>
-
-    <div class="tp-controls">
-      <input id="q" type="search" placeholder="Search 116 fields or scope..." aria-label="Search Tally Patches">
-      <select id="sort" aria-label="Sort Tally Patches">
-        <option value="name">Sort: A to Z</option>
-        <option value="papers">Sort: Most papers audited</option>
-        <option value="figs">Sort: Most figures audited</option>
-      </select>
-    </div>
-
-    <div class="tp-wrap">
-      <table class="tp-tbl">
-        <thead>
-          <tr>
-            <th>Patch (Field)</th>
-            <th class="tp-num">OA Papers</th>
-            <th class="tp-num">Figures</th>
-            <th class="tp-c">Field Pack</th>
-            <th class="tp-c">Stats Map</th>
-            <th class="tp-c">Explainers</th>
-            <th class="tp-c">Examples</th>
-            <th class="tp-c">Review</th>
-            <th class="tp-c" title="EN = English draft; community translations require 2+ independent reviewers per language">Languages</th>
-            <th>What Remains</th>
-          </tr>
-        </thead>
-        <tbody id="rows"></tbody>
-      </table>
+      <strong>Transparency note on paper and figure counts:</strong> Initial literature and figure coding across the 115 Patches was carried out by AI models, with a second model checking a share of each audit. No human has yet completed the blinded hand-verification sheets; <strong>data verification and validation</strong> by domain researchers is one of the main ways to contribute and earn co-authorship.
     </div>
   </div>
 </section>
 
 </main>
-<script>
-const PATCHES = [{"name":"Corpus Linguistics","papers":1058,"figs":100,"planned":false,"scope":"Text corpora, keyness, collocation, dispersion, inter-annotator agreement, and corpus comparisons","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Chronobiology","papers":1020,"figs":174,"planned":false,"scope":"Circadian and biological rhythms, phase/amplitude estimation, actograms, and circular event times","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Population Genetics","papers":1012,"figs":100,"planned":false,"scope":"Allele frequencies, population structure, diversity indices, linkage, effective population size, and QTL/GWAS","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Ecology","papers":1020,"figs":100,"planned":false,"scope":"Species richness and diversity, community ordination, occupancy, abundance, mark-recapture, and trophic ecology","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Ecotoxicology","papers":1115,"figs":99,"planned":false,"scope":"Dose-response toxicity, benchmark doses, NOEC/LOEC, bioaccumulation, and environmental hazard bioassays","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Agronomy","papers":1032,"figs":99,"planned":false,"scope":"On-farm and plot field trials, factorial fertiliser/crop designs, disease progress, and yield stability","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Plant & Animal Breeding","papers":1064,"figs":99,"planned":false,"scope":"Genotype-by-environment trials, stability analysis, selection indices, heritability, and breeding values","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Clinical Trials","papers":1019,"figs":97,"planned":false,"scope":"Randomised parallel and crossover trials, survival endpoints, equivalence/non-inferiority, and baseline reporting","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Epidemiology","papers":1008,"figs":100,"planned":false,"scope":"Diagnostic accuracy, ROC comparison, risk ratios, confounder adjustment, causal graphs, and sensitivity analysis","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Psychology","papers":1010,"figs":100,"planned":false,"scope":"Experimental psychology designs, repeated measures, mixed models, interaction slopes, and effect sizes","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Psychometrics","papers":1008,"figs":100,"planned":false,"scope":"Scale reliability, factor structure, item response, measurement invariance, and test validation","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Education Research","papers":1016,"figs":103,"planned":false,"scope":"Clustered classroom trials, hierarchical student/school models, pre-post gain, and intervention evaluation","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Quality Control (GLP / GMP)","papers":1121,"figs":100,"planned":false,"scope":"Control charts, process capability, method validation, repeatability, and analytical QC","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Spatial Statistics","papers":1007,"figs":100,"planned":false,"scope":"Spatial autocorrelation, variograms, kriging, point patterns, and geographic clustering","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Reliability Engineering","papers":1005,"figs":100,"planned":false,"scope":"Time-to-failure life data, Weibull/accelerated life testing, repairable systems, fatigue, and MTBF","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Industrial DOE","papers":1035,"figs":108,"planned":false,"scope":"Fractional factorial, response surface, mixture, and split-plot industrial experimental designs","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Hydrology & Environmental Trends","papers":1023,"figs":100,"planned":false,"scope":"Seasonal and monotonic trend detection, water quality, censored below-detection measurements, and extremes","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Molecular Biology","papers":1015,"figs":100,"planned":false,"scope":"qPCR quantification and efficiency, Western blot densitometry, plate assays, standard curves, and cell counts","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Microbiology","papers":1000,"figs":99,"planned":false,"scope":"CFU and MPN counts, optical density growth curves, antimicrobial MIC, and kill kinetics","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Econometrics","papers":1020,"figs":101,"planned":false,"scope":"Panel fixed/random effects, difference-in-differences, instrumental variables, synthetic control, and causal inference","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Spectroscopy","papers":1029,"figs":100,"planned":false,"scope":"Spectral calibration curves, peak quantification, LOD/LLOQ, baseline/drift QC, and chemometrics","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Chromatography","papers":1005,"figs":105,"planned":false,"scope":"Peak area calibration, retention time repeatability, method validation, matrix effects, and purity assays","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Enzymology","papers":1026,"figs":100,"planned":false,"scope":"Michaelis-Menten kinetics, enzyme inhibition (Ki), substrate binding, and progress-curve analysis","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Pharmacology","papers":1017,"figs":129,"planned":false,"scope":"Agonist/antagonist dose-response (EC50/IC50), Schild regression, receptor binding, and drug synergy","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Pharmacokinetics (PK/PD)","papers":1077,"figs":98,"planned":false,"scope":"Concentration-time curves, AUC, half-life, clearance, bioequivalence, and compartmental PK/PD","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Toxicology","papers":1014,"figs":100,"planned":false,"scope":"Acute and chronic toxicity, LD50/LC50, benchmark dose, safety margins, and histopathology endpoints","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Venom & Venomics","papers":1000,"figs":96,"planned":false,"scope":"Venom across all venomous taxa: venomics profiling, enzymatic/cell bioassays, electrophysiology, LD50, and antivenom ED50","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Immunology","papers":1017,"figs":100,"planned":false,"scope":"ELISA standard curves, cytokine panels, neutralisation titres, vaccine response, and immune-cell assays","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Flow Cytometry","papers":1028,"figs":99,"planned":false,"scope":"Gated population percentages, fluorescence intensity distributions, batch normalisation, and multi-panel comparisons","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Neuroscience","papers":1002,"figs":100,"planned":false,"scope":"Neural firing and behavioural readouts, nested animal/cell hierarchies, longitudinal tracking, and lesion studies","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Electrophysiology","papers":1008,"figs":166,"planned":false,"scope":"Patch-clamp and TEVC current-voltage curves, Boltzmann activation/inactivation, IC50 channel block, and kinetics","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Cell Biology","papers":1030,"figs":100,"planned":false,"scope":"Cell viability, proliferation, doubling time, plate-based imaging/fluorescence assays, and passage-nested replicates","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Materials Science","papers":1097,"figs":100,"planned":false,"scope":"Mechanical strength, stress-strain curves, fatigue, thermal properties, and formulation comparisons","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Sensory Science","papers":1015,"figs":100,"planned":false,"scope":"Trained panel ratings, triangle/discrimination tests, preference ranking, and assessor agreement","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Food Science","papers":1020,"figs":103,"planned":false,"scope":"Shelf-life kinetics, microbial safety counts, texture/colour profiling, and formulation trials","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Aquaculture","papers":1016,"figs":99,"planned":false,"scope":"Tank-nested growth trials, feed conversion, stocking density, survival, and water-quality monitoring","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Veterinary Science","papers":1004,"figs":100,"planned":false,"scope":"Herd/pen-clustered animal trials, diagnostic sensitivity/specificity, treatment efficacy, and welfare outcomes","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Wildlife Biology","papers":1013,"figs":100,"planned":false,"scope":"Abundance estimation, telemetry/home range, survival, mark-recapture, and habitat selection","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Animal Behaviour & Ethology","papers":1009,"figs":101,"planned":false,"scope":"Focal behavioural observations, latency/duration events, repeated individual trials, and ethogram scores","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Marine Biology","papers":1022,"figs":121,"planned":false,"scope":"Oceanographic/depth-stratified sampling, benthic communities, larval assays, and coastal ecology","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Evolutionary Biology","papers":1027,"figs":100,"planned":false,"scope":"Comparative cross-species traits, selection gradients, fitness assays, and evolutionary divergence","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Entomology","papers":1077,"figs":100,"planned":false,"scope":"Insect bioassays, cage/colony nesting, mortality dose-response, host-choice trials, and life tables","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Sports Science","papers":1017,"figs":100,"planned":false,"scope":"Athlete performance testing, reliability/typical error, crossover ergogenic trials, and load monitoring","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Biomechanics","papers":1012,"figs":100,"planned":false,"scope":"Force/kinematic waveforms, bilateral limb comparisons, repeated gait trials, and movement variability","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Exercise Physiology","papers":1012,"figs":99,"planned":false,"scope":"VO2max, metabolic/lactate thresholds, repeated training interventions, and recovery time courses","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Geochemistry","papers":1026,"figs":107,"planned":false,"scope":"Elemental ratios, compositional rock/soil data, isotope mixing, and below-detection trace measurements","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Climate & Atmospheric Science","papers":1023,"figs":105,"planned":false,"scope":"Long-term climate anomalies, autocorrelation-aware trends, extreme events, and spatial station records","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Sociology","papers":1038,"figs":100,"planned":false,"scope":"Complex survey designs, weighted population estimates, multilevel social models, and categorical outcomes","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Political Science","papers":1026,"figs":105,"planned":false,"scope":"Survey experiments, conjoint analysis, electoral/panel time series, and institutional comparisons","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Archival & Digital Humanities","papers":1022,"figs":97,"planned":false,"scope":"Historical record coding, manuscript/collection analysis, stylometry, and cultural dataset exploration","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Marketing & Consumer Research","papers":1001,"figs":100,"planned":false,"scope":"A/B testing, conjoint preference, customer retention/churn, and conversion experiments","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Operations & Industrial Quality","papers":1012,"figs":103,"planned":false,"scope":"Queueing/throughput metrics, defect rates, capability studies, and continuous improvement experiments","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Sericulture & Domestic Silkworms","papers":703,"figs":100,"planned":false,"scope":"Bombyx mori rearing, larval growth and cocoon/silk yield, genetic engineering/breeding, chemical treatments, and infection/3Rs model studies","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Top up to 1,000 OA papers, data verification and validation, peer review, translations"},{"name":"Silk Biomaterials","papers":1036,"figs":100,"planned":false,"scope":"Silk fibroin and sericin hydrogels, scaffolds, compressive mechanics, degradation, and release profiles","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Biochemistry","papers":1103,"figs":101,"planned":false,"scope":"Protein quantification (Bradford/BCA), metabolite assays, binding/stability curves, buffer and pH designs, and standard-curve calibration","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Mass Spectrometry","papers":1026,"figs":100,"planned":false,"scope":"LC-MS, GC-MS, and MALDI-TOF instrument calibration, spectral QC, LOD/LLOQ, isotope ratios, and matrix suppression","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Microscopy","papers":1004,"figs":100,"planned":false,"scope":"Optical, fluorescence, confocal, and EM morphometry, ROI and field-of-view nesting per animal or slide, and blinded scoring","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Biomaterials","papers":1011,"figs":104,"planned":false,"scope":"Hydrogels, scaffolds, biocompatibility, swelling/degradation kinetics, and drug-release profiles built on Materials Science and Spectroscopy","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Genomics","papers":1000,"figs":100,"planned":false,"scope":"Variant and copy-number statistics, GWAS/association summaries, assembly QC, and sample-vs-lane nesting (notes big-data engine roadmap)","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Metabolomics","papers":1041,"figs":100,"planned":false,"scope":"LC-MS/GC-MS/NMR metabolite tables, pooled QC drift correction, log/Pareto scaling, PCA/PLS-DA, and multiple testing","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Electrochemistry & Biosensors","papers":1008,"figs":100,"planned":false,"scope":"Cyclic voltammetry, electrochemical impedance, calibration sensitivity, LOD/LLOQ, and electrode repeatability","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Structural Biology & Biophysics","papers":1007,"figs":100,"planned":false,"scope":"Thermal melting curves (CD/DSC Tm), SPR and ITC binding affinity (Kd), FRET, and fluorescence quenching","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Oncology & Cancer Biology","papers":1020,"figs":100,"planned":false,"scope":"Tumour growth trajectories, xenograft nesting, IC50 drug screens, Kaplan-Meier/Cox survival, and combination synergy","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Cardiovascular & Metabolic Research","papers":1011,"figs":103,"planned":false,"scope":"Blood pressure and ECG telemetry, glucose tolerance AUC, lipid/metabolic panels, and litter or cage nesting","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Infectious Disease & Virology","papers":1000,"figs":96,"planned":false,"scope":"Log-scale viral titres (PFU/TCID50), plaque reduction neutralisation (PRNT50), and infection survival models","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Microbiome & Metagenomics","papers":1015,"figs":100,"planned":false,"scope":"16S and shotgun alpha/beta diversity, PERMANOVA, compositional log-ratio differential abundance, and batch effects","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Plant Science & Botany","papers":1022,"figs":99,"planned":false,"scope":"Photosynthesis and chlorophyll curves, germination assays, growth-chamber pot nesting, and abiotic stress physiology","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Soil Science & Biogeochemistry","papers":1012,"figs":100,"planned":false,"scope":"Soil nutrient and carbon depth profiles, plot/core nesting, incubation time courses, and microbial respiration","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Forestry & Silviculture","papers":1034,"figs":100,"planned":false,"scope":"Allometric growth curves, stand and plot mixed models, tree-ring chronologies, and survival/mortality analysis","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Environmental Engineering & Water Treatment","papers":1006,"figs":100,"planned":false,"scope":"Adsorption isotherms and kinetics, contaminant removal percentages, breakthrough curves, and reactor trials","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Mechanical & Civil Engineering","papers":1022,"figs":97,"planned":false,"scope":"Structural load and deflection testing, concrete/composite strength, vibration/fatigue, and tolerance analysis","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Pharmaceutics & Drug Delivery","papers":1020,"figs":151,"planned":false,"scope":"Dissolution profiles (f2 similarity), nanoparticle size/PDI/zeta potential, stability shelf-life, and formulation DOE","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Nutrition & Dietetics","papers":1040,"figs":103,"planned":false,"scope":"Dietary intervention trials, crossover studies, biomarker panels, and nutrient intake-response models","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Public Health & Health Services","papers":1002,"figs":100,"planned":false,"scope":"Interrupted time series, cluster-randomised community trials, age-standardised rates, and observational adjustment","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Textiles & Fibres","papers":1027,"figs":100,"planned":false,"scope":"Yarn and fabric tensile strength, tenacity, elongation, abrasion resistance, and dyeing fastness trials","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Proteomics","papers":1027,"figs":100,"planned":false,"scope":"Label-free and TMT/iTRAQ protein quantification, missingness/imputation, differential abundance, and pathway summaries (taps into Mass Spectrometry & Chromatography)","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Transcriptomics","papers":1022,"figs":100,"planned":false,"scope":"RNA-seq differential expression, count dispersion, FDR control, batch effects, and sample-vs-lane nesting (notes big-data engine roadmap)","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Lipidomics","papers":1019,"figs":100,"planned":false,"scope":"Lipid class and acyl-chain quantification, compositional and log-scale comparisons, QC drift correction, and multiple testing","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Bioimaging & Tomography","papers":0,"figs":0,"planned":true,"scope":"2D/3D scanning, micro-CT and microtomography, volumetric segmentation, and heavy image-analysis pipelines","fp":false,"sm":false,"ex":false,"wk":false,"pr":false,"lang":"-","remains":"Planned (not started yet): literature audit, data verification and validation, peer review, translations"},{"name":"Endocrinology","papers":1010,"figs":102,"planned":false,"scope":"Hormone immunoassays, pulsatile and circadian hormone profiles, insulin/thyroid/steroid dose-response, and repeated-measures panels","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Haematology","papers":1036,"figs":106,"planned":false,"scope":"Blood cell counts, coagulation and clotting kinetics, haemostasis assays, and skewed clinical biomarker comparisons","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Dermatology","papers":1040,"figs":143,"planned":false,"scope":"Skin barrier and TEWL measurements, wound-healing trajectories, erythema/clinical scoring, and split-body paired trials","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Ophthalmology","papers":1034,"figs":100,"planned":false,"scope":"Visual acuity (logMAR), intraocular pressure, OCT thickness, and paired-eye inter-eye correlation nesting","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Dentistry & Oral Health","papers":1046,"figs":104,"planned":false,"scope":"Tooth, quadrant, and mouth hierarchical clustering, periodontal probing, caries indices, and dental material bond strength","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Orthopaedics","papers":1013,"figs":106,"planned":false,"scope":"Joint and implant survival, range-of-motion and functional scores, bone mineral density, and bilateral limb nesting","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Pulmonology & Respiratory Medicine","papers":1022,"figs":103,"planned":false,"scope":"Spirometry (FEV1/FVC), airway hyperresponsiveness curves, BAL cell counts, exacerbation rates, and survival endpoints","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Gastroenterology","papers":1024,"figs":101,"planned":false,"scope":"Mucosal healing endpoints, endoscopic scoring, gut motility, microbiome-linked clinical cohorts, and GI trials","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Nephrology","papers":1035,"figs":156,"planned":false,"scope":"Longitudinal eGFR trajectories, log-scale creatinine and albuminuria, acute kidney injury endpoints, and dialysis/transplant survival","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Rheumatology","papers":1015,"figs":98,"planned":false,"scope":"Disease activity scores (DAS28), tender/swollen joint counts, synovial cytokine panels, and biologic treatment response","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Obstetrics & Gynaecology","papers":1012,"figs":106,"planned":false,"scope":"IVF/ART embryo-within-patient nesting, gestational trajectories, birthweight percentiles, and maternal/neonatal outcomes","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Paediatrics","papers":1010,"figs":106,"planned":false,"scope":"Age- and sex-adjusted growth z-scores, developmental milestones, paediatric weight-based dosing, and clustered trials","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Geriatrics & Ageing Biology","papers":1000,"figs":100,"planned":false,"scope":"Lifespan and healthspan survival curves, frailty indices, longitudinal cognitive/functional decline, and competing risks","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Anaesthesiology & Pain Research","papers":1014,"figs":102,"planned":false,"scope":"VAS/NRS ordinal pain scores, sensory/motor block duration, opioid-sparing trials, and withdrawal-threshold assays","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Radiology & Medical Imaging","papers":1025,"figs":105,"planned":false,"scope":"Diagnostic accuracy (ROC/AUC), multi-reader multi-case agreement, radiomics feature comparisons, and calibration","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Stem Cell & Regenerative Medicine","papers":1067,"figs":104,"planned":false,"scope":"Differentiation efficiency, donor-line and clone nesting, organoid morphometry, and passage-level replicates","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Developmental Biology","papers":1016,"figs":109,"planned":false,"scope":"Embryonic staging, clutch and litter nesting, morphogen dose-response, phenotype proportions, and survival","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Parasitology","papers":1000,"figs":98,"planned":false,"scope":"Overdispersed parasite load and egg counts (negative binomial), host-cluster nesting, and antiparasitic IC50/ED50 assays","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Mycology & Fungal Biology","papers":1026,"figs":97,"planned":false,"scope":"Antifungal MIC/MFC, radial hyphal growth curves, spore germination percentages, and mycotoxin quantification","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Fisheries Science","papers":1000,"figs":99,"planned":false,"scope":"Catch-per-unit-effort (CPUE), length-weight allometry, von Bertalanffy growth curves, gear selectivity, and stock surveys","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Horticulture & Viticulture","papers":1042,"figs":100,"planned":false,"scope":"Fruit quality and Brix/acidity, post-harvest shelf-life, orchard block and tree nesting, and rootstock/cultivar trials","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Plant Pathology","papers":1000,"figs":72,"planned":false,"scope":"Disease severity and AUDPC progress curves, fungicide EC50, host-pathogen factorial trials, and spore counts","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Limnology & Freshwater Ecology","papers":1000,"figs":98,"planned":false,"scope":"Lake and stream trophic indices, plankton community counts, depth profiles, and seasonal water-quality trends","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Oceanography","papers":1000,"figs":177,"planned":false,"scope":"Temperature, salinity, and chlorophyll depth profiles, cruise transects, biogeochemical fluxes, and spatial-temporal series","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Geology & Sedimentology","papers":1022,"figs":105,"planned":false,"scope":"Grain-size distributions, stratigraphic sections, rock strength mechanics, and compositional mineral proportions","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Palaeontology","papers":1030,"figs":102,"planned":false,"scope":"Allometric scaling, morphometric comparisons, stratigraphic diversity curves, and taphonomic/sampling bias","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Catalysis & Chemical Engineering","papers":1015,"figs":103,"planned":false,"scope":"Conversion and selectivity kinetics, turnover frequency, catalyst stability cycles, and reaction optimisation DOE","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Polymer Science","papers":1056,"figs":99,"planned":false,"scope":"GPC molecular weight distributions, glass transition (Tg), tensile and rheology curves, and thermal degradation kinetics","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Nanotechnology & Nanomaterials","papers":1040,"figs":100,"planned":false,"scope":"Particle size (DLS/PDI), zeta potential, surface area (BET), batch repeatability, and nanotoxicity dose-response","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Energy Storage & Battery Science","papers":1026,"figs":100,"planned":false,"scope":"Cycle-life capacity fade, Coulombic efficiency, impedance spectroscopy, rate capability, and cell-to-cell variability","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Photovoltaics & Solar Energy","papers":1025,"figs":100,"planned":false,"scope":"Power conversion efficiency (PCE), J-V curve parameters, operational stability degradation, and substrate/device nesting","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Optics & Photonics","papers":1000,"figs":102,"planned":false,"scope":"Laser power and linewidth stability, detector signal-to-noise, transmission/reflectance curves, and sensor calibration","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Acoustics & Bioacoustics","papers":1012,"figs":100,"planned":false,"scope":"Sound pressure levels (dB), call frequency and duration parameters, and repeated individual or recording-site nesting","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Robotics & Control Engineering","papers":1018,"figs":102,"planned":false,"scope":"Trajectory tracking error (RMSE), repeatability and precision trials, latency benchmarks, and task success rates","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Human-Computer Interaction (HCI)","papers":1008,"figs":243,"planned":false,"scope":"Task completion time (skewed), error counts, within-subject crossover usability trials, and SUS/Likert scale ratings","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Transportation & Traffic Engineering","papers":1041,"figs":100,"planned":false,"scope":"Travel-time distributions, crash count regression, before-after safety evaluations, and corridor/time-of-day clustering","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"},{"name":"Hepatology","papers":1037,"figs":104,"planned":false,"scope":"Right-skewed liver enzymes (ALT/AST/bilirubin), fibrosis and steatosis scores, cirrhosis survival, and transplant outcomes","fp":true,"sm":true,"ex":true,"wk":true,"pr":false,"lang":"EN","remains":"Data verification and validation (hand-checking a sample), domain peer review, translations"}];
-function esc(s) {
-  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-}
-function mark(v) {
-  return v ? '<span class="tp-ok" title="Draft complete">&#10003;</span>' : '<span class="tp-dash" title="Not yet completed">-</span>';
-}
-function render() {
-  const q = document.getElementById('q').value.trim().toLowerCase();
-  const sort = document.getElementById('sort').value;
-  let list = PATCHES.filter(p => !q || p.name.toLowerCase().includes(q) || (p.scope && p.scope.toLowerCase().includes(q)) || (p.remains && p.remains.toLowerCase().includes(q)));
-  if (sort === 'papers') list.sort((a, b) => (b.papers - a.papers) || a.name.localeCompare(b.name));
-  else if (sort === 'figs') list.sort((a, b) => (b.figs - a.figs) || a.name.localeCompare(b.name));
-  else list.sort((a, b) => a.name.localeCompare(b.name));
 
-  document.getElementById('rows').innerHTML = list.map(p =>
-    '<tr>'
-    + '<td title="' + esc(p.scope || p.name) + '"><strong>' + esc(p.name) + '</strong>' + (p.planned ? '<span class="tp-plan">Planned</span>' : '') + '</td>'
-    + '<td class="tp-num">' + (p.papers > 0 ? p.papers.toLocaleString('en-GB') : '<span class="tp-dash">-</span>') + '</td>'
-    + '<td class="tp-num">' + (p.figs > 0 ? p.figs.toLocaleString('en-GB') : '<span class="tp-dash">-</span>') + '</td>'
-    + '<td class="tp-c">' + mark(p.fp) + '</td>'
-    + '<td class="tp-c">' + mark(p.sm) + '</td>'
-    + '<td class="tp-c">' + mark(p.ex) + '</td>'
-    + '<td class="tp-c">' + mark(p.wk) + '</td>'
-    + '<td class="tp-c">' + mark(p.pr) + '</td>'
-    + '<td class="tp-c">' + (p.lang && p.lang !== '-' ? '<span class="tp-lang">' + esc(p.lang) + '</span>' : '<span class="tp-dash">-</span>') + '</td>'
-    + '<td class="tp-rem">' + esc(p.remains || '-') + '</td>'
-    + '</tr>'
-  ).join('');
-}
-document.getElementById('q').addEventListener('input', render);
-document.getElementById('sort').addEventListener('change', render);
-render();
-</script>
 <footer>
   <div class="in">
     <div class="cols">
       <div><span class="brandrow"><img src="img/oscail-logo.svg" width="32" height="32" alt=""><span class="bn">Oscail <small>Institute</small></span></span><span>An independent open-source software institute. Today's Technology Transforming Tomorrow.</span></div>
       <div><b>Software</b><a href="/software">All software</a><a href="/tally">Tally</a><a href="/gloss">Gloss</a><a href="/download">Download Tally</a><a href="/gloss#download">Download Gloss</a></div>
       <div><b>Verification</b><a href="/verified">How Tally is verified</a><a href="/verified#sources">Sources</a><a href="/security">Security &amp; University IT</a></div>
-      <div><b>Institute</b><a href="/about">About and mission</a><a href="/support">Support</a><a href="/contribute">Contribute</a><a href="/construction-site">Construction site</a><a href="https://github.com/danielbradyis/tally">Tally on GitHub</a><a href="https://github.com/danielbradyis/Gloss">Gloss on GitHub</a><a href="mailto:tally@oscail.app">tally@oscail.app</a><a href="mailto:gloss@oscail.app">gloss@oscail.app</a></div>
+      <div><b>Institute</b><a href="/about">About and mission</a><a href="/support">Support</a><a href="/contribute">Contribute</a><a href="/construction-site">Construction site</a><a href="https://github.com/danielbradyis/tally">Tally on GitHub</a><a href="https://github.com/danielbradyis/tally-patches">Tally Patches on GitHub</a><a href="https://github.com/danielbradyis/Gloss">Gloss on GitHub</a><a href="mailto:tally@oscail.app">tally@oscail.app</a><a href="mailto:gloss@oscail.app">gloss@oscail.app</a></div>
     </div>
     <div class="base"><span>MIT licence. Online features send data only with your consent.</span><span>Copyright (c) 2026 Daniel Brady</span></div>
   </div>
 </footer>
 <script src="site.js"></script>
+<script src="patch-picker.js"></script>
+<script>
+(function () {
+  'use strict';
+  let patches = [];
+  let activeCategory = 'ALL';
 
+  const qEl = document.getElementById('q');
+  const sortEl = document.getElementById('sort');
+  const catBar = document.getElementById('catBar');
+  const grid = document.getElementById('patchGrid');
+  const countEl = document.getElementById('matchCount');
+
+  function formatKb(bytes) {
+    return (Math.max(1, Math.round((bytes || 0) / 102.4)) / 10).toFixed(1) + ' KB';
+  }
+
+  function renderCategories(categories, total) {
+    catBar.innerHTML = '';
+    const allBtn = document.createElement('button');
+    allBtn.type = 'button';
+    allBtn.className = 'tp-cat';
+    allBtn.textContent = 'All fields (' + total + ')';
+    allBtn.setAttribute('aria-pressed', activeCategory === 'ALL' ? 'true' : 'false');
+    allBtn.addEventListener('click', function () {
+      activeCategory = 'ALL';
+      updateCategoryStates();
+      render();
+    });
+    catBar.appendChild(allBtn);
+
+    categories.forEach(function (c) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'tp-cat';
+      btn.dataset.cat = c.name;
+      btn.textContent = c.name + ' (' + c.count + ')';
+      btn.setAttribute('aria-pressed', activeCategory === c.name ? 'true' : 'false');
+      btn.addEventListener('click', function () {
+        activeCategory = c.name;
+        updateCategoryStates();
+        render();
+      });
+      catBar.appendChild(btn);
+    });
+  }
+
+  function updateCategoryStates() {
+    catBar.querySelectorAll('.tp-cat').forEach(function (btn) {
+      const cat = btn.dataset.cat || 'ALL';
+      btn.setAttribute('aria-pressed', cat === activeCategory ? 'true' : 'false');
+    });
+  }
+
+  function buildCard(p) {
+    const card = document.createElement('article');
+    card.className = 'tp-item';
+
+    const top = document.createElement('div');
+    top.className = 'tp-item-top';
+    const h3 = document.createElement('h3');
+    h3.textContent = p.name;
+    const ver = document.createElement('span');
+    ver.className = 'tp-ver';
+    ver.textContent = 'v' + p.version;
+    top.append(h3, ver);
+
+    const catTag = document.createElement('span');
+    catTag.className = 'tp-cat-tag';
+    catTag.textContent = p.category;
+
+    const desc = document.createElement('p');
+    desc.textContent = p.summary || p.field || '';
+
+    const meta = document.createElement('div');
+    meta.className = 'tp-meta-row';
+    const papersSpan = document.createElement('span');
+    papersSpan.textContent = Number(p.papers_audited || 0).toLocaleString('en-GB') + ' OA papers';
+    const sizeSpan = document.createElement('span');
+    sizeSpan.textContent = formatKb(p.bytes);
+    const detailsLink = document.createElement('a');
+    detailsLink.href = p.readme_url;
+    detailsLink.target = '_blank';
+    detailsLink.rel = 'noopener';
+    detailsLink.textContent = 'Details & SHA-256';
+    meta.append(papersSpan, sizeSpan, detailsLink);
+
+    const acts = document.createElement('div');
+    acts.className = 'tp-acts';
+
+    const fname = p.slug + '.tallypatch';
+    const dl = document.createElement('a');
+    dl.className = 'tp-dl';
+    dl.href = p.download_url;
+    dl.setAttribute('download', fname);
+    dl.innerHTML = '<svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>';
+    const dlLabel = document.createElement('span');
+    dlLabel.setAttribute('data-fp-btn-label', '');
+    dlLabel.textContent = 'Download .tallypatch';
+    dl.appendChild(dlLabel);
+    dl.addEventListener('click', function (e) {
+      e.preventDefault();
+      if (window.oscailDownloadPatch) window.oscailDownloadPatch(p.download_url, fname, dl);
+      else window.open(p.download_url, '_blank', 'noopener');
+    });
+
+    const edit = document.createElement('a');
+    edit.className = 'tp-edit';
+    edit.href = p.issue_url;
+    edit.target = '_blank';
+    edit.rel = 'noopener';
+    edit.textContent = 'Suggest an edit';
+
+    acts.append(dl, edit);
+    card.append(top, catTag, desc, meta, acts);
+    return card;
+  }
+
+  function render() {
+    const q = qEl.value.trim().toLowerCase();
+    const sort = sortEl.value;
+    const list = patches.filter(function (p) {
+      if (activeCategory !== 'ALL' && p.category !== activeCategory) return false;
+      if (!q) return true;
+      return p.name.toLowerCase().indexOf(q) !== -1
+        || p.slug.toLowerCase().indexOf(q) !== -1
+        || (p.category && p.category.toLowerCase().indexOf(q) !== -1)
+        || (p.summary && p.summary.toLowerCase().indexOf(q) !== -1)
+        || (p.field && p.field.toLowerCase().indexOf(q) !== -1);
+    });
+
+    if (sort === 'papers') {
+      list.sort(function (a, b) { return (b.papers_audited - a.papers_audited) || a.name.localeCompare(b.name); });
+    } else if (sort === 'category') {
+      list.sort(function (a, b) { return a.category.localeCompare(b.category) || a.name.localeCompare(b.name); });
+    } else {
+      list.sort(function (a, b) { return a.name.localeCompare(b.name); });
+    }
+
+    countEl.textContent = 'Showing ' + list.length + ' of ' + patches.length + ' verified patches';
+    grid.innerHTML = '';
+    if (!list.length) {
+      const empty = document.createElement('div');
+      empty.className = 'tp-empty';
+      empty.textContent = 'No field patches match "' + qEl.value.trim() + '". Try a broader keyword or clear the category filter.';
+      grid.appendChild(empty);
+      return;
+    }
+    const frag = document.createDocumentFragment();
+    list.forEach(function (p) { frag.appendChild(buildCard(p)); });
+    grid.appendChild(frag);
+  }
+
+  qEl.addEventListener('input', render);
+  sortEl.addEventListener('change', render);
+
+  fetch('downloads/tally-patches-catalog.json')
+    .then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    })
+    .then(function (cat) {
+      patches = Array.isArray(cat.patches) ? cat.patches : [];
+      const statPatches = document.getElementById('statPatches');
+      const statPapers = document.getElementById('statPapers');
+      const statFigs = document.getElementById('statFigs');
+      if (statPatches) statPatches.textContent = Number(cat.count || patches.length).toLocaleString('en-GB');
+      if (statPapers && cat.total_papers_audited) statPapers.textContent = Number(cat.total_papers_audited).toLocaleString('en-GB');
+      if (statFigs && cat.total_figures_audited) statFigs.textContent = Number(cat.total_figures_audited).toLocaleString('en-GB');
+      renderCategories(cat.categories || [], patches.length);
+      render();
+    })
+    .catch(function () {
+      countEl.textContent = 'Could not load patch catalog.';
+    });
+})();
+</script>
 </body>
 </html>
