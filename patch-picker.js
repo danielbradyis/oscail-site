@@ -114,7 +114,7 @@
       if (count) {
         count.textContent = q
           ? filtered.length + ' of ' + allPatches.length + ' fields'
-          : allPatches.length + ' verified fields';
+          : allPatches.length + ' literature-audited fields';
       }
       updateSelected();
     }
@@ -138,7 +138,7 @@
         renderList('');
       })
       .catch(function () {
-        if (count) count.textContent = '115 verified fields';
+        if (count) count.textContent = '115 literature-audited fields';
         if (meta) meta.textContent = 'Visit the Field Patch Directory to browse and download.';
       });
   }

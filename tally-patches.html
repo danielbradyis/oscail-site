@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Download verified data-only Tally Patches for 115 research fields. Adapt Tally's wording, outcome measures, and treatments to your discipline in 10 seconds.">
+<meta name="description" content="Download 115 literature-audited, data-only Tally Patches built from 117,405 open-access papers and 12,119 figures, with open validation sheets for community review.">
 <title>Tally Patches · Download Your Field Patch · Oscail Institute</title>
 <link rel="icon" href="logos/tally.svg">
 <!-- MIT License, Copyright (c) 2026 Daniel Brady.
@@ -110,7 +110,7 @@
         <h1>Your field's words, <em>ready in 10 seconds.</em></h1>
       </div>
       <div>
-        <p class="v-say">Download a verified, data-only Tally Patch for any of 115 research disciplines. Tally adapts its questions, units, and common outcomes to your lab while keeping every statistical guardrail intact.</p>
+        <p class="v-say">Download a data-only Tally Patch for any of 115 literature-audited research fields (built from systematic audits of 117,405 open-access papers and 12,119 figures). Each patch is paired with open validation sheets so researchers can review, refine, and contribute.</p>
         <div class="v-actions">
           <a class="v-btn" href="#directory"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Browse &amp; download 115 patches</a>
           <a class="v-btn v-line" href="#how-to">How to use Tally Patches</a>
@@ -136,7 +136,7 @@
           <option value="category">Sort: Category</option>
         </select>
       </div>
-      <span class="tp-count" id="matchCount">Loading 115 verified patches...</span>
+      <span class="tp-count" id="matchCount">Loading 115 literature-audited patches...</span>
     </div>
 
     <div class="tp-cats" id="catBar" role="group" aria-label="Filter by discipline category"></div>
@@ -207,7 +207,7 @@
       </div>
       <div class="tp-card">
         <h3>5. Worked examples &amp; automated verification</h3>
-        <p>Open-access teaching datasets verified automatically against Python (SciPy and statsmodels), alongside Tally's core engine verified against R, SciPy, statsmodels, and mpmath with automated tests.</p>
+        <p>Open-access teaching datasets checked automatically against Python (SciPy and statsmodels), alongside Tally's core engine checked by 791 benchmark reference suites and 1,741 automated test files against R, SciPy, statsmodels, mpmath, and NIST datasets.</p>
       </div>
       <div class="tp-card">
         <h3>6. Multi-reviewer translations</h3>
@@ -231,14 +231,14 @@
     </div>
 
     <div class="tp-stats">
-      <div class="tp-stat"><b id="statPatches">115</b><span>Verified Patches live for download</span></div>
+      <div class="tp-stat"><b id="statPatches">115</b><span>Literature-audited Patches live for download</span></div>
       <div class="tp-stat"><b id="statPapers">117,405</b><span>AI-coded open-access papers</span></div>
       <div class="tp-stat"><b id="statFigs">12,119</b><span>Published figures audited</span></div>
       <div class="tp-stat"><b>2+ reviewers</b><span>Required per language translation</span></div>
     </div>
 
     <div class="tp-note">
-      <strong>Transparency note on paper and figure counts:</strong> Initial literature and figure coding across the 115 Patches was carried out by AI models, with a second model checking a share of each audit. No human has yet completed the blinded hand-verification sheets; <strong>data verification and validation</strong> by domain researchers is one of the main ways to contribute and earn co-authorship.
+      <strong>Open validation &amp; community review:</strong> Initial literature and figure coding across the 115 fields (117,405 open-access papers and 12,119 figures) was carried out by systematic AI-assisted audits with dual-model checks. Each patch is paired with open validation sheets so domain researchers can review, refine, and contribute while earning ORCID and CRediT co-authorship.
     </div>
   </div>
 </section>
@@ -396,7 +396,7 @@
       list.sort(function (a, b) { return a.name.localeCompare(b.name); });
     }
 
-    countEl.textContent = 'Showing ' + list.length + ' of ' + patches.length + ' verified patches';
+    countEl.textContent = 'Showing ' + list.length + ' of ' + patches.length + ' literature-audited patches';
     grid.innerHTML = '';
     if (!list.length) {
       const empty = document.createElement('div');

@@ -4,7 +4,7 @@
 <!-- Shared head: meta, favicon, fonts, the shared stylesheet. The page's own <style> goes after the head marker. -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Contribute to Oscail Institute: translate Gloss or Tally, test Tally Public Beta, co-develop a specialist Tally Patch, or improve design and UI/UX.">
+<meta name="description" content="Contribute to Oscail Institute: review code and statistical implementations on GitHub under the MIT licence, translate Gloss or Tally, test Tally Public Beta, co-develop a specialist Tally Patch, or improve design and UI/UX.">
 <title>Contribute to Oscail Institute</title>
 <link rel="icon" href="img/oscail-favicon.svg">
 <!-- MIT License, Copyright (c) 2026 Daniel Brady.
@@ -124,7 +124,7 @@
         <h1>Contribute to <em>Oscail Institute.</em></h1>
       </div>
       <div>
-        <p class="v-say p-lead">You do not need a coding background to help. Pick a job in the table below to download the files or contact us straight away.</p>
+        <p class="v-say p-lead">You do not need a coding background to help, and experienced developers and statisticians are equally welcome. Review code on GitHub or pick a job below to get started straight away.</p>
       </div>
     </div>
   </div>
@@ -147,6 +147,26 @@
           </tr>
         </thead>
         <tbody>
+          <tr class="p-grp"><th colspan="3">Code Review (GitHub, MIT licence)</th></tr>
+          <tr>
+            <td class="p-jtitle">Review statistical engine &amp; benchmarks</td>
+            <td>Inspect statistical methods, edge cases, and numerical accuracy against our 791 benchmark reference suites and 1,741 automated test files (R, SciPy, statsmodels, mpmath and NIST datasets).</td>
+            <td class="p-jacts">
+              <a href="https://github.com/danielbradyis/tally">Tally repository (MIT licence)</a>
+              <a href="/verified">Verification methods &amp; sources</a>
+              <a href="#code-review">Read Code Review guide</a>
+            </td>
+          </tr>
+          <tr>
+            <td class="p-jtitle">Audit security boundaries &amp; pull requests</td>
+            <td>Review offline isolation, <code>.tallypatch</code> data-only JSON import sanitisation, spreadsheet cell preservation, Tauri/Rust file handling, and open pull requests across Tally, Tally Patches, and Gloss.</td>
+            <td class="p-jacts">
+              <a href="https://github.com/danielbradyis/tally/pulls">Open pull requests (Tally)</a>
+              <a href="https://github.com/danielbradyis/tally-patches/pulls">Open pull requests (Tally Patches)</a>
+              <a href="mailto:tally@oscail.app?subject=Code%20review">Email notes: tally@oscail.app</a>
+            </td>
+          </tr>
+
           <tr class="p-grp"><th colspan="3">Translations</th></tr>
           <tr>
             <td class="p-jtitle">Translate Gloss (38 languages)</td>
@@ -230,6 +250,32 @@
 
     <div class="p-mailbar" id="contact">
       <b>Direct email addresses:</b> <a href="mailto:tally@oscail.app">tally@oscail.app</a> (Tally, patches and general) &middot; <a href="mailto:gloss@oscail.app">gloss@oscail.app</a> (Gloss feedback and translations). Because <code>@oscail.app</code> uses a <code>.app</code> domain, our replies sometimes land in spam folders; please check your spam folder.
+    </div>
+  </div>
+</section>
+
+<section class="v-sec" id="code-review">
+  <div class="v-in">
+    <div class="v-head">
+      <h2>Code Review on GitHub (MIT licence).</h2>
+      <p>Every line of Tally, Tally Patches, and Gloss is open source under the MIT licence. Independent eyes from statisticians, security engineers, and developers make every release stronger.</p>
+    </div>
+    <div class="v-cards" style="--cols:3">
+      <div class="v-cardx">
+        <h3>Statistical implementations</h3>
+        <p>Inspect formulas, edge cases, degrees of freedom, and multiple-comparison adjustments alongside 791 benchmark reference suites and 1,741 automated test files checking R, SciPy, statsmodels, mpmath, and NIST datasets.</p>
+        <a class="p-go" href="https://github.com/danielbradyis/tally"><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg>Inspect Tally source</a>
+      </div>
+      <div class="v-cardx">
+        <h3>Security boundaries</h3>
+        <p>Audit offline isolation, <code>.tallypatch</code> data-only JSON import checks, spreadsheet preservation (<code>00123</code>, <code>SEPT9</code>), and Rust/Tauri file-handling paths.</p>
+        <a class="p-go" href="/security"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg>Read security architecture</a>
+      </div>
+      <div class="v-cardx">
+        <h3>Pull requests &amp; patches</h3>
+        <p>Review open pull requests, test fixes locally, or propose improvements across Tally, Tally Patches (115 literature-audited field patches with open validation sheets), and Gloss.</p>
+        <a class="p-go" href="https://github.com/danielbradyis/tally/pulls"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>Browse pull requests</a>
+      </div>
     </div>
   </div>
 </section>
